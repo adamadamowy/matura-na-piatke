@@ -16,6 +16,8 @@ Do tego powtórki rozłożone w czasie, pojedynki ze znajomymi przez link, wspó
 
 Treść zadań i klucze: arkusze CKE, pobrane z [arkusze.pl](https://arkusze.pl). Pominięte są zadania ze słuchu i te, które wymagają obrazu. Opracowania lektur, krótkie ćwiczenia, plany wypracowań i wyjaśnienia: opracowanie własne z pomocą Claude. To nie jest oficjalna aplikacja CKE.
 
+Statystyki: aplikacja anonimowo liczy otwarcia i używane działy w [GoatCounter](https://www.goatcounter.com). Nie wysyła imion, odpowiedzi ani wypracowań. Można to wyłączyć w Profilu.
+
 ## Dla rozwijających
 
 Gotowa strona leży w głównym folderze, źródła w `zrodla/`:

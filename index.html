@@ -132,6 +132,17 @@ const push=async()=>{if(!doc)return;if(busy){again=true;return}busy=true;
  busy=false;if(again){again=false;push()}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}push()};
 
+// Anonimowe statystyki (GoatCounter): sama nazwa zdarzenia i szerokość ekranu, bez imion, wyników i identyfikatorów.
+// Działają tylko na opublikowanej stronie. W Profilu można je wyłączyć.
+const stat=async(path,title,o={})=>{if(S.prof.st==='off'||!location.hostname.endsWith('.github.io'))return false;
+ const u=new URLSearchParams({p:path,t:title,s:screen.width,rnd:Math.random().toString(36).slice(2,7)});if(!o.page)u.set('e','true');if(o.ref)u.set('r',o.ref);if(o.all)u.set('ns','true');if(navigator.webdriver)u.set('b','153');
+ try{return (await fetch('https://matura-na-piatke.goatcounter.com/count?'+u,{keepalive:true,referrerPolicy:'no-referrer',credentials:'omit'})).ok}catch{return false}};
+// Zdarzenia liczone raz na telefon albo raz dziennie. Znacznik zostaje dopiero, gdy wysyłka się uda.
+const statOnce=async(k,v,path,title)=>{try{if(localStorage.getItem('matura-stat-'+k)!==v&&await stat(path,title))localStorage.setItem('matura-stat-'+k,v)}catch{}};
+const statOpen=async()=>{await stat('/','Otwarcie aplikacji',{page:1,ref:document.referrer});await statOnce('tel','1','nowy-telefon','Nowy telefon (raz na urządzenie)');await statOnce('dzien',ago(0),'aktywny-dzis','Aktywny telefon (raz dziennie)');
+ if(navigator.standalone||matchMedia('(display-mode: standalone)').matches)await statOnce('ekran','1','na-ekranie-poczatkowym','Dodana do ekranu początkowego')};
+const statSub=(k,t,o)=>{const x=SUB[sub];if(x)stat(k+'-'+x[0].toLowerCase()+(sub==='a'?'-'+(lv()==='r'?'rozszerzenie':'podstawa'):''),`${t}: ${x[0]}${sub==='a'?(lv()==='r'?' rozszerzenie':' podstawa'):''}`,o)};
+
 const day=()=>S.days[ago(0)]||{n:0,xp:0};
 const streak=()=>{let i=S.days[ago(0)]?.met?0:1,n=0;while(S.days[ago(i)]?.met){n++;i++}return n};
 const best=()=>{let m=0;for(const k in S.days)if(S.days[k].met){const [y,o,d]=k.split('-').map(Number);let n=0;while(S.days[key(new Date(y,o-1,d-n))]?.met)n++;m=Math.max(m,n)}return m};
@@ -186,7 +197,7 @@ const start=(kind,n=5)=>{let list=pool(kind);if(!list.length){kind='all';list=po
  if(kind==='all'){const A=list,g=level(),w=new Map(A.map(q=>[q,Math.abs(q.lvl-g)+Math.random()*1.4])),rest=A.filter(q=>!due(q)).sort((a,b)=>rank(a)-rank(b)||w.get(a)-w.get(b)),d=shuf(A.filter(due)).slice(0,2);p=shuf([...d,...rest.slice(0,n-d.length)])}
  else p=shuf([...list]).sort((a,b)=>rank(a)-rank(b)).slice(0,n);
  go(kind,p.map(q=>q.id))};
-const go=(kind,ids)=>{ses={kind,ids,n:ids.length,i:0,pick:null,shown:false,step:0,right:0,xp:0,met:false,combo:0};draw()};
+const go=(kind,ids)=>{ses={kind,ids,n:ids.length,i:0,pick:null,shown:false,step:0,right:0,xp:0,met:false,combo:0};statSub('zadania','Zadania');draw()};
 const bar=(a,b)=>`<div class="bar"><b style="width:${b?Math.min(100,a/b*100):0}%"></b></div>`;
 const zad=n=>`${n} ${pl(n,'zadanie','zadania','zadań')}`;
 const BUS='<svg viewBox="0 0 80 52" aria-hidden="true"><rect x="3" y="6" width="74" height="36" rx="9" fill="#ff5a45"/><path d="M3 30H77V33a9 9 0 0 1-9 9H12a9 9 0 0 1-9-9Z" fill="#171a3d" opacity=".16"/><g fill="#fff"><rect x="9" y="13" width="14" height="13" rx="3"/><rect x="27" y="13" width="14" height="13" rx="3"/><rect x="45" y="13" width="14" height="13" rx="3"/><path d="M63 13h5a4 4 0 0 1 4 4v9h-9z"/></g><rect x="70" y="32" width="7" height="5" rx="2" fill="#ffd23f"/><g fill="#171a3d"><circle cx="21" cy="42" r="8"/><circle cx="59" cy="42" r="8"/></g><g fill="#fff"><circle cx="21" cy="42" r="3"/><circle cx="59" cy="42" r="3"/></g></svg>';
@@ -222,13 +233,13 @@ const fdue=i=>{const x=S.fis?.[i];return !!x&&dn(Date.now())-dn(x.t)>=GAP[x.b]},
 const kart=n=>`${n} ${pl(n,'karta','karty','kart')}`;
 // Runda: 10 kart. Najpierw zaległe powtórki, potem nowe, na końcu najdawniej widziane.
 const fgo=k=>{const l=shuf([...fids(k)]),r=i=>fdue(i)?0:S.fis?.[i]?2:1;l.sort((a,b)=>r(a)-r(b)||(r(a)===2?S.fis[a].t-S.fis[b].t:0));const ids=l.slice(0,10);if(!ids.length)return;
- ses={cards:true,deck:k,ids,n:ids.length,i:0,flip:false,right:0,xp:0,met:false,undo:null};draw()};
+ ses={cards:true,deck:k,ids,n:ids.length,i:0,flip:false,right:0,xp:0,met:false,undo:null};statSub('fiszki','Fiszki');draw()};
 const fview=c=>c.dir&&S.prof.dir==='pl'?{...c,k:'Jak to powiedzieć po angielsku?',f:c.b,b:c.f,en:'b'}:c;
 // Pięć kart liczy się do dziennego celu jak jedno zadanie.
 const frate=ok=>{const id=ses.ids[ses.i],re=ses.i>=ses.n,x=S.fis?.[id],D=ago(0),d={...day()},u={i:ses.i,ids:[...ses.ids],right:ses.right,xp:ses.xp,met:ses.met,id,x,D,d:S.days[D]};
  S.fis={...S.fis,[id]:{t:Date.now(),b:!ok?0:re?1:!x?2:fdue(id)?Math.min(5,x.b+1):Math.max(1,x.b)}};
  if(!re){const g=ok?2:1;ses.xp+=g;ses.right+=ok?1:0;d.xp+=g;d.c=(d.c||0)+1;if(d.c%5===0)d.n++;if(!d.met&&d.n>=S.prof.goal){d.met=true;ses.met=true}S.days={...S.days,[D]:d}}
- if(!ok)ses.ids.push(id);ses.undo=u;ses.i++;ses.flip=false;save();draw()};
+ if(!ok)ses.ids.push(id);ses.undo=u;ses.i++;ses.flip=false;save();if(ses.i===ses.ids.length)statSub('koniec-fiszek','Ukończone fiszki',{all:1});draw()};
 const fundo=()=>{const u=ses.undo;if(!u)return;S.fis={...S.fis};if(u.x)S.fis[u.id]=u.x;else delete S.fis[u.id];S.days={...S.days};if(u.d)S.days[u.D]=u.d;else delete S.days[u.D];Object.assign(ses,{i:u.i,ids:u.ids,right:u.right,xp:u.xp,met:u.met,undo:null,flip:true});save();draw()};
 const vCard=()=>{const s=ses,c=fview(FC[s.ids[s.i]]),side=(t,tex)=>{const z=tex?'m':t.length>90?'s':t.length>26?'m':'';return `<span class="f ${z}">${tex?t.split('\n').flatMap(f=>{const l=f.split(/,\\q?quad ?/);return l.every(x=>x.includes('='))?l:[f]}).map(f=>`<span class="t">${tx('$'+f+'$')}</span>`).join(''):esc(t)}</span>`},say=c.en&&'speechSynthesis' in window&&(c.en==='f'||s.flip);
  return `<div class="wrap quiz cs"><div class="qtop"><button class="x" id="quit" aria-label="Zakończ fiszki">×</button>${bar(s.i,s.ids.length)}<span>${s.i+1}/${s.ids.length}</span></div>
@@ -299,7 +310,7 @@ const vProf=()=>{const p=S.prof,b=best(),se=ALL.map(q=>S.seen[q.id]).filter(Bool
  <h2>Postać</h2><div class="pick">${Object.keys(SH).map(k=>`<button data-set="shape:${k}" class="${p.shape===k?'sel':''}" aria-pressed="${p.shape===k}">${face({...p,shape:k,acc:'none'})}${SH[k][0]}</button>`).join('')}</div>
  <h2>Kolor</h2><div class="chips">${COL.map((c,i)=>`<button class="sw ${p.col===c?'on':''}" style="background:${c}" data-set="col:${c}" aria-label="Kolor ${i+1}" aria-pressed="${p.col===c}"></button>`).join('')}</div>
  <h2>Dodatek</h2><div class="pick">${Object.keys(AC).map(k=>{const lock=b<AC[k][1];return `<button data-set="acc:${k}" ${lock?'disabled':''} class="${p.acc===k?'sel':''}" aria-pressed="${p.acc===k}">${face({...p,acc:k})}${lock?`Streak ${AC[k][1]} dni`:AC[k][0]}</button>`}).join('')}</div>
- <h2>Cel dzienny</h2><div class="chips">${[3,5,10,15].map(g=>`<button class="chip ${p.goal===g?'sel':''}" data-set="goal:${g}" aria-pressed="${p.goal===g}">${zad(g)}</button>`).join('')}</div><h2>Wygląd</h2><div class="seg w3" role="group" aria-label="Wygląd">${[['auto','Auto'],['light','Jasny'],['dark','Ciemny']].map(([k,t])=>{const on=(p.th||'auto')===k;return `<button data-set="th:${k}" class="${on?'on':''}" aria-pressed="${on}">${t}</button>`}).join('')}</div>${standalone?"":`<h2>Zainstaluj na iPhonie</h2><p>W Safari stuknij Udostępnij, a potem „Do ekranu początkowego”.</p>`}<h2>Wyślij kolegom</h2><button class="big" id="share">Udostępnij aplikację</button><p class="mut" id="sync" style="margin-top:22px">${sync}</p></div>`};
+ <h2>Cel dzienny</h2><div class="chips">${[3,5,10,15].map(g=>`<button class="chip ${p.goal===g?'sel':''}" data-set="goal:${g}" aria-pressed="${p.goal===g}">${zad(g)}</button>`).join('')}</div><h2>Wygląd</h2><div class="seg w3" role="group" aria-label="Wygląd">${[['auto','Auto'],['light','Jasny'],['dark','Ciemny']].map(([k,t])=>{const on=(p.th||'auto')===k;return `<button data-set="th:${k}" class="${on?'on':''}" aria-pressed="${on}">${t}</button>`}).join('')}</div><h2>Statystyki</h2><p class="mut" style="margin-bottom:12px">Aplikacja liczy anonimowo otwarcia i używane działy (GoatCounter). Usługa widzi też kraj, język i rodzaj telefonu. Imię, odpowiedzi i wypracowania nie są wysyłane.</p><div class="seg" style="margin:0" role="group" aria-label="Statystyki">${[['on','Włączone'],['off','Wyłączone']].map(([k,t])=>{const on=(p.st||'on')===k;return `<button data-set="st:${k}" class="${on?'on':''}" aria-pressed="${on}">${t}</button>`}).join('')}</div>${standalone?"":`<h2>Zainstaluj na iPhonie</h2><p>W Safari stuknij Udostępnij, a potem „Do ekranu początkowego”.</p>`}<h2>Wyślij kolegom</h2><button class="big" id="share">Udostępnij aplikację</button><p class="mut" id="sync" style="margin-top:22px">${sync}</p></div>`};
 
 const cur=()=>byId(ses.ids[ses.i]),again2=()=>ses.i>=ses.n;
 // Wzory LaTeX są tylko w matematyce. W innych przedmiotach znak $ to zwykły dolar.
@@ -354,7 +365,7 @@ const recv=t=>{const x=dec(t);derr='';if(x?.ids)setSub(byId(x.ids[0]).s);if(x===
  if(!x){derr='Nie rozpoznaję tego linku. Skopiuj całą wiadomość od znajomego.';return}
  me();if(S.duels?.[x.id]){S.duels={...S.duels,[x.id]:addPl(S.duels[x.id],x.pl)};save();clearHash();dv=x.id;inv=null}else{inv=x;dv=null}};
 const clearHash=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)};
-const play=(id,k,ids,pl)=>{me();clearHash();inv=null;ses={duel:{id,k,pl},kind:'bus',ids,n:5,i:0,pick:null,shown:false,step:0,right:0,xp:0,met:false,combo:0,sec:0,t0:Date.now()};draw()};
+const play=(id,k,ids,pl)=>{stat(Object.keys(pl).length?'pojedynek-przyjety':'pojedynek-nowy',Object.keys(pl).length?'Przyjęty pojedynek z linku':'Nowy pojedynek');me();clearHash();inv=null;ses={duel:{id,k,pl},kind:'bus',ids,n:5,i:0,pick:null,shown:false,step:0,right:0,xp:0,met:false,combo:0,sec:0,t0:Date.now()};draw()};
 const newDuel=k=>play(uid(8),k,shuf(ALL.filter(q=>q.s===sub&&DK[k][1](q))).sort((a,b)=>rank(a)-rank(b)).slice(0,20).sort(()=>Math.random()-.5).slice(0,5).map(q=>q.id),{});
 const endDuel=()=>{const {id,k,pl}=ses.duel,p=S.prof;
  S.duels={...S.duels,[id]:{ids:ses.ids,k,t:Date.now(),pl:{...pl,[me()]:[p.name||'Gracz',p.shape,p.col,p.acc,ses.right,Math.round(ses.sec)]}}};
@@ -392,7 +403,7 @@ const grade=ok=>{const q=cur(),k=ago(0),d={...day()},x=S.seen[q.id],re=again2(),
  if(!d.met&&d.n>=S.prof.goal){d.met=true;ses.met=true}S.days[k]=d;
  // Awans w powtórkach tylko, gdy zadanie było nowe albo przypadał jego termin.
  S.seen[q.id]={ok,t:Date.now(),box:!ok?0:re||!x?1:due(q)?Math.min(5,box(x)+1):box(x)};save()};
-const next=()=>{ses.i++;ses.t0=Date.now();if(ses.duel&&ses.i>=ses.n)return endDuel();ses.pick=null;ses.shown=false;ses.step=0;delete ses.ok;draw()};
+const next=()=>{ses.i++;ses.t0=Date.now();if(ses.duel&&ses.i>=ses.n)return endDuel();ses.pick=null;ses.shown=false;ses.step=0;delete ses.ok;if(ses.i===ses.ids.length)statSub('koniec-serii','Ukończona seria',{all:1});draw()};
 const open=h=>{dlg.innerHTML=h+'<button class="big" id="close">Wróć do zadania</button>';dlg.showModal();dlg.scrollTop=0};
 const toSol=()=>{const e=$('sol'),r=e.lastElementChild?.lastElementChild;if(r)scrollBy({top:Math.max(0,r.getBoundingClientRect().bottom-innerHeight+(app.querySelector('.dock')?.offsetHeight||0)+24),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
@@ -407,7 +418,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if('home' in D){sub=bk=dv=null;tab='start';draw()}
  else if(D.sub){setSub(D.sub);tab='start';draw()}
  else if(D.lv){S.prof={...S.prof,lv:D.lv,t:Date.now()};setSub(sub);save();draw(true)}
- else if(D.bk){bk=D.bk;draw()}
+ else if(D.bk){bk=D.bk;stat('lektura-'+bk,'Lektura: '+BK.find(x=>x.id===bk).t);draw()}
  else if(D.bex)go('all',ALL.filter(q=>q.bk===D.bex&&!q.dr).map(q=>q.id));
  else if(b.id==='bback'){bk=null;draw()}
  else if(D.duel)newDuel(D.duel);
@@ -442,12 +453,13 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!ses&&ALL
 
 document.addEventListener('keydown',e=>{if(ses?.cards&&ses.i<ses.ids.length&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))fly(e.key==='ArrowRight');if(e.key==='Enter'&&e.target.id==='ans'&&!$('chk').disabled){e.preventDefault();e.target.blur();$('chk').click()}});
 addEventListener('online',push);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ALL.length)statOnce('dzien',ago(0),'aktywny-dzis','Aktywny telefon (raz dziennie)')});
 const cloud=async()=>{try{const [db,user]=await Promise.all([window.claude?.use('db'),window.claude?.use('user')]);if(!db||!user)return;const id=await user.id();if(!id)return;
  const ref=db.doc('data/users/'+id+'/progress');let first=true;
  ref.onSnapshot(s=>{if(s.metadata?.fromCache)return;if(s.exists)S=merge(S,s.data());if(first){first=false;doc=ref;save()}else{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
   if(sub)setSub(sub);if(!ses&&tab!=='prof'&&ALL.length)draw(true)},()=>{})}catch{}};
 const boot=async h=>{try{const [m,p,a]=await Promise.all(['questions','polski','angielski'].map(async f=>{const r=await fetch(f+'.json');if(!r.ok)throw 0;return r.json()}));
- ALL=[...m.map(q=>({...q,s:'m'})),...p.q.map(q=>({...q,s:'p'})),...a.q.map(q=>({...q,s:'a'}))];TXT={...p.txt,...a.txt};BK=p.ksiazki;NK={p:p.nauka,a:a.nauka};FZ=a.fiszki||[];mkCards();window.pics=[...new Set(ALL.map(q=>q.img).filter(Boolean))].map(u=>Object.assign(new Image(),{src:u}));if(h?.sub){setSub(h.sub);tab=h.tab;ses=!h.ses?.cards&&h.ses?.ids.every(byId)?{step:0,combo:0,n:h.ses.ids.length,...h.ses}:null}if(location.hash.startsWith('#w=')){recv(location.hash);if(!sub)setSub('m');tab='duel'}draw();cloud()}catch{$('msg')&&($('msg').textContent='Nie udało się wczytać zadań. Sprawdź internet i otwórz aplikację ponownie.')}};
+ ALL=[...m.map(q=>({...q,s:'m'})),...p.q.map(q=>({...q,s:'p'})),...a.q.map(q=>({...q,s:'a'}))];TXT={...p.txt,...a.txt};BK=p.ksiazki;NK={p:p.nauka,a:a.nauka};FZ=a.fiszki||[];mkCards();window.pics=[...new Set(ALL.map(q=>q.img).filter(Boolean))].map(u=>Object.assign(new Image(),{src:u}));if(h?.sub){setSub(h.sub);tab=h.tab;ses=!h.ses?.cards&&h.ses?.ids.every(byId)?{step:0,combo:0,n:h.ses.ids.length,...h.ses}:null}if(location.hash.startsWith('#w=')){recv(location.hash);if(!sub)setSub('m');tab='duel'}draw();cloud();statOpen()}catch{$('msg')&&($('msg').textContent='Nie udało się wczytać zadań. Sprawdź internet i otwórz aplikację ponownie.')}};
 addEventListener('hashchange',()=>{if(location.hash.startsWith('#w=')&&!ses&&ALL.length){tab='duel';recv(location.hash);draw()}});
 window.claude?.hot?.snapshot(()=>({sub,tab,ses}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
