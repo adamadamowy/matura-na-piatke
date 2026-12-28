@@ -6,6 +6,8 @@ Aplikacja na telefon do nauki do matury z trzech przedmiotów. Na starcie wybier
 - **Matematyka:** zadania z matury podstawowej 2023–2026, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności.
 - **Angielski:** podstawa i rozszerzenie osobno, krótkie zadania, zadania z arkuszy 2023–2026, tematy wypowiedzi pisemnych, ściągi.
 
+W każdym przedmiocie są też **fiszki** (razem 723 karty): stukasz, żeby odwrócić, i przesuwasz w prawo „umiem” albo w lewo „jeszcze nie”.
+
 Do tego powtórki rozłożone w czasie, pojedynki ze znajomymi przez link, wspólny streak i własna postać. Działa bez internetu.
 
 **Aplikacja:** https://adamadamowy.github.io/matura-na-piatke/
@@ -20,7 +22,7 @@ Gotowa strona leży w głównym folderze, źródła w `zrodla/`:
 
 - `build_questions.py` tworzy `questions.json` (matematyka),
 - `build_polski.py <folder>` tworzy `polski.json` z plików `lektury_*.txt` i `polski_dane.py`,
-- `build_angielski.py <folder>` tworzy `angielski.json` z `angielski_dane.py`,
+- `build_angielski.py <folder>` tworzy `angielski.json` z `angielski_dane.py` i `slowka.txt` (fiszki),
 - `build_iphone.py <katex/dist> <fonty> .` składa wersję instalowaną. Uruchom go po każdej zmianie.
 
 `<folder>` to arkusze i klucze z arkusze.pl zamienione na tekst (`pdftotext -layout`).

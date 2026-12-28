@@ -158,7 +158,14 @@ ids = [q['id'] for q in Q]; assert len(ids) == len(set(ids)), [i for i in ids if
 for q in Q:
     if q['type'] == 'abcd' and (len(set(q['opts'])) != len(q['opts']) or min(map(len, q['opts'])) == 0): warn.append('opcje ' + q['id'])
 from angielski_dane import NAUKA
-json.dump({'q': Q, 'txt': TXT, 'nauka': [{'id': a, 't': b, 'lv': c, 'i': d} for a, b, c, d in NAUKA]}, open(root + '/angielski.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+F = []
+for l in open(os.path.dirname(os.path.abspath(__file__)) + '/slowka.txt', encoding='utf8'):
+    p = l.strip().split('|')
+    if l[0] == '@': F.append({'id': p[0][1:], 'lv': p[1], 't': p[2], 'i': []})
+    elif len(p) == 3 and all(p): F[-1]['i'].append(p)
+    else: raise SystemExit('slowka.txt: ' + l)
+json.dump({'fiszki': F, 'q': Q, 'txt': TXT, 'nauka': [{'id': a, 't': b, 'lv': c, 'i': d} for a, b, c, d in NAUKA]}, open(root + '/angielski.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
 print(len(Q), Counter((q['lv'], q['topic']) for q in Q)); print(*warn, sep='\n')
+print(sum(len(f['i']) for f in F), 'słówek', len(F), 'talii')
 print({q['src'] + ' ' + str(sum(x['src'] == q['src'] for x in Q)) for q in Q})

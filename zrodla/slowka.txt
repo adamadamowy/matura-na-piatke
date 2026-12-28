@@ -1,0 +1,301 @@
+@czl|p|Człowiek
+reliable|niezawodny, godny zaufania|You can count on her, she is very reliable.
+stubborn|uparty|He is so stubborn that he never changes his mind.
+shy|nieśmiały|I was too shy to speak in class.
+generous|hojny|My uncle is generous and always pays for lunch.
+honest|uczciwy, szczery|To be honest, I don’t like this film.
+selfish|samolubny|Don’t be selfish, share your sweets.
+confident|pewny siebie|She felt confident before the exam.
+proud of|dumny z|We are proud of our team.
+look like|wyglądać jak|You look like your mother.
+get on well with|dobrze się dogadywać z|I get on well with my brother.
+rude|niegrzeczny|It is rude to interrupt people.
+disappointed|rozczarowany|He was disappointed with the result.
+@dom|p|Dom
+rent|wynajmować (od kogoś)|We rent a flat near the university.
+neighbourhood|okolica, sąsiedztwo|I live in a quiet neighbourhood.
+furniture|meble|This furniture is too big for my room.
+move house|przeprowadzać się|We moved house last summer.
+do the washing-up|zmywać naczynia|It’s your turn to do the washing-up.
+tidy up|sprzątać|Tidy up your room, please.
+cosy|przytulny|They have a small but cosy kitchen.
+ceiling|sufit|There is a lamp on the ceiling.
+upstairs|na górze, na górę|The bedrooms are upstairs.
+block of flats|blok mieszkalny|She lives in a tall block of flats.
+suburbs|przedmieścia|Many families move to the suburbs.
+turn off|wyłączyć|Turn off the light before you leave.
+@edu|p|Szkoła
+fail an exam|oblać egzamin|He failed the exam because he didn’t study.
+pass an exam|zdać egzamin|I hope I will pass the exam.
+take an exam|przystępować do egzaminu|She is taking an exam tomorrow.
+revise|powtarzać materiał|I have to revise for the test.
+attend|uczęszczać na|Over 20 students attend this course.
+compulsory|obowiązkowy|Maths is compulsory in Polish schools.
+degree|stopień naukowy, dyplom studiów|She has a degree in biology.
+learn by heart|uczyć się na pamięć|We had to learn the poem by heart.
+term|semestr|The spring term starts in January.
+pay attention|uważać, zwracać uwagę|Pay attention to spelling.
+mark|ocena|I got a good mark in history.
+skip classes|opuszczać lekcje, wagarować|He got into trouble for skipping classes.
+@pra|p|Praca
+apply for|ubiegać się o|She applied for a summer job.
+employer|pracodawca|My employer is very fair.
+employee|pracownik|The company has fifty employees.
+earn|zarabiać|How much does a nurse earn?
+salary|pensja|He gets his salary every month.
+part-time job|praca na część etatu|Many students have a part-time job.
+be in charge of|być odpowiedzialnym za, kierować|She is in charge of the project.
+experience|doświadczenie|You need two years of experience.
+quit|rzucić, odejść|He quit his job in May.
+unemployed|bezrobotny|My cousin has been unemployed since June.
+job interview|rozmowa kwalifikacyjna|Wear something smart to a job interview.
+deadline|termin (ostateczny)|The deadline is on Friday.
+@rod|p|Rodzina i przyjaciele
+relative|krewny|We invited all our relatives.
+argue|kłócić się|They often argue about money.
+make friends|zaprzyjaźniać się|It’s easy to make friends at a camp.
+get married|brać ślub, pobrać się|They got married in a small church.
+keep in touch|utrzymywać kontakt|Let’s keep in touch after school.
+fall in love|zakochać się|He fell in love with a dancer.
+have in common|mieć wspólnego|We have a lot in common.
+look after|opiekować się|I look after my little sister.
+only child|jedynak, jedynaczka|I’m an only child.
+trust|ufać|You can trust me.
+bring up|wychowywać|She was brought up by her grandparents.
+celebrate|świętować|We celebrated her birthday at home.
+@jed|p|Jedzenie i zakupy
+sour|kwaśny|This apple is too sour for me.
+ingredient|składnik|Mix all the ingredients in a bowl.
+recipe|przepis|Can you give me the recipe for this cake?
+bill|rachunek|Could we have the bill, please?
+order|zamawiać|Are you ready to order?
+starter|przystawka|I had soup as a starter.
+receipt|paragon|Keep the receipt in case you want a refund.
+refund|zwrot pieniędzy|I asked for a refund.
+on sale|na wyprzedaży, w sprzedaży|These shoes were on sale.
+afford|pozwolić sobie (finansowo)|I can’t afford a new laptop.
+queue|kolejka|There was a long queue at the checkout.
+try on|przymierzyć|Can I try on this jacket?
+@pod|p|Podróże
+journey|podróż|The journey took five hours.
+luggage|bagaż|You can leave your luggage here.
+accommodation|zakwaterowanie|The price includes accommodation.
+book a room|zarezerwować pokój|We booked a room with a sea view.
+delay|opóźnienie|There is a delay because of the snow.
+miss a train|spóźnić się na pociąg|Hurry up or we’ll miss the train.
+platform|peron|The train leaves from platform four.
+go sightseeing|zwiedzać|We went sightseeing in Rome.
+abroad|za granicą, za granicę|Have you ever been abroad?
+set off|wyruszyć|We set off at dawn.
+return ticket|bilet powrotny|A return ticket to Leeds, please.
+crowded|zatłoczony|The beach was crowded.
+@kul|p|Kultura i media
+plot|fabuła|The plot of the film is simple.
+main character|główny bohater|The main character is a young detective.
+performance|występ, przedstawienie|The performance starts at seven.
+exhibition|wystawa|There’s a photo exhibition in the museum.
+audience|publiczność|The audience clapped for ten minutes.
+be set in|rozgrywać się w|The story is set in Scotland.
+review|recenzja|The book got great reviews.
+paint|malować|Who painted this picture?
+novel|powieść|She has written three novels.
+episode|odcinek|I watched the last episode twice.
+headline|nagłówek|I only read the headlines.
+be based on|być opartym na|The film is based on a true story.
+@spo|p|Sport
+competition|zawody, konkurs|She won a swimming competition.
+defeat|pokonać|Our team defeated the champions.
+score a goal|strzelić gola|He scored a goal in the last minute.
+coach|trener|The coach was pleased with us.
+take up|zacząć uprawiać|I want to take up climbing.
+give up|zrezygnować, poddać się|Never give up!
+keep fit|utrzymywać formę|I run to keep fit.
+match|mecz|The match was boring.
+injury|kontuzja|He couldn’t play because of an injury.
+support|kibicować, wspierać|Which team do you support?
+draw|remis|The game ended in a draw.
+opponent|przeciwnik|Her opponent was much taller.
+@zdr|p|Zdrowie
+sore throat|ból gardła|I have a sore throat.
+prescription|recepta|You need a prescription for this medicine.
+recover|wyzdrowieć|She recovered after two weeks.
+have a cold|być przeziębionym|I can’t come, I have a cold.
+cough|kaszel, kaszleć|He has a bad cough.
+wound|rana|The nurse cleaned the wound.
+painful|bolesny|The injection wasn’t painful.
+be allergic to|mieć alergię na|I’m allergic to nuts.
+treatment|leczenie|The treatment lasted a month.
+healthy lifestyle|zdrowy styl życia|Sleep is part of a healthy lifestyle.
+put on weight|przytyć|He put on weight during the winter.
+surgery|operacja, chirurgia|She needs surgery on her knee.
+@tec|p|Nauka i technika
+device|urządzenie|This device measures your heart rate.
+invention|wynalazek|The wheel was a great invention.
+discover|odkryć|Who discovered penicillin?
+research|badania naukowe|The research shows that sleep helps memory.
+scientist|naukowiec|My aunt is a scientist.
+charge|ładować|I need to charge my phone.
+download|pobierać|You can download the app for free.
+break down|zepsuć się|Our car broke down on the way.
+fix|naprawić|Can you fix my bike?
+password|hasło|Never share your password.
+screen|ekran|The screen is broken.
+useful|przydatny|It’s a very useful tool.
+@prz|p|Przyroda
+environment|środowisko|We must protect the environment.
+pollution|zanieczyszczenie|Air pollution is a serious problem.
+endangered species|gatunek zagrożony|The panda was an endangered species.
+rubbish|śmieci|Don’t leave rubbish in the forest.
+flood|powódź|The flood destroyed the bridge.
+drought|susza|Farmers are worried about the drought.
+weather forecast|prognoza pogody|Check the weather forecast first.
+recycle|poddawać recyklingowi|We recycle paper and glass.
+wild|dziki|I saw wild horses in the mountains.
+climate change|zmiana klimatu|Climate change affects us all.
+storm|burza|The storm lasted all night.
+save water|oszczędzać wodę|Take short showers to save water.
+@pan|p|Społeczeństwo
+volunteer|wolontariusz|She works as a volunteer at a shelter.
+charity|organizacja charytatywna|The money goes to charity.
+crime|przestępstwo|He didn’t commit any crime.
+steal|kraść|Someone stole my bike.
+arrest|aresztować|The police arrested two men.
+law|prawo|It is against the law.
+vote|głosować|You can vote when you are 18.
+government|rząd|The government changed the law.
+poverty|ubóstwo|Many families live in poverty.
+homeless|bezdomny|They cook for homeless people.
+fine|mandat, grzywna|He got a fine for speeding.
+witness|świadek|The witness described the thief.
+@nie|p|Czasowniki nieregularne
+go|went, gone|iść, jechać
+buy|bought, bought|kupować
+bring|brought, brought|przynosić
+think|thought, thought|myśleć
+teach|taught, taught|uczyć (kogoś)
+catch|caught, caught|łapać
+see|saw, seen|widzieć
+take|took, taken|brać
+give|gave, given|dawać
+write|wrote, written|pisać
+speak|spoke, spoken|mówić
+break|broke, broken|łamać, psuć
+choose|chose, chosen|wybierać
+forget|forgot, forgotten|zapominać
+know|knew, known|wiedzieć, znać
+grow|grew, grown|rosnąć
+fly|flew, flown|latać
+drive|drove, driven|prowadzić (auto)
+eat|ate, eaten|jeść
+drink|drank, drunk|pić
+swim|swam, swum|pływać
+begin|began, begun|zaczynać
+run|ran, run|biegać
+come|came, come|przychodzić
+become|became, become|stawać się
+find|found, found|znajdować
+leave|left, left|opuszczać, zostawiać
+lose|lost, lost|gubić, przegrywać
+meet|met, met|spotykać
+pay|paid, paid|płacić
+sell|sold, sold|sprzedawać
+tell|told, told|opowiadać, powiedzieć
+feel|felt, felt|czuć
+keep|kept, kept|trzymać
+hear|heard, heard|słyszeć
+spend|spent, spent|wydawać, spędzać
+win|won, won|wygrywać
+put|put, put|kłaść
+cost|cost, cost|kosztować
+wear|wore, worn|nosić (ubranie)
+@cha|r|Ludzie i relacje
+resilient|odporny (psychicznie)|Children are often more resilient than adults.
+arrogant|arogancki|His arrogant tone annoyed everyone.
+considerate|liczący się z innymi, troskliwy|It was considerate of you to call.
+narrow-minded|ograniczony, o wąskich horyzontach|He is too narrow-minded to accept new ideas.
+short-tempered|porywczy|Lack of sleep makes me short-tempered.
+be fed up with|mieć dość|I’m fed up with your excuses.
+take after|być podobnym do (w rodzinie)|She takes after her grandmother.
+fall out with|pokłócić się z|He fell out with his best friend.
+look up to|podziwiać|I have always looked up to my coach.
+let down|zawieść|You promised, so don’t let me down.
+resemblance|podobieństwo|There is a strong resemblance between the sisters.
+upbringing|wychowanie|He had a strict upbringing.
+@kar|r|Praca i pieniądze
+redundant|zwolniony (z powodu redukcji)|Fifty workers were made redundant.
+demanding|wymagający|Teaching is a demanding job.
+rewarding|satysfakcjonujący|Volunteering can be very rewarding.
+gain experience|zdobywać doświadczenie|An internship helps you gain experience.
+make a living|zarabiać na życie|She makes a living from writing.
+make ends meet|wiązać koniec z końcem|They can hardly make ends meet.
+entrepreneur|przedsiębiorca|The young entrepreneur opened two cafés.
+competitive|konkurencyjny, ambitny|We offer competitive prices.
+workload|obciążenie pracą|My workload has doubled this year.
+invest in|inwestować w|The city invested in new trams.
+debt|dług|He finally paid off his debts.
+be worth|być wartym|This painting is worth a fortune.
+@swi|r|Świat i społeczeństwo
+raise awareness|zwiększać świadomość|The campaign raises awareness of air pollution.
+inequality|nierówność|Inequality is growing in many countries.
+citizen|obywatel|Every citizen has the right to vote.
+refugee|uchodźca|The town welcomed refugees.
+ban|zakazać, zakaz|The city wants to ban old cars.
+commit a crime|popełnić przestępstwo|He denied committing the crime.
+sentence|skazać, wyrok|She was sentenced to two years in prison.
+suspect|podejrzany, podejrzewać|The police questioned the suspect.
+abolish|znieść (prawo, karę)|Many countries have abolished the death penalty.
+controversial|kontrowersyjny|It was a controversial decision.
+prejudice|uprzedzenie|The book is about racial prejudice.
+tackle a problem|zmierzyć się z problemem|We need new ways to tackle the problem.
+@zie|r|Nauka i środowisko
+sustainable|zrównoważony (ekologicznie)|We need sustainable sources of energy.
+renewable energy|energia odnawialna|Wind is a source of renewable energy.
+extinct|wymarły|Dinosaurs are extinct.
+habitat|siedlisko|The animals lost their natural habitat.
+run out of|wyczerpać (zapas)|We are running out of clean water.
+breakthrough|przełom|The drug was a medical breakthrough.
+cutting-edge|najnowocześniejszy|The lab uses cutting-edge technology.
+evidence|dowody|There is no evidence that it works.
+conduct research|prowadzić badania|They conduct research on whales.
+artificial intelligence|sztuczna inteligencja|Artificial intelligence is changing medicine.
+threat|zagrożenie|Plastic is a threat to sea life.
+have an impact on|mieć wpływ na|Tourism has an impact on nature.
+@fra|r|Czasowniki frazowe
+bring about|spowodować|The new law brought about many changes.
+call off|odwołać|The match was called off because of rain.
+carry out|przeprowadzić|Scientists carried out an experiment.
+come across|natknąć się na|I came across an old photo.
+cut down on|ograniczyć|You should cut down on sugar.
+do without|obejść się bez|I can’t do without coffee.
+end up|skończyć (gdzieś, jakoś)|We got lost and ended up in a village.
+figure out|zrozumieć, rozgryźć|I can’t figure out how it works.
+keep up with|nadążać za|It’s hard to keep up with the news.
+point out|zwrócić uwagę na|She pointed out my mistake.
+put up with|znosić, tolerować|I can’t put up with this noise.
+turn out|okazać się|It turned out to be a joke.
+@kol|r|Kolokacje i idiomy
+take for granted|brać za pewnik|Don’t take your health for granted.
+come to a conclusion|dojść do wniosku|We came to the conclusion that he was right.
+draw attention to|zwracać uwagę na|The article draws attention to the problem.
+meet expectations|spełnić oczekiwania|The film didn’t meet my expectations.
+make an effort|postarać się|Make an effort to be on time.
+once in a blue moon|raz na ruski rok|We go out once in a blue moon.
+a piece of cake|bułka z masłem|The test was a piece of cake.
+cost an arm and a leg|kosztować majątek|The repair cost an arm and a leg.
+be under the weather|czuć się kiepsko|I’m a bit under the weather today.
+break the ice|przełamać lody|He told a joke to break the ice.
+hit the nail on the head|trafić w sedno|You hit the nail on the head.
+see eye to eye|zgadzać się|They don’t see eye to eye on politics.
+@lac|r|Słowa do wypracowań
+moreover|co więcej|It is cheap. Moreover, it is healthy.
+nevertheless|niemniej jednak|It was raining. Nevertheless, we went out.
+whereas|podczas gdy|He likes films, whereas I prefer books.
+consequently|w rezultacie|He was ill. Consequently, he missed the test.
+although|chociaż|Although it was late, we kept talking.
+due to|z powodu|The flight was cancelled due to fog.
+provided that|pod warunkiem że|You can go provided that you call me.
+to a certain extent|do pewnego stopnia|I agree to a certain extent.
+undoubtedly|niewątpliwie|It is undoubtedly his best book.
+widespread|powszechny|There is a widespread belief that cats hate water.
+advantage|zaleta|The main advantage is the price.
+drawback|wada|The only drawback is the noise.
