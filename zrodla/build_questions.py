@@ -190,6 +190,7 @@ for q in Q:
         assert q['type'] != 'open', q['id']; q['bus'] = 1
 
 here = os.path.dirname(os.path.abspath(__file__))
+root = os.path.dirname(here)  # rysunki leżą w głównym folderze
 if len(sys.argv) > 1:  # porównanie z oficjalnym kluczem, wersja A
     ok = 0
     for y in (2023, 2024, 2025, 2026):
@@ -207,7 +208,7 @@ if len(sys.argv) > 1:  # porównanie z oficjalnym kluczem, wersja A
             else: ok += 1
     print('zgodne z kluczem:', ok, 'z', sum(q['type'] != 'open' for q in Q))
 for q in Q:
-    assert 'img' not in q or os.path.exists(os.path.join(here, q['img'])), q['id']
+    assert 'img' not in q or os.path.exists(os.path.join(root, q['img'])), q['id']
 assert len({q['id'] for q in Q}) == len(Q)
 json.dump(Q, open(os.path.join(here, 'questions.json'), 'w'), ensure_ascii=False, indent=0)
 print(len(Q), 'zadań')
