@@ -33,7 +33,7 @@ main{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .rev{width:100%;background:var(--hot);color:var(--night);flex-direction:row;align-items:center;gap:14px;margin-top:24px}.rev svg{margin:0;flex:none}
 .row{display:block;width:100%;text-align:left;padding:15px 17px;margin-bottom:11px;background:var(--card);border-radius:20px}.row span{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-weight:800}.row em{font-style:normal;color:var(--mut);white-space:nowrap}.row .bar b{background:var(--blue)}
 nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:2}
-nav div{display:grid;grid-template-columns:repeat(4,1fr);max-width:620px;margin:auto}nav button{padding:8px 0 7px;font-size:14px;font-weight:800;color:var(--mut)}nav svg{display:block;width:52px;height:28px;padding:1px 0;border-radius:14px;margin:0 auto 1px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}nav [aria-current=page]{color:var(--link)}nav [aria-current=page] svg{background:var(--grid)}
+nav div{display:grid;grid-template-columns:repeat(5,1fr);max-width:620px;margin:auto}nav button{padding:8px 0 7px;font-size:13px;font-weight:800;color:var(--mut)}nav svg{display:block;width:52px;height:28px;padding:1px 0;border-radius:14px;margin:0 auto 1px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}nav [aria-current=page]{color:var(--link)}nav [aria-current=page] svg{background:var(--grid)}
 .quiz{padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:40px}
 .qtop{display:flex;align-items:center;gap:10px}.qtop .bar{flex:1;height:14px}.x{width:44px;margin-left:-10px;font-size:32px;line-height:1;color:var(--mut)}
 .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 10px;font-size:15px;color:var(--mut)}.meta a{color:var(--link)}.help{flex:none;color:var(--link);background:var(--card);border-radius:99px;padding:6px 16px;font-weight:800;font-size:15px}
@@ -62,6 +62,8 @@ dialog{width:min(620px,100%);max-width:none;max-height:82vh;margin:auto auto 0;b
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden}.conf i{position:absolute;top:-20px;width:11px;height:16px;border-radius:3px;opacity:0}
 @media(prefers-reduced-motion:no-preference){.hop{animation:hop .7s 2}@keyframes hop{40%{transform:translateY(-14px)}}.conf i{animation:fall 2.4s ease-in both}@keyframes fall{0%{opacity:1}85%{opacity:1}to{opacity:0;transform:translateY(105vh) rotate(560deg)}}.verd svg{animation:hop .5s}dialog[open]{animation:up .22s ease-out}@keyframes up{from{transform:translateY(60px)}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.pl{display:grid;grid-template-columns:30px 54px minmax(0,1fr) auto;align-items:center;gap:10px;background:var(--card);border-radius:20px;padding:8px 16px 8px 12px;margin-bottom:10px;text-align:left}.pl svg{width:54px;display:block}.pl .num{font-size:24px;text-align:center}.pl b{overflow-wrap:anywhere}.pl small{display:block;color:var(--mut);font-size:14px}.pl.me{box-shadow:inset 0 0 0 3px var(--blue)}.pl.first{background:var(--sun);color:var(--night)}.pl.first small{color:inherit}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;max-width:330px;margin:0 auto 8px}.vs svg{width:100%}.vs .num{font-size:34px;color:var(--sun)}.err{color:var(--bad);margin-top:8px}.wrap>.big+.big{margin-top:14px}
 </style></head><body>
 <main id="app"><div class="wrap" style="padding-top:60px"><h1>Matura na piątkę</h1><p id="msg">Wczytuję zadania…</p></div></main>
 <dialog id="dlg" aria-label="Podgląd"></dialog>
@@ -80,8 +82,11 @@ const KEY='matura-v1';
 let Q=[],tab='start',ses=null;
 let S={days:{},seen:{},prof:{t:0,name:'',shape:'tri',col:'#ff5a45',acc:'none',goal:5}};
 
+// Pojedynek: {ids, t, k, pl:{idGracza:[imię, kształt, kolor, dodatek, dobre, sekundy]}}. Pierwszy zapisany wynik gracza zostaje.
+const addPl=(d,pl)=>({...d,pl:{...pl,...d.pl}});
 // Łączy postępy z dwóch urządzeń bez gubienia dni ani odpowiedzi.
-const merge=(a,b)=>{const o={days:{...a.days},seen:{...a.seen},prof:(b.prof?.t||0)>(a.prof?.t||0)?{...a.prof,...b.prof}:a.prof};
+const merge=(a,b)=>{const o={days:{...a.days},seen:{...a.seen},prof:(b.prof?.t||0)>(a.prof?.t||0)?{...a.prof,...b.prof}:a.prof,duels:{...a.duels}};
+ for(const k in b.duels||{})o.duels[k]=o.duels[k]?addPl(o.duels[k],b.duels[k].pl):b.duels[k];
  for(const k in b.days||{}){const x=o.days[k]||{n:0,xp:0},y=b.days[k];o.days[k]={n:Math.max(x.n,y.n),xp:Math.max(x.xp,y.xp),met:!!(x.met||y.met)}}
  for(const k in b.seen||{})if(!o.seen[k]||b.seen[k].t>o.seen[k].t)o.seen[k]=b.seen[k];
  return o};
@@ -156,6 +161,7 @@ const vStart=()=>{const n=streak(),d=day(),g=S.prof.goal,now=(new Date().getDay(
  <p>Dziś ${d.n} z ${g}</p>${bar(d.n,g)}<button class="big" data-go="all">${d.met?'Jeszcze jedna seria':'Ucz się dalej'}</button></div></section>
  <div class="wrap">${rv?`<button class="tile rev" data-go="rev">${REV}<span><span class="name">Powtórka na dziś</span><br>${zad(rv)}, żeby nie zapomnieć</span></button>`:''}
  <h2>Jak chcesz ćwiczyć?</h2><div class="tiles">${[['bus','W autobusie','Bez kartki',BUS,'#ffd23f'],['l1','Łatwe','Na rozgrzewkę',LVI(1),'#7fe0b0'],['l2','Średnie','Kilka kroków',LVI(2),'#8fd3ff'],['l3','Trudne','Weź kartkę',LVI(3),'#ff9f8f']].map(([k,t,x,ic,c])=>{const l=pool(k);return `<button class="tile" style="background:${c}" data-go="${k}">${ic}<span class="name">${t}</span><small>${x}, ${l.filter(okd).length} z ${l.length}</small>${bar(l.filter(okd).length,l.length)}</button>`}).join('')}</div>
+ <button class="tile" style="background:#cdb5ff;width:100%;margin-top:12px;flex-direction:row;align-items:center;gap:16px" data-tab="duel"><span style="flex:none">${SW.replace('<svg','<svg style="margin:0;display:block"')}</span><span><span class="name">Wyzwij znajomego</span><br>Te same 5 zadań. Kto lepszy?</span></button>
  <h2>Działy</h2><div class="tiles">${topics().map((t,i)=>{const l=Q.filter(q=>q.topic===t),o=l.filter(okd).length;return `<button class="tile" style="background:${tm(t)[1]}" data-topic="${i}"><span class="sym" aria-hidden="true">${tm(t)[0]}</span><span class="name" style="font-size:18px">${esc(t).replace("Prawdopodo","Prawdopodo&shy;")}</span><small>${o} z ${l.length}</small>${bar(o,l.length)}</button>`}).join('')}</div></div>`};
 const vList=()=>{const g=[...new Set(Q.map(q=>q.src))];return `<div class="wrap head"><h1>Arkusze</h1><p style="margin:8px 0 20px">Cała matura, zadanie po zadaniu. Wracasz tam, gdzie skończysz.</p>${g.map((s,i)=>{const l=Q.filter(q=>q.src===s),o=l.filter(okd).length,z=l.filter(q=>S.seen[q.id]).length;return `<button class="row" data-src="${i}"><span>${esc(s)}<em>${z&&z<l.length?'Kontynuuj':o+' z '+l.length}</em></span>${bar(o,l.length)}</button>`}).join('')}<p class="mut" style="margin-top:20px">Treść zadań: CKE, z arkusze.pl. Rozwiązania i podział na poziomy opracował Claude, a wyniki sprawdzono z rozwiązaniami CKE.</p></div>`};
 const vFx=()=>`<div class="wrap head"><h1>Ściąga</h1><p style="margin:8px 0 20px">Najważniejsze wzory. Znajdziesz je też pod przyciskiem „Wzory” przy każdym zadaniu.</p>${topics().map((t,i)=>`<details ${i?'':'open'}><summary><i style="background:${tm(t)[1]};font-size:${tm(t)[0].length>4?13:18}px" aria-hidden="true">${tm(t)[0]}</i>${esc(t)}</summary>${fx(t)}</details>`).join('')}</div>`;
@@ -182,29 +188,82 @@ const vQuiz=()=>{const q=cur(),s=ses,L='ABCDEF',N=q.sol.split('\n').length;let b
   dock=all?`<p>Czy Twoje rozwiązanie jest poprawne?</p><div class="two"><button class="chip wrong" data-self="0">Jeszcze nie</button><button class="chip good" data-self="1">Tak, mam to</button></div>`:`<p class="mut">${s.step?`Krok ${s.step} z ${N}`:'Rozwiąż na kartce. Gdy utkniesz, odkryj jeden krok.'}</p><button class="big" id="chk">${s.step?'Następny krok':'Pokaż pierwszy krok'}</button><button class="link" id="full">Całe rozwiązanie</button>`}
  else if(!s.shown)dock=`<button class="big" id="chk" ${ready?'':'disabled'}>Sprawdź</button>`;
  else{cls=s.ok?'g':'b';sol=`<div class="res"><h2>Dlaczego tak?</h2>${steps(q,N)}</div>`;
-  dock=`<div class="verd" role="status">${face(S.prof,s.ok)}<div><span class="name">${s.ok?PRAISE[s.i%4]:'Prawie!'}</span>${s.ok?(s.combo>2?`${s.combo} dobre z rzędu`:'Lecimy dalej.'):again2()?'Wróci w powtórce.':'Zadanie wróci na końcu serii.'}</div></div><button class="big" id="next">Dalej</button>`}
+  dock=`<div class="verd" role="status">${face(S.prof,s.ok)}<div><span class="name">${s.ok?PRAISE[s.i%4]:'Prawie!'}</span>${s.ok?(s.combo>2?`${s.combo} dobre z rzędu`:'Lecimy dalej.'):again2()||s.duel?'Wróci w powtórce.':'Zadanie wróci na końcu serii.'}</div></div><button class="big" id="next">Dalej</button>`}
  return `<div class="wrap quiz"><div class="qtop"><button class="x" id="quit" aria-label="Zakończ serię">×</button>${bar(s.i+(s.shown?1:0),s.ids.length)}<span>${s.i+1}/${s.ids.length}</span></div>
- <div class="meta"><span>${again2()?'Jeszcze raz: ':''}${q.url?`<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.src)}</a>`:esc(q.src)}, zadanie ${esc(q.nr)}${q.pts?` (${q.pts} pkt)`:''}, ${LV[q.lvl]}</span><button class="help" id="fx">Wzory</button></div>
+ <div class="meta"><span>${again2()?'Jeszcze raz: ':''}${q.url?`<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.src)}</a>`:esc(q.src)}, zadanie ${esc(q.nr)}${q.pts?` (${q.pts} pkt)`:''}, ${LV[q.lvl]}</span>${s.duel?`<span class="help" id="clk">${clk(s.sec)}</span>`:'<button class="help" id="fx">Wzory</button>'}</div>
  <div class="q">${stem(q)}${q.img?`<button class="pic" id="zoom" aria-label="Powiększ rysunek"><img src="${esc(q.img)}" alt="Rysunek do zadania"></button>`:''}</div>${body}<div id="sol">${sol}</div></div><div class="dock ${cls}"><div class="wrap">${dock}</div></div>`};
 const vDone=()=>{const s=ses,n=streak(),d=day(),C=['#ffd23f','#ff5a45','#2f43e0','#7fe0b0','#ffb3d6'];return `${s.met||s.right===s.n?`<div class="conf" aria-hidden="true">${Array.from({length:36},(_,i)=>`<i style="left:${(i*37)%100}%;background:${C[i%5]};animation-delay:${(i%9)*.12}s"></i>`).join('')}</div>`:''}<div class="wrap done">${face(S.prof,true).replace('<svg','<svg class="hop"')}<h1>${s.met?`${n} ${pl(n,'dzień','dni','dni')} z rzędu!`:s.right===s.n?'Bezbłędnie!':'Seria skończona'}</h1>
  <div class="stats"><div><span class="num">${s.right}/${s.n}</span>za pierwszym</div><div><span class="num">+${s.xp}</span>${pl(s.xp,'punkt','punkty','punktów')}</div><div><span class="num">${Math.min(d.n,S.prof.goal)}/${S.prof.goal}</span>cel na dziś</div></div>
  ${s.right<s.n?'<p>Zadania z błędem poprawisz jeszcze w powtórce. Tak najłatwiej je zapamiętać.</p>':''}<button class="big" data-go="${s.kind||'all'}">Następna seria</button><button class="link" id="quit" style="margin:14px 0 0">Wróć na start</button></div>`};
 
-const IC={start:['Start','<path d="M4 12L13 4l9 8M7 10v11h12V10"/>'],list:['Arkusze','<path d="M6 3h11l4 4v16H6zM10 11h7M10 16h7"/>'],fx:['Ściąga','<path d="M20 5H7l7 8-7 8h13"/>'],prof:['Profil','<circle cx="13" cy="9" r="5"/><path d="M4 23c1-6 17-6 18 0"/>']};
-const draw=(keep)=>{const y=scrollY;nav.hidden=!!ses;app.innerHTML=ses?(ses.i<ses.ids.length?vQuiz():vDone()):{start:vStart,list:vList,fx:vFx,prof:vProf}[tab]();
+const clk=x=>{x=Math.round(x);return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+setInterval(()=>{const e=$('clk');if(e&&ses?.duel&&!ses.shown)e.textContent=clk(ses.sec+(Date.now()-ses.t0)/1000)},500);
+const uid=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),x=>(x%36).toString(36)).join('');
+const me=()=>{if(!S.prof.pid)S.prof={...S.prof,pid:uid(8)};return S.prof.pid};
+const DK={easy:['Łatwy',q=>q.bus&&q.lvl===1],mix:['Mieszany',q=>q.bus],hard:['Trudniejszy',q=>q.bus&&q.lvl>1]};
+let inv=null,dv=null,derr='';
+// Kod wyzwania: JSON w base64url. Dane z linku są obce, więc wszystko sprawdzamy.
+const enc=id=>{const d=S.duels[id],j=JSON.stringify([1,id,d.k,d.ids,Object.entries(d.pl).slice(0,30).map(([k,v])=>[k,...v])]);return btoa(String.fromCharCode(...new TextEncoder().encode(j))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const dec=t=>{try{const m=String(t).match(/w=([\w-]{20,9000})/)||String(t).trim().match(/^([\w-]{20,9000})$/);if(!m)return null;
+ const [v,id,k,ids,pl]=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)))),okId=x=>typeof x==='string'&&/^[a-z0-9]{8}$/.test(x);
+ if(v!==1||!okId(id)||!Object.hasOwn(DK,k)||!Array.isArray(ids)||ids.length!==5||new Set(ids).size!==5||!Array.isArray(pl)||!pl.length||pl.length>30)return null;
+ if(!ids.every(i=>Q.some(q=>q.id===i&&q.type!=='open')))return 'old';
+ const o={};for(const [a,n,sh,co,ac,ri,se] of pl){if(!okId(a)||!Number.isInteger(ri)||ri<0||ri>5||!Number.isInteger(se)||se<0||se>4500)return null;
+  o[a]=[String(n).slice(0,20)||'Gracz',Object.hasOwn(SH,sh)?sh:'tri',COL.includes(co)?co:COL[0],Object.hasOwn(AC,ac)?ac:'none',ri,se]}
+ return {id,k,ids,pl:o}}catch{return null}};
+const rankPl=d=>Object.entries(d.pl).sort(([,a],[,b])=>b[4]-a[4]||a[5]-b[5]);
+const avatar=v=>face({shape:v[1],col:v[2],acc:v[3]},v[4]>2);
+const board=d=>rankPl(d).map(([k,v],i,l)=>{const pos=l.findIndex(([,x])=>x[4]===v[4]&&x[5]===v[5])+1;return `<div class="pl ${k===S.prof.pid?'me':''} ${pos===1&&l.length>1?'first':''}"><span class="num">${pos}</span>${avatar(v)}<div><b>${esc(v[0])}</b>${k===S.prof.pid?'<small>Ty</small>':''}</div><div style="text-align:right"><b>${v[4]} z 5</b><small>${clk(v[5])}</small></div></div>`}).join('');
+const cmp=(a,b)=>Math.sign(a[4]-b[4])||Math.sign(b[5]-a[5]);
+const recv=t=>{const x=dec(t);derr='';if(x==='old'){derr='Ten pojedynek pochodzi z innej wersji aplikacji. Zamknij ją i otwórz ponownie z internetem.';return}
+ if(!x){derr='Nie rozpoznaję tego linku. Skopiuj całą wiadomość od znajomego.';return}
+ me();if(S.duels?.[x.id]){S.duels={...S.duels,[x.id]:addPl(S.duels[x.id],x.pl)};save();clearHash();dv=x.id;inv=null}else{inv=x;dv=null}};
+const clearHash=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)};
+const play=(id,k,ids,pl)=>{me();clearHash();inv=null;ses={duel:{id,k,pl},kind:'bus',ids,n:5,i:0,pick:null,shown:false,step:0,right:0,xp:0,met:false,combo:0,sec:0,t0:Date.now()};draw()};
+const newDuel=k=>play(uid(8),k,shuf(Q.filter(DK[k][1])).sort((a,b)=>rank(a)-rank(b)).slice(0,20).sort(()=>Math.random()-.5).slice(0,5).map(q=>q.id),{});
+const endDuel=()=>{const {id,k,pl}=ses.duel,p=S.prof;
+ S.duels={...S.duels,[id]:{ids:ses.ids,k,t:Date.now(),pl:{...pl,[me()]:[p.name||'Gracz',p.shape,p.col,p.acc,ses.right,Math.round(ses.sec)]}}};
+ const old=Object.entries(S.duels).sort((a,b)=>b[1].t-a[1].t).slice(0,60);S.duels=Object.fromEntries(old);save();ses=null;tab='duel';dv=id;draw()};
+const vDuel=()=>{const p=S.prof,D=S.duels||{};
+ if(inv){const [,v]=rankPl(inv)[0],n=Object.keys(inv.pl).length;return `<section class="hero"><div class="wrap" style="text-align:center"><div class="vs">${avatar(v)}<span class="num">VS</span>${face(p,true)}</div><h1>${esc(v[0])} rzuca Ci wyzwanie!</h1><p style="margin:8px 0 20px">Do pobicia: ${v[4]} z 5 w czasie ${clk(v[5])}${n>1?`. Gra już ${n} osób`:''}.</p><button class="big" id="accept">Przyjmij wyzwanie</button></div></section><div class="wrap">${nameBox()}<h2>Zasady</h2><p>Dostajesz te same 5 zadań. Wygrywa więcej dobrych odpowiedzi, a przy remisie krótszy czas. Zegar stoi, gdy czytasz wyjaśnienie.</p><button class="link" id="dback">Nie teraz</button></div>`}
+ if(dv&&D[dv]){const d=D[dv],l=rankPl(d),mi=d.pl[p.pid],w=l.length>1&&mi&&l.every(([k,v])=>k===p.pid||cmp(mi,v)>0),t=l.length>1&&mi&&!w&&l.every(([,v])=>cmp(mi,v)>=0);
+  return `<div class="wrap head"><h1>${l.length<2?`Twój wynik: ${mi?.[4]??0} z 5`:w?'Wygrywasz!':t?'Remis!':'Tym razem '+esc(l[0][1][0])}</h1><p style="margin:8px 0 18px">${l.length<2?'Wyślij wyzwanie i zobacz, kto to pobije.':'Wyślij wynik, żeby znajomi też zobaczyli tę tabelę.'}</p>${board(d)}<button class="big" id="dsend" style="margin-top:18px">${l.length<2?'Wyślij wyzwanie':'Wyślij wynik'}</button><button class="big" data-duel="${d.k}">${l.length<2?'Nowy pojedynek':'Rewanż na nowych zadaniach'}</button><button class="link" id="dback" style="margin-top:14px">Wszystkie pojedynki</button></div>`}
+ const F={};for(const d of Object.values(D)){const mi=d.pl[p.pid];if(!mi)continue;for(const [k,v] of Object.entries(d.pl)){if(k===p.pid)continue;const f=F[k]??={v,t:0,w:0,l:0,r:0};if(d.t>f.t){f.t=d.t;f.v=v}const c=cmp(mi,v);f[c>0?'w':c<0?'l':'r']++}}
+ const fr=Object.values(F).sort((a,b)=>b.w+b.l+b.r-a.w-a.l-a.r),L=Object.entries(D).sort((a,b)=>b[1].t-a[1].t).slice(0,15);
+ return `<div class="wrap head"><h1>Pojedynki</h1><p style="margin:8px 0 18px">Rozwiąż 5 zadań na czas i wyślij znajomym link. Dostaną dokładnie te same zadania.</p>${nameBox()}
+ <h2>Rzuć wyzwanie</h2><div class="tiles">${[['mix','#ffd23f',2],['easy','#7fe0b0',1],['hard','#ff9f8f',3]].map(([k,c,n])=>`<button class="tile" style="background:${c};${k==='mix'?'grid-column:1/-1':''}" data-duel="${k}">${k==='mix'?SW:LVI(n)}<span class="name">${DK[k][0]}</span><small style="margin-bottom:0">5 zadań bez kartki</small></button>`).join('')}</div>
+ <h2><label for="dcode">Masz link od znajomego?</label></h2><input id="dcode" placeholder="Wklej link lub całą wiadomość" autocomplete="off"><button class="big" id="dopen" style="margin-top:12px">Otwórz</button>${derr?`<p class="err" role="alert">${derr}</p>`:''}
+ ${fr.length?`<h2>Ty kontra znajomi</h2>${fr.map(f=>`<div class="pl" style="grid-template-columns:54px minmax(0,1fr) auto">${avatar(f.v)}<div><b>${esc(f.v[0])}</b><small>${f.r?`Remisy: ${f.r}`:`Pojedynki: ${f.w+f.l}`}</small></div><span class="num">${f.w} : ${f.l}</span></div>`).join('')}`:''}
+ ${L.length?`<h2>Ostatnie pojedynki</h2>${L.map(([id,d])=>{const l=rankPl(d),mi=d.pl[p.pid],dt=new Date(d.t),o=l.filter(([k])=>k!==p.pid).map(([,v])=>v[0]);return `<button class="row" data-dv="${id}"><span style="margin:0">${o.length?esc(o.slice(0,2).join(', '))+(o.length>2?` i ${o.length-2} więcej`:''):'Czeka na rywala'}<em>${mi?mi[4]+' z 5, ':''}${dt.getDate()}.${String(dt.getMonth()+1).padStart(2,'0')}</em></span></button>`}).join('')}`:''}</div>`};
+const nameBox=()=>S.prof.name?'':`<h2><label for="name">Jak masz na imię?</label></h2><input id="name" maxlength="20" autocomplete="given-name" placeholder="Zobaczą je znajomi">`;
+const SW='<svg viewBox="0 0 92 52" aria-hidden="true"><path d="M27 6Q30 1 33 6L55 42Q58 48 51 48H9Q2 48 5 42Z" fill="#ff5a45"/><circle cx="68" cy="28" r="21" fill="#2f43e0"/><g fill="#171a3d"><circle cx="25" cy="31" r="3"/><circle cx="36" cy="31" r="3"/></g><g fill="#fff"><circle cx="61" cy="26" r="3"/><circle cx="73" cy="26" r="3"/></g><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M25 39h11" stroke="#171a3d"/><path d="M61 35h12" stroke="#fff"/></g></svg>';
+const sendDuel=async b=>{const d=S.duels[dv],mi=d.pl[S.prof.pid],n=Object.keys(d.pl).length,url=location.href.split('#')[0]+'#w='+enc(dv),text=n<2?`Pojedynek z matmy: mam ${mi[4]} z 5 w ${clk(mi[5])}. Pobijesz?`:`Wyniki pojedynku z matmy: mam ${mi[4]} z 5 w ${clk(mi[5])}.`;
+ if(navigator.share){try{await navigator.share({title:'Matura na piątkę',text,url})}catch{}return}
+ try{await navigator.clipboard.writeText(text+' '+url);b.textContent='Skopiowano, wklej znajomym'}catch{open(`<h2>Skopiuj link</h2><p style="margin:0 16px;overflow-wrap:anywhere;user-select:all">${esc(url)}</p>`)}};
+
+const IC={start:['Start','<path d="M4 12L13 4l9 8M7 10v11h12V10"/>'],list:['Arkusze','<path d="M6 3h11l4 4v16H6zM10 11h7M10 16h7"/>'],duel:['Pojedynki','<path d="M5 4l13 14M21 4L8 18M5 16l6 6M21 16l-6 6M7 19l-3 3M19 19l3 3"/>'],fx:['Ściąga','<path d="M20 5H7l7 8-7 8h13"/>'],prof:['Profil','<circle cx="13" cy="9" r="5"/><path d="M4 23c1-6 17-6 18 0"/>']};
+const draw=(keep)=>{const y=scrollY;nav.hidden=!!ses;app.innerHTML=ses?(ses.i<ses.ids.length?vQuiz():vDone()):{start:vStart,list:vList,duel:vDuel,fx:vFx,prof:vProf}[tab]();
  const dk=app.querySelector('.dock');app.style.paddingBottom=dk?dk.offsetHeight+'px':'';
  nav.firstElementChild.innerHTML=Object.keys(IC).map(k=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 26 26" aria-hidden="true">${IC[k][1]}</svg>${IC[k][0]}</button>`).join('');scrollTo(0,keep?y:0)};
 const grade=ok=>{const q=cur(),k=ago(0),d={...day()},x=S.seen[q.id],re=again2(),g=re?(ok?5:0):ok?(q.type==='open'?20:10):2;ses.ok=ok;ses.xp+=g;ses.combo=ok?ses.combo+1:0;d.xp+=g;
- if(!re){ses.right+=ok?1:0;d.n++;if(!ok)ses.ids.push(q.id)}
+ if(!re){ses.right+=ok?1:0;d.n++;if(!ok&&!ses.duel)ses.ids.push(q.id)}
+ if(ses.duel)ses.sec+=Math.min(900,(Date.now()-ses.t0)/1000);
  if(!d.met&&d.n>=S.prof.goal){d.met=true;ses.met=true}S.days[k]=d;
  // Awans w powtórkach tylko, gdy zadanie było nowe albo przypadał jego termin.
  S.seen[q.id]={ok,t:Date.now(),box:!ok?0:re||!x?1:due(q)?Math.min(5,box(x)+1):box(x)};save()};
-const next=()=>{ses.i++;ses.pick=null;ses.shown=false;ses.step=0;delete ses.ok;draw()};
+const next=()=>{ses.i++;ses.t0=Date.now();if(ses.duel&&ses.i>=ses.n)return endDuel();ses.pick=null;ses.shown=false;ses.step=0;delete ses.ok;draw()};
 const open=h=>{dlg.innerHTML=h+'<button class="big" id="close">Wróć do zadania</button>';dlg.showModal();dlg.scrollTop=0};
 const toSol=()=>{const e=$('sol'),r=e.lastElementChild?.lastElementChild;if(r)scrollBy({top:Math.max(0,r.getBoundingClientRect().bottom-innerHeight+(app.querySelector('.dock')?.offsetHeight||0)+24),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;
- if(D.tab){tab=D.tab;draw()}
+ if(D.tab){tab=D.tab;dv=null;derr='';draw()}
+ else if(D.duel)newDuel(D.duel);
+ else if(D.dv){dv=D.dv;draw()}
+ else if(b.id==='accept')play(inv.id,inv.k,inv.ids,inv.pl);
+ else if(b.id==='dback'){inv=dv=null;clearHash();draw()}
+ else if(b.id==='dopen'){recv($('dcode').value);draw(!!derr)}
+ else if(b.id==='dsend')sendDuel(b);
+ else if(b.id==='giveup'){dlg.close();endDuel()}
  else if(D.go)start(D.go);
  else if(D.topic)start('t'+D.topic);
  else if(D.src){const s=[...new Set(Q.map(q=>q.src))][D.src];const l=Q.filter(q=>q.src===s),u=l.filter(q=>!S.seen[q.id]);go('all',(u.length?u:l).map(q=>q.id))}
@@ -218,6 +277,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(b.id==='zoom')open(`<h2>Rysunek</h2><div class="zoom"><img src="${esc(cur().img)}" alt="Rysunek do zadania"></div>`);
  else if(b.id==='close')dlg.close();
  else if(b.id==='next')next();
+ else if(b.id==='quit'&&ses?.duel)open('<h2>Zakończyć pojedynek?</h2><p style="margin:0 16px">Zadania bez odpowiedzi policzą się jako błędne.</p><button class="link" id="giveup" style="margin:10px 0 0">Zakończ teraz</button>');
  else if(b.id==='quit'){ses=null;tab='start';draw()}});
 document.addEventListener('input',e=>{if(e.target.id==='name'){S.prof={...S.prof,name:e.target.value.trim(),t:Date.now()};try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}});
 document.addEventListener('change',e=>{if(e.target.id==='name')push()});
@@ -228,7 +288,8 @@ const cloud=async()=>{try{const [db,user]=await Promise.all([window.claude?.use(
  const ref=db.doc('data/users/'+id+'/progress');let first=true;
  ref.onSnapshot(s=>{if(s.metadata?.fromCache)return;if(s.exists)S=merge(S,s.data());if(first){first=false;doc=ref;save()}else{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
   if(!ses&&tab!=='prof'&&Q.length)draw(true)},()=>{})}catch{}};
-const boot=async h=>{try{const r=await fetch('questions.json');if(!r.ok)throw 0;Q=await r.json();window.pics=[...new Set(Q.map(q=>q.img).filter(Boolean))].map(u=>Object.assign(new Image(),{src:u}));if(h?.tab){tab=h.tab;ses=h.ses?.ids.every(i=>Q.some(q=>q.id===i))?{step:0,combo:0,n:h.ses.ids.length,...h.ses}:null}draw();cloud()}catch{$('msg')&&($('msg').textContent='Nie udało się wczytać zadań. Sprawdź internet i otwórz aplikację ponownie.')}};
+const boot=async h=>{try{const r=await fetch('questions.json');if(!r.ok)throw 0;Q=await r.json();window.pics=[...new Set(Q.map(q=>q.img).filter(Boolean))].map(u=>Object.assign(new Image(),{src:u}));if(h?.tab){tab=h.tab;ses=h.ses?.ids.every(i=>Q.some(q=>q.id===i))?{step:0,combo:0,n:h.ses.ids.length,...h.ses}:null}if(location.hash.startsWith('#w=')){tab='duel';recv(location.hash)}draw();cloud()}catch{$('msg')&&($('msg').textContent='Nie udało się wczytać zadań. Sprawdź internet i otwórz aplikację ponownie.')}};
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#w=')&&!ses&&Q.length){tab='duel';recv(location.hash);draw()}});
 window.claude?.hot?.snapshot(()=>({tab,ses}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }

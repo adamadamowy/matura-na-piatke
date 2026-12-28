@@ -1,6 +1,6 @@
 # Matura na piątkę
 
-Aplikacja na telefon do ćwiczenia zadań z matury podstawowej z matematyki (maj 2023–2026): powtórki rozłożone w czasie, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności, seria do autobusu, streak i własna postać. Działa bez internetu.
+Aplikacja na telefon do ćwiczenia zadań z matury podstawowej z matematyki (maj 2023–2026): powtórki rozłożone w czasie, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności, seria do autobusu, pojedynki ze znajomymi przez link, streak i własna postać. Działa bez internetu.
 
 **Aplikacja:** https://adamadamowy.github.io/matura-na-piatke/
 
