@@ -1,0 +1,277 @@
+@biblia|Biblia (fragmenty)|autorzy natchnieni|Starożytność|księga święta|Rdz, Hi, Koh, Ps, Ap
+S: Zbiór ksiąg świętych judaizmu (Stary Testament) i chrześcijaństwa (Stary i Nowy Testament). Obok mitologii najważniejsze źródło motywów w kulturze europejskiej. Na maturze obowiązują fragmenty pięciu ksiąg.
+P: Księga Rodzaju: Bóg stwarza świat w sześć dni słowem, a siódmego odpoczywa. Człowiek powstaje na obraz Boży i ma panować nad ziemią.
+P: Grzech pierworodny: wąż kusi Ewę, pierwsi ludzie jedzą owoc z drzewa poznania dobra i zła. Tracą raj, poznają wstyd, trud, ból i śmierć.
+P: Kain z zazdrości zabija Abla. To pierwsza zbrodnia. Bóg wypędza Kaina, ale kładzie na nim znak chroniący przed zemstą.
+P: Księga Hioba: sprawiedliwy i bogaty Hiob traci majątek, dzieci i zdrowie, bo szatan chce dowieść, że jego wiara jest interesowna. Przyjaciele twierdzą, że cierpi za grzechy. Hiob pyta Boga o sens cierpienia, ale się Go nie wyrzeka i odzyskuje podwójnie to, co stracił.
+P: Księga Koheleta: mędrzec sprawdza mądrość, bogactwo, przyjemności i pracę. Uznaje, że wszystko przemija: „marność nad marnościami i wszystko marność”. Radzi cieszyć się chwilą jako darem Boga.
+P: Księga Psalmów: 150 pieśni modlitewnych, tradycyjnie przypisywanych Dawidowi. Są wśród nich psalmy pochwalne, dziękczynne, błagalne i pokutne.
+P: Apokalipsa św. Jana: symboliczna wizja końca świata. Pojawiają się czterej jeźdźcy, siedem pieczęci, siedem trąb, Bestia i Sąd Ostateczny. Kończy się zwycięstwem dobra i Nowym Jeruzalem.
+H: Adam i Ewa – pierwsi ludzie, symbol nieposłuszeństwa i utraconej niewinności
+H: Kain – pierwszy zabójca, uosobienie zazdrości i winy
+H: Hiob – sprawiedliwy, który cierpi niezawinienie i pozostaje wierny Bogu
+H: Kohelet – mędrzec rozważający marność i przemijanie
+H: Jan – autor wizji końca świata, tradycyjnie utożsamiany z apostołem
+M: Cierpienie: Hiob pokazuje, że może ono być próbą, a nie karą
+M: Przemijanie (vanitas): Kohelet, źródło motywu w baroku
+M: Wina i kara: Adam i Ewa, Kain
+M: Koniec świata: Apokalipsa jako kataklizm i zapowiedź odnowy
+K: teodycea – próba pogodzenia dobroci Boga z istnieniem zła
+K: psalm – pieśń modlitewna, w której częste są paralelizmy i apostrofy do Boga
+K: teocentryzm – Bóg w centrum świata i ludzkiego życia
+C: Treny Kochanowskiego (kryzys wiary po stracie), Dżuma Camusa (cierpienie niewinnych), Piosenka o końcu świata Miłosza (inna wizja końca świata)
+?Dlaczego cierpi Hiob?|Jego wiara zostaje poddana próbie|To kara za jego grzechy|Bluźnił przeciwko Bogu|Mści się na nim brat|Hiob jest sprawiedliwy. Szatan za zgodą Boga sprawdza, czy jego pobożność jest bezinteresowna.
+?Główna myśl Księgi Koheleta to|wszystko, co ziemskie, jest marnością|praca zapewnia nieśmiertelność|świat skończy się ogniem|bogactwo jest nagrodą za wiarę|„Marność nad marnościami” to motyw vanitas, przemijania dóbr doczesnych.
+?Ilu jeźdźców pojawia się w Apokalipsie św. Jana?|czterech|siedmiu|dwunastu|trzech|Czterej jeźdźcy zwiastują klęski, między innymi wojnę, głód i śmierć. Siedem to liczba pieczęci i trąb.
+?Co robi Bóg z Kainem po zabójstwie Abla?|Skazuje go na tułaczkę i naznacza|Od razu odbiera mu życie|Wybacza mu bez kary|Zamienia go w kamień|Znamię Kaina ma chronić go przed zabiciem przez innych.
+
+@mitologia|Mitologia, cz. I: Grecja|Jan Parandowski|Starożytność|zbiór mitów|wyd. 1924
+S: Opowieści starożytnych Greków o bogach, herosach i początkach świata, opracowane w XX wieku przez Parandowskiego. Mity tłumaczą świat i pokazują uniwersalne postawy, dlatego stale do nich wracamy.
+P: Powstanie świata: z Chaosu wyłaniają się Gaja (Ziemia) i Uranos (Niebo). Ich syn Kronos odbiera ojcu władzę, a jego samego pokonuje Zeus.
+P: Prometeusz lepi człowieka z gliny i łez, kradnie dla ludzi ogień. Zeus każe przykuć go do skał Kaukazu, gdzie orzeł (sęp) wyjada mu odrastającą wątrobę. Uwalnia go Herakles.
+P: Pandora otwiera naczynie, z którego wylatują na świat nieszczęścia. Na dnie zostaje nadzieja.
+P: Demeter i Kora (Persefona): Hades porywa córkę Demeter. Rozpacz matki sprawia, że ziemia jałowieje. Kora spędza część roku pod ziemią, co tłumaczy pory roku.
+P: Dedal i Ikar uciekają z Krety na skrzydłach z piór i wosku. Ikar wzlatuje zbyt blisko słońca i ginie.
+P: Syzyf za zdradzanie tajemnic bogów i oszukanie śmierci musi wiecznie wtaczać głaz pod górę.
+P: Orfeusz schodzi do Hadesu po Eurydykę. Ogląda się za wcześnie i traci ją na zawsze.
+P: Ród Labdakidów: Edyp nieświadomie zabija ojca Lajosa i żeni się z matką Jokastą. Gdy odkrywa prawdę, oślepia się.
+P: Wojna trojańska: Parys porywa Helenę, Grecy przez dziesięć lat oblegają Troję i zdobywają ją dzięki drewnianemu koniowi, pomysłowi Odyseusza.
+H: Prometeusz – buntownik, który poświęca się dla ludzi
+H: Ikar i Dedal – marzyciel i człowiek rozsądku
+H: Syzyf – symbol pracy bez końca i skutku
+H: Orfeusz – artysta, którego miłość jest silniejsza niż śmierć
+H: Herakles – heros, który wykonał dwanaście prac
+H: Demeter – cierpiąca matka
+M: Bunt: Prometeusz wobec Zeusa
+M: Fatum: Edyp nie może uciec przed przepowiednią
+M: Cierpienie matki: Demeter, Niobe
+M: Poświęcenie: Prometeusz, a w romantyzmie prometeizm Konrada
+K: prometeizm – bunt i cierpienie dla dobra ludzkości
+K: syzyfowa praca – trud bez efektu
+K: puszka Pandory, pięta Achillesa, koń trojański, stajnia Augiasza, nić Ariadny – związki frazeologiczne z mitów
+K: archetyp – pierwotny wzór postaci lub zachowania
+C: Dziady cz. III (prometeizm Konrada), Treny (Orfeusz, Niobe), Stary Prometeusz Herberta, Dżuma (praca Syzyfa)
+?Za co Zeus ukarał Prometeusza?|Za wykradzenie ognia dla ludzi|Za porwanie Persefony|Za zabicie Uranosa|Za oszukanie śmierci|Śmierć oszukał Syzyf, Persefonę porwał Hades.
+?Co tłumaczy mit o Demeter i Korze?|Następowanie pór roku|Powstanie człowieka|Przyczynę wojny trojańskiej|Pochodzenie ognia|Gdy Kora jest w Hadesie, Demeter smuci się i nastaje zima.
+?Dlaczego Orfeusz stracił Eurydykę?|Obejrzał się, zanim wyszli z podziemi|Zapomniał drogi powrotnej|Hades nigdy nie zgodził się jej oddać|Eurydyka nie chciała wrócić|Złamał warunek, by nie patrzeć za siebie.
+?Postawa prometejska oznacza|bunt i poświęcenie dla dobra ludzi|bierne poddanie się losowi|dążenie do przyjemności|pracę, która nie daje efektu|Praca bez efektu to praca syzyfowa.
+
+@iliada|Iliada (fragmenty)|Homer|Starożytność|epos|VIII w. p.n.e.
+S: Epos o kilkudziesięciu dniach dziesiątego roku wojny trojańskiej. Tematem jest gniew Achillesa i jego skutki.
+P: Agamemnon odbiera Achillesowi brankę Bryzejdę. Urażony heros przestaje walczyć i Grecy zaczynają przegrywać.
+P: Patroklos, przyjaciel Achillesa, rusza do boju w jego zbroi. Zabija go Hektor, najdzielniejszy z Trojan.
+P: Hektor żegna się z żoną Andromachą i synkiem. Wie, że może zginąć, ale honor nie pozwala mu unikać walki.
+P: Achilles wraca, by pomścić przyjaciela. Hefajstos wykuwa mu nową zbroję i tarczę.
+P: Achilles zabija Hektora i bezcześci jego ciało, włócząc je za rydwanem.
+P: Król Priam przychodzi nocą do obozu wroga i błaga o zwłoki syna. Achilles wzrusza się, bo myśli o własnym ojcu, i oddaje ciało. Epos kończy pogrzeb Hektora.
+H: Achilles – najdzielniejszy z Greków, porywczy, dumny, zdolny jednak do współczucia
+H: Hektor – obrońca Troi, wzór wojownika, męża i ojca
+H: Priam – król Troi, ojciec, który upokarza się z miłości do syna
+H: Patroklos – przyjaciel Achillesa
+H: Agamemnon – wódz Greków
+M: Ojcostwo: Priam u Achillesa
+M: Zemsta i gniew: Achilles po śmierci Patroklosa
+M: Honor i obowiązek: Hektor
+M: Wojna: przynosi sławę, ale i cierpienie obu stronom
+K: epos homerycki – utwór wierszem o losach herosów na przełomowym tle
+K: inwokacja – rozbudowana apostrofa do bóstwa na początku utworu
+K: porównanie homeryckie – rozbudowane, z samodzielnym obrazem w drugim członie
+K: stałe epitety, na przykład „szybkonogi Achilles”
+C: Pan Tadeusz (epopeja), Pieśń o Rolandzie (wzór rycerza), Zdążyć przed Panem Bogiem (inne spojrzenie na bohaterstwo)
+?Główny temat Iliady to|gniew Achillesa i jego skutki|powrót Odyseusza do domu|zdobycie Troi dzięki koniowi|porwanie Heleny|Powrót Odyseusza opisuje Odyseja. Upadku Troi Iliada nie pokazuje.
+?Po co Priam idzie do Achillesa?|Aby odzyskać ciało Hektora|Aby zawrzeć pokój|Aby go zabić|Aby oddać Helenę|To jedna z najbardziej poruszających scen: ojciec całuje ręce zabójcy syna.
+?Co skłania Achillesa do powrotu do walki?|Śmierć Patroklosa|Prośba Heleny|Rozkaz Zeusa|Zdrada Hektora|Kieruje nim zemsta za przyjaciela.
+?Porównanie homeryckie to|rozbudowane porównanie z samodzielnym obrazem|zwrot do Muzy|stałe określenie bohatera|wyolbrzymienie|Zwrot do Muzy to inwokacja, a stałe określenie to stały epitet.
+
+@antygona|Antygona|Sofokles|Starożytność|tragedia antyczna|ok. 442 r. p.n.e.
+S: Tragedia o konflikcie między prawem boskim a państwowym. Antygona grzebie brata wbrew zakazowi króla Kreona.
+P: Synowie Edypa, Eteokles i Polinejkes, giną w bratobójczej walce o Teby. Kreon każe uroczyście pochować Eteoklesa, a Polinejkesa uznaje za zdrajcę i zakazuje pogrzebu pod karą śmierci.
+P: Antygona postanawia pogrzebać brata. Siostra Ismena boi się jej pomóc.
+P: Straż chwyta Antygonę na gorącym uczynku. Przed Kreonem powołuje się ona na wieczne prawa bogów: „Współkochać przyszłam, nie współnienawidzić”.
+P: Hajmon, syn Kreona i narzeczony Antygony, prosi ojca o rozwagę. Kreon trwa przy swoim i każe zamurować Antygonę w grocie.
+P: Wróżbita Tyrezjasz ostrzega, że bogowie są zagniewani. Kreon ustępuje, ale za późno.
+P: Antygona odbiera sobie życie. Po niej umierają Hajmon i Eurydyka, żona Kreona. Król zostaje sam ze świadomością winy.
+H: Antygona – córka Edypa, odważna, wierna miłości siostrzanej i prawu bogów
+H: Kreon – król Teb, stawia rację stanu ponad wszystko, pyszny i nieugięty
+H: Ismena – siostra Antygony, uległa i ostrożna, później chce dzielić jej los
+H: Hajmon – syn Kreona, rozdarty między ojcem a ukochaną
+H: Tyrezjasz – niewidomy wróżbita, który widzi prawdę
+M: Prawo boskie a ludzkie: czy zawsze trzeba słuchać władzy?
+M: Bunt: Antygona świadomie płaci za niego życiem
+M: Władza: Kreon pokazuje, do czego prowadzi pycha rządzącego
+M: Błędna ocena sytuacji: Kreon zbyt późno rozumie pomyłkę
+K: konflikt tragiczny – starcie dwóch równorzędnych racji, każdy wybór prowadzi do klęski
+K: hybris – pycha; hamartia – błędna ocena sytuacji; fatum – nieuchronny los
+K: katharsis – oczyszczenie widza przez litość i trwogę
+K: zasada trzech jedności – czasu, miejsca i akcji
+K: chór – komentuje wydarzenia
+C: Makbet (władza i wina), Dziady cz. III (bunt), Antygona w Nowym Jorku Głowackiego (współczesne nawiązanie)
+?Dlaczego Antygona łamie zakaz Kreona?|Uważa prawo boskie za ważniejsze od królewskiego|Chce zdobyć tron|Mści się za Eteoklesa|Namawia ją Ismena|Obowiązek pochowania zmarłego należał do odwiecznych praw bogów.
+?Hybris to|pycha bohatera|oczyszczenie uczuć widza|nieuchronny los|pieśń chóru|Hybris Kreona prowadzi do jego klęski. Oczyszczenie to katharsis.
+?Kto ostrzega Kreona, że obraził bogów?|Tyrezjasz|Hajmon|Ismena|Strażnik|Niewidomy wróżbita przepowiada nieszczęście i skłania króla do zmiany decyzji.
+?Jak kończy Kreon?|Zostaje sam, z poczuciem winy|Ginie z ręki syna|Popełnia samobójstwo|Zostaje wygnany przez lud|Traci syna i żonę. Żyje, ale jest złamany.
+?Konflikt tragiczny polega na tym, że|obie racje są ważne i każdy wybór prowadzi do klęski|dobro zawsze zwycięża zło|bohater nie wie, co robi|bogowie walczą ze sobą|To podstawa tragizmu w Antygonie.
+
+@lament|Lament świętokrzyski (fragmenty)|autor nieznany|Średniowiecze|plankt (skarga)|XV w.
+S: Monolog Matki Boskiej stojącej pod krzyżem. Maryja mówi tu jak zwykła, zrozpaczona matka. Utwór znany też jako „Posłuchajcie, bracia miła”.
+P: Maryja zwraca się do ludzi i prosi, by wysłuchali jej skargi oraz współczuli jej w Wielki Piątek.
+P: Mówi do Syna: chciałaby mu ulżyć, podtrzymać głowę, otrzeć krew, dać pić, ale nie może go dosięgnąć.
+P: Ma żal do anioła Gabriela: zapowiadał radość, a spotkało ją cierpienie.
+P: Zwraca się do wszystkich matek, by modliły się, żeby nie spotkał ich taki los.
+H: Matka Boska – cierpiąca matka, ukazana po ludzku, a nie jako królowa niebios
+H: Chrystus – umierający syn
+M: Cierpienie matki: jedno z najważniejszych ujęć w literaturze polskiej
+M: Bezradność wobec śmierci bliskiej osoby
+K: Stabat Mater Dolorosa – motyw matki bolejącej pod krzyżem
+K: plankt – średniowieczna pieśń żałobna, lament
+K: apostrofa i zdrobnienia (na przykład „synku”) budują emocjonalny, intymny ton
+K: humanizacja – uczłowieczenie postaci świętej
+C: Bogurodzica (Maryja jako pośredniczka), Dziady cz. III (pani Rollison), Stabat Mater Wittlina, Treny
+?Jak przedstawiono Maryję w Lamencie świętokrzyskim?|Jako cierpiącą, ziemską matkę|Jako królową niebios|Jako pośredniczkę między ludźmi a Bogiem|Jako surową sędzię|Pośredniczką jest Maryja w Bogurodzicy. Tu dominuje ludzki ból.
+?Motyw matki bolejącej pod krzyżem to|Stabat Mater|danse macabre|ars moriendi|vanitas|Danse macabre to taniec śmierci, ars moriendi to sztuka umierania.
+?Do kogo Maryja ma żal o niespełnioną obietnicę radości?|Do anioła Gabriela|Do świętego Piotra|Do Józefa|Do Heroda|To Gabriel zapowiadał jej szczęście przy zwiastowaniu.
+
+@polikarp|Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)|autor nieznany|Średniowiecze|dialog wierszowany|XV w.
+S: Uczony Polikarp chce zobaczyć Śmierć. Ta ukazuje mu się jako rozkładające się ciało kobiety i tłumaczy, że nikt przed nią nie ucieknie.
+P: Mistrz Polikarp prosi Boga, by mógł zobaczyć Śmierć. Spotyka ją w pustym kościele.
+P: Śmierć wygląda odrażająco: jest chuda, blada, ma odpadający nos i trzyma kosę. Polikarp mdleje ze strachu.
+P: Śmierć odpowiada na pytania. Pojawiła się na świecie przez grzech Adama i Ewy, a swoją moc ma od Boga.
+P: Wylicza tych, których zabierze: królów, duchownych, lekarzy, kupców, bogatych i biednych. Wyśmiewa ich wady.
+P: Ludzie dobrzy nie muszą się jej bać, bo czeka ich niebo.
+H: Mistrz Polikarp – uczony, ciekawy, ale przerażony i bezradny
+H: Śmierć – pewna siebie, ironiczna, dowcipna, odpychająca
+M: Równość wobec śmierci: stan i majątek nie mają znaczenia
+M: Przemijanie i pamięć o śmierci
+M: Satyra na społeczeństwo: wady duchownych, sędziów i lekarzy
+K: danse macabre – taniec śmierci, w którym uczestniczą wszystkie stany
+K: memento mori – pamiętaj o śmierci
+K: groteska – połączenie grozy i komizmu
+K: personifikacja – uosobienie śmierci
+C: Dżuma (wszyscy równi wobec zarazy), Kohelet (marność), Makbet (rozważania o przemijaniu), malarstwo z motywem danse macabre
+?Czego uczy Śmierć w rozmowie z Polikarpem?|Wobec śmierci wszyscy są równi|Uczeni żyją dłużej|Bogaci mogą ją przekupić|Śmierć omija duchownych|To przesłanie motywu danse macabre.
+?Śmierć ma w utworze postać|rozkładającego się ciała kobiety z kosą|pięknej młodej dziewczyny|rycerza na koniu|anioła|Naturalistyczny, odpychający opis ma budzić grozę i przypominać o marności ciała.
+?Połączenie grozy z komizmem w tym utworze to|groteska|patos|sielanka|oniryzm|Śmierć jest straszna, a zarazem rubaszna i dowcipna.
+
+@roland|Pieśń o Rolandzie (fragmenty)|autor nieznany|Średniowiecze|epos rycerski (chanson de geste)|ok. XI/XII w.
+S: Francuska pieśń o rycerzu Karola Wielkiego. Roland ginie w wąwozie Roncevaux i staje się wzorem rycerza chrześcijańskiego.
+P: Wojska Karola Wielkiego wracają z wyprawy do Hiszpanii. Zdrajca Ganelon spiskuje z Saracenami przeciwko Rolandowi, swojemu pasierbowi.
+P: Roland dowodzi tylną strażą. W wąwozie Roncevaux atakuje ją ogromna armia.
+P: Przyjaciel Oliwier radzi zadąć w róg i wezwać pomoc. Roland odmawia, bo uważa to za hańbę.
+P: Rycerze giną. Roland dmie w róg dopiero, gdy jest za późno.
+P: Przed śmiercią próbuje zniszczyć miecz Durendal, aby nie wpadł w ręce wroga. Kładzie się twarzą ku Hiszpanii, wyznaje grzechy i podaje Bogu rękawicę.
+P: Aniołowie zabierają jego duszę do raju. Karol mści się na wrogach, a Ganelon zostaje ukarany.
+H: Roland – odważny, wierny, honorowy, ale też dumny
+H: Oliwier – przyjaciel, rozważny i mądry
+H: Karol Wielki – idealny władca chrześcijański
+H: Ganelon – zdrajca
+M: Wzór rycerza: służba Bogu, władcy i ojczyźnie
+M: Dobra śmierć (ars moriendi)
+M: Honor a rozsądek: Roland i Oliwier
+M: Zdrada: Ganelon
+K: feudalna relacja z Bogiem – rękawica to znak hołdu, jaki wasal składa seniorowi
+K: etos rycerski – zbiór zasad: odwaga, honor, wiara, wierność
+K: parenetyka – literatura stawiająca wzory do naśladowania
+C: Iliada (Hektor i Achilles), Potop (Kmicic i obrona ojczyzny), Zdążyć przed Panem Bogiem (polemika z piękną śmiercią)
+?Dlaczego Roland nie chce zadąć w róg?|Uważa wezwanie pomocy za hańbę|Róg jest zniszczony|Zabrania mu tego Karol|Nie zauważa ataku|Decyduje duma i pojęcie honoru. Oliwier radzi inaczej.
+?Co oznacza podanie Bogu rękawicy?|Hołd wasala wobec seniora|Wyzwanie na pojedynek|Prośbę o zemstę|Bunt przeciwko Bogu|Człowiek średniowiecza pojmował więź z Bogiem na wzór feudalny.
+?Kto zdradza Rolanda?|Ganelon|Oliwier|Karol Wielki|Arcybiskup Turpin|Ganelon jest ojczymem Rolanda i zmawia się z Saracenami.
+?Śmierć Rolanda jest przykładem|ars moriendi|danse macabre|carpe diem|deus ex machina|Umiera godnie: wyznaje grzechy, myśli o ojczyźnie i Bogu.
+
+@makbet|Makbet|William Szekspir|Renesans|tragedia szekspirowska|ok. 1606
+S: Zasłużony rycerz pod wpływem przepowiedni, ambicji i żony zabija króla, by zdobyć tron. Jedna zbrodnia pociąga następne i niszczy go od środka.
+P: Trzy wiedźmy przepowiadają Makbetowi, że zostanie tanem Kawdoru i królem, a Bankowi, że da początek królom. Pierwsza część szybko się sprawdza.
+P: Lady Makbet namawia wahającego się męża do zabicia króla Dunkana, który gości w ich zamku. Makbet morduje go we śnie.
+P: Synowie króla, Malkolm i Donalbain, uciekają, więc podejrzenie pada na nich. Makbet zostaje królem.
+P: Boi się przepowiedni o potomkach Banka i zleca jego zabójstwo. Syn Banka, Fleance, ucieka. Na uczcie Makbet widzi ducha ofiary.
+P: Wiedźmy uspokajają go: nie zabije go nikt zrodzony z kobiety, jest bezpieczny, dopóki las Birnam nie podejdzie pod Dunzynan. Makbet każe zabić żonę i dzieci Makdufa.
+P: Lady Makbet popada w obłęd, lunatykuje i próbuje zmyć z rąk niewidzialną krew. Umiera.
+P: Żołnierze Malkolma maskują się gałęziami z lasu Birnam. Makbeta zabija Makduf, który został wycięty z łona matki przed czasem. Królem zostaje Malkolm.
+H: Makbet – dzielny wódz, który staje się tyranem; pełen lęku i wyrzutów
+H: Lady Makbet – ambitna, początkowo silniejsza od męża, później zniszczona przez winę
+H: Banko – przyjaciel Makbeta, uczciwy, ofiara zbrodni
+H: Makduf – szlachcic, który mści rodzinę i pokonuje tyrana
+H: Dunkan – dobry król
+M: Władza i ambicja: niszczą człowieka, gdy nie ma granic moralnych
+M: Zbrodnia i wina: krew, której nie da się zmyć
+M: Psychologiczne skutki zła: halucynacje, bezsenność, obłęd
+M: Wolna wola a przeznaczenie: czarownice kuszą, ale wybiera Makbet
+M: Relacja z drugą osobą: wpływ Lady Makbet
+K: tragedia szekspirowska – zerwanie z trzema jednościami, sceny zbiorowe, fantastyka, mieszanie tragizmu z komizmem
+K: Makbet jest bohaterem dynamicznym – zmienia się od rycerza do tyrana
+K: symbolika krwi, nocy i snu
+C: Zbrodnia i kara (sumienie), Balladyna (zbrodnia dla władzy), Antygona (Kreon), psychologia winy
+?Kto namawia Makbeta do zabicia Dunkana?|Lady Makbet|Banko|Makduf|Malkolm|Zarzuca mu brak męstwa i planuje zbrodnię.
+?Co dzieje się z Lady Makbet?|Popada w obłęd z powodu winy|Zostaje królową po śmierci męża|Ginie z ręki Makdufa|Ucieka do Anglii|Lunatykuje i próbuje zmyć krew z rąk.
+?Dlaczego Makduf może zabić Makbeta?|Nie został zrodzony w naturalny sposób|Ma zaczarowany miecz|Jest synem wiedźmy|Pomaga mu duch Banka|Wycięto go z łona matki, więc przepowiednia go nie obejmuje.
+?Cechą tragedii szekspirowskiej jest|zerwanie z zasadą trzech jedności|obecność chóru komentującego akcję|wyłącznie dwóch aktorów na scenie|brak fantastyki|Akcja trwa długo i toczy się w wielu miejscach, pojawiają się duchy i wiedźmy.
+?Czyjego ducha widzi Makbet podczas uczty?|Banka|Dunkana|Fleance’a|Kawdora|Zjawa jest znakiem wyrzutów sumienia.
+
+@skapiec|Skąpiec|Molier|Barok / klasycyzm|komedia|1668
+S: Komedia o Harpagonie, bogaczu ogarniętym manią oszczędzania. Pieniądze są dla niego ważniejsze niż dzieci i miłość.
+P: Harpagon ukrywa w ogrodzie szkatułkę z pieniędzmi i podejrzewa wszystkich o kradzież.
+P: Jego dzieci mają własne plany: Eliza kocha Walerego, który udaje zarządcę domu, a Kleant kocha ubogą Mariannę.
+P: Harpagon chce wydać Elizę za starego Anzelma, bo ten nie żąda posagu. Sam zamierza ożenić się z Marianną.
+P: Kleant szuka pożyczki i odkrywa, że lichwiarzem jest jego własny ojciec.
+P: Służący Strzałka wykopuje szkatułkę. Harpagon rozpacza po niej jak po ukochanej osobie.
+P: Okazuje się, że Anzelm jest ojcem Walerego i Marianny. Harpagon odzyskuje szkatułkę i zgadza się na oba śluby, bo zapłaci za nie Anzelm.
+H: Harpagon – skąpiec, lichwiarz, tyran domowy, śmieszny i odpychający
+H: Kleant – syn, rozrzutny, zbuntowany wobec ojca
+H: Eliza – córka, zakochana w Walerym
+H: Walery – udaje sługę i pochlebcę, by być blisko Elizy
+H: Frozyna – swatka i intrygantka
+H: Strzałka – sprytny służący Kleanta
+M: Pieniądz: niszczy więzi rodzinne
+M: Konflikt pokoleń: ojciec i dzieci
+M: Obsesja: jedna namiętność wypiera człowieczeństwo
+K: komedia charakterów – śmieszność wynika z wyolbrzymionej cechy bohatera
+K: komizm postaci, sytuacji i słowa
+K: hiperbola – wyolbrzymienie skąpstwa
+C: Zemsta (komizm, spór), Lalka (pieniądz i uczucie), satyry Krasickiego (śmiech jako nauka)
+?Dlaczego Harpagon chce wydać córkę za Anzelma?|Anzelm nie żąda posagu|Eliza go kocha|Anzelm jest jego bratem|Chce pojednać rody|„Bez posagu!” to jego koronny argument.
+?Od kogo Kleant próbuje nieświadomie pożyczyć pieniądze?|Od własnego ojca|Od Anzelma|Od Walerego|Od Frozyny|Scena ujawnia, że Harpagon jest lichwiarzem.
+?Skąpiec to komedia charakterów, ponieważ|komizm wynika z wyolbrzymionej wady bohatera|wszyscy bohaterowie się kłócą|akcja toczy się w jednym miejscu|kończy się ślubem|Skąpstwo Harpagona napędza całą akcję.
+?Co Harpagon ceni najbardziej?|Szkatułkę z pieniędzmi|Mariannę|Swoje dzieci|Honor rodu|Gdy ją traci, mówi o niej jak o bliskiej osobie.
+
+@satyra|Satyry (wybrana satyra)|Ignacy Krasicki|Oświecenie|satyra|1779 i 1784
+S: Wierszowane utwory ośmieszające wady ludzi i społeczeństwa. Najczęściej omawia się Pijaństwo, Żonę modną, Świat zepsuty i Do króla.
+P: Pijaństwo: dialog dwóch znajomych. Jeden opowiada, jak impreza zakończyła się awanturą, i wysłuchuje pochwały trzeźwości. Zgadza się z nią, po czym idzie się napić wódki.
+P: Żona modna: pan Piotr żeni się dla posagu z kobietą zapatrzoną w zagraniczną modę. Żona przebudowuje dom, wydaje bale i trwoni majątek. Na końcu wybucha pożar.
+P: Świat zepsuty: oskarżycielski monolog o upadku obyczajów. Ojczyzna porównana jest do tonącego okrętu, którego nie wolno opuścić.
+P: Do króla: pozornie krytykuje Stanisława Augusta, a w rzeczywistości ośmiesza sarmackich przeciwników reform.
+H: Pijak – zna argumenty, ale nie zmienia postępowania
+H: Pan Piotr i żona modna – chciwość kontra próżność i rozrzutność
+H: Moralista ze Świata zepsutego – gorzki patriota
+M: Wady narodowe: pijaństwo, rozrzutność, ślepe naśladowanie obcych
+M: Troska o ojczyznę
+M: Rozum a słabość człowieka
+K: satyra – utwór ośmieszający wady, by je poprawić
+K: dydaktyzm – literatura ma uczyć i wychowywać
+K: ironia – sens ukryty przeciwny do dosłownego
+C: bajki Krasickiego, Skąpiec (śmiech z wad), Wesele i Tango (krytyka społeczeństwa), epoka stanisławowska
+?Jak kończy się rozmowa w satyrze Pijaństwo?|Rozmówca mimo argumentów idzie się napić|Rozmówca postanawia nie pić|Obaj idą do króla|Dochodzi do pojedynku|Puenta pokazuje, że sama wiedza nie wystarcza do zmiany.
+?Dlaczego pan Piotr ożenił się z żoną modną?|Dla posagu|Z miłości|Z rozkazu króla|Z litości|Satyra ośmiesza także jego chciwość.
+?Celem satyry jest|ośmieszenie wad, aby je naprawić|pochwała bohatera|opis przyrody|wyrażenie miłości|To typowy dla oświecenia dydaktyzm.
+?Do czego porównana jest ojczyzna w Świecie zepsutym?|Do tonącego okrętu|Do chorego drzewa|Do płonącego domu|Do matki|Poeta wzywa, by ratować okręt, a nie z niego uciekać.
+
+@bajki|Bajki|Ignacy Krasicki|Oświecenie|bajka|1779
+S: Krótkie, wierszowane utwory z morałem. Pod postaciami zwierząt pokazują ludzkie wady i zasady rządzące światem.
+P: Jagnię i wilcy: wilki zjadają jagnię bez powodu. Silniejszy zawsze znajdzie pretekst.
+P: Ptaszki w klatce: młody czyżyk nie rozumie płaczu starego, bo urodził się w niewoli. To utwór o wartości wolności, nawiązuje do rozbiorów.
+P: Szczur i kot: pyszny szczur chwali się znaczeniem i zostaje zjedzony. Pycha gubi.
+P: Kruk i lis: lis pochlebstwem wyłudza ser. Uważaj na pochlebców.
+P: Dewotka: modli się i jednocześnie bije służącą. Krytyka fałszywej pobożności.
+P: Przyjaciele: zajączek liczył na wielu przyjaciół, a w potrzebie nikt mu nie pomógł. Prawdziwa przyjaźń sprawdza się w biedzie.
+H: Wilk – przemoc, siła
+H: Jagnię – niewinność, bezbronność
+H: Lis – spryt i fałsz
+H: Szczur, kruk – pycha i próżność
+M: Prawo silniejszego
+M: Wolność i niewola
+M: Pozory i obłuda
+K: alegoria – obraz o jednym, umownym znaczeniu, na przykład lis oznacza spryt
+K: morał – pouczenie podane wprost albo do odgadnięcia
+K: epigramat – bajka bardzo krótka; bajka narracyjna – rozbudowana
+C: satyry, Pieśń Kochanowskiego o władcach, Rok 1984 (przemoc władzy)
+?Jaki morał płynie z bajki Jagnię i wilcy?|Silniejszy zawsze znajdzie powód do przemocy|Warto być sprytnym|Zgoda buduje|Pośpiech jest zły|Wilki odpowiadają: „Smacznyś, słaby i w lesie”.
+?O czym mówi bajka Ptaszki w klatce?|O wartości wolności|O głodzie|O przyjaźni|O próżności|Stary czyżyk pamięta wolność, młody jej nie zna.
+?Alegoria różni się od symbolu tym, że|ma jedno, ustalone znaczenie|ma wiele znaczeń|występuje tylko w prozie|zawsze jest porównaniem|Symbol jest wieloznaczny.

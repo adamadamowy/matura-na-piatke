@@ -1,13 +1,26 @@
 # Matura na piątkę
 
-Aplikacja na telefon do ćwiczenia zadań z matury podstawowej z matematyki (maj 2023–2026): powtórki rozłożone w czasie, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności, seria do autobusu, pojedynki ze znajomymi przez link, streak i własna postać. Działa bez internetu.
+Aplikacja na telefon do nauki do matury z trzech przedmiotów. Na starcie wybierasz przedmiot:
+
+- **Polski:** opracowania 34 lektur (streszczenie, bohaterowie, motywy, pojęcia, konteksty), epoki, środki językowe, notatka i wypracowanie krok po kroku, krótkie pytania oraz zadania z arkuszy 2023–2026.
+- **Matematyka:** zadania z matury podstawowej 2023–2026, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności.
+- **Angielski:** podstawa i rozszerzenie osobno, krótkie zadania, zadania z arkuszy 2023–2026, tematy wypowiedzi pisemnych, ściągi.
+
+Do tego powtórki rozłożone w czasie, pojedynki ze znajomymi przez link, wspólny streak i własna postać. Działa bez internetu.
 
 **Aplikacja:** https://adamadamowy.github.io/matura-na-piatke/
 
 **Instalacja na iPhonie:** otwórz link w Safari → Udostępnij → „Do ekranu początkowego”.
 
-Treść zadań: arkusze CKE, pobrane z [arkusze.pl](https://arkusze.pl). Rozwiązania i podział na poziomy: opracowanie własne z pomocą Claude. To nie jest oficjalna aplikacja CKE.
+Treść zadań i klucze: arkusze CKE, pobrane z [arkusze.pl](https://arkusze.pl). Pominięte są zadania ze słuchu i te, które wymagają obrazu. Opracowania lektur, krótkie ćwiczenia, plany wypracowań i wyjaśnienia: opracowanie własne z pomocą Claude. To nie jest oficjalna aplikacja CKE.
 
 ## Dla rozwijających
 
-Gotowa strona leży w głównym folderze. Źródła są w `zrodla/`: `build_questions.py` tworzy `questions.json`, a `build_iphone.py` składa wersję instalowaną w głównym folderze.
+Gotowa strona leży w głównym folderze, źródła w `zrodla/`:
+
+- `build_questions.py` tworzy `questions.json` (matematyka),
+- `build_polski.py <folder>` tworzy `polski.json` z plików `lektury_*.txt` i `polski_dane.py`,
+- `build_angielski.py <folder>` tworzy `angielski.json` z `angielski_dane.py`,
+- `build_iphone.py <katex/dist> <fonty> .` składa wersję instalowaną. Uruchom go po każdej zmianie.
+
+`<folder>` to arkusze i klucze z arkusze.pl zamienione na tekst (`pdftotext -layout`).

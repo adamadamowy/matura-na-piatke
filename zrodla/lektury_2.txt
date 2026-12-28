@@ -1,0 +1,282 @@
+@ballady|Ballady, w tym Romantyczność|Adam Mickiewicz|Romantyzm|ballada|1822
+S: Tom Ballady i romanse rozpoczął w Polsce romantyzm. Utwory łączą fantastykę, ludowe wierzenia i tajemniczą przyrodę.
+P: Romantyczność: w biały dzień Karusia rozmawia ze zmarłym ukochanym, Jasieńkiem. Tłum jej wierzy. Starzec ze „szkiełkiem” wyśmiewa duchy, a narrator bierze stronę dziewczyny: „Czucie i wiara silniej mówi do mnie / Niż mędrca szkiełko i oko”.
+P: Świteź: z jeziora wyłania się niewiasta, która opowiada o zatopionym mieście. Mieszkanki wolały zginąć, niż wpaść w ręce wroga, i zamieniły się w kwiaty.
+P: Świtezianka: strzelec przysięga dziewczynie wierność, a potem ulega pokusie nieznajomej z jeziora. To ta sama dziewczyna. Ponosi karę.
+P: Lilije: żona zabija męża i sadzi na grobie lilie. Zmarły wraca, gdy ma wziąć ślub, i zabiera winnych pod ziemię.
+H: Karusia – dziewczyna, która widzi świat duchowy
+H: Starzec – racjonalista, przedstawiciel oświecenia
+H: Narrator – romantyk, wierzy uczuciu
+M: Spór romantyków z klasykami: serce kontra rozum
+M: Wina i kara: w balladach sprawiedliwość wymierzają natura i duchy
+M: Miłość silniejsza niż śmierć
+K: ballada – gatunek synkretyczny, łączy epikę, lirykę i dramat
+K: ludowość – prawda moralna i wierzenia ludu jako źródło wiedzy
+K: motto z Hamleta: „Zdaje mi się, że widzę… gdzie? Przed oczyma duszy mojej”
+C: Dziady cz. II (obrzęd i kara), Balladyna (wątki ludowe), Hamlet, spór Mickiewicza z Janem Śniadeckim
+?Kto w Romantyczności reprezentuje rozum i naukę?|Starzec|Karusia|Jasieńko|Narrator|Starzec ufa „szkiełku i oku”, odrzuca świat duchów.
+?Ballada to gatunek|łączący epikę, lirykę i dramat|wyłącznie liryczny|dramatyczny z chórem|epicki pisany prozą|To przykład synkretyzmu rodzajowego.
+?Co przesądza o winie strzelca w Świteziance?|Złamana przysięga wierności|Zabójstwo|Kradzież|Pycha wobec Boga|Krzywoprzysięstwo zostaje ukarane.
+?Romantyczność jest programowa, bo|przedstawia zasady nowej epoki|opisuje historię Polski|uczy pisania wierszy|jest najdłuższą balladą|Uczucie i wiara stają się ważniejsze od rozumu.
+
+@dziady2|Dziady cz. II|Adam Mickiewicz|Romantyzm|dramat romantyczny|1823
+S: Obrzęd wywoływania duchów w noc Zaduszną. Zmarli opowiadają o swoich winach i dają żywym nauki moralne.
+P: Wieśniacy zbierają się nocą w kaplicy cmentarnej. Obrzędem kieruje Guślarz.
+P: Duchy lekkie: dzieci Józio i Rózia nie zaznały cierpienia, więc nie mogą wejść do nieba. Proszą o ziarnko gorczycy.
+P: Duch ciężki: Widmo Złego Pana, dręczone przez ptaki, jego dawnych poddanych. Nie może dostać ani jedzenia, ani wody, bo sam był bez litości.
+P: Duch pośredni: Zosia, pasterka, która bawiła się uczuciami innych i nikogo nie pokochała. Błąka się między niebem a ziemią.
+P: Na końcu pojawia się milczące Widmo z raną w sercu i patrzy na pasterkę w żałobie. Nie słucha zaklęć Guślarza.
+H: Guślarz – przewodnik obrzędu
+H: Józio i Rózia – zbyt łatwe, szczęśliwe życie
+H: Zły Pan – okrucieństwo wobec poddanych
+H: Zosia – brak miłości i kontaktu z ziemią
+H: Widmo – milczący duch, łączy część II z IV
+M: Wina i kara
+M: Pełnia człowieczeństwa: potrzebne są cierpienie, miłosierdzie i miłość
+M: Wspólnota żywych i umarłych
+K: dramat romantyczny – luźna kompozycja, fantastyka, synkretyzm
+K: dziady – ludowy obrzęd ku czci zmarłych
+C: ballady, Wesele (zjawy), Kordian, wierzenia ludowe na Litwie i Białorusi
+?Dlaczego Józio i Rózia nie mogą wejść do nieba?|Nie zaznali na ziemi goryczy cierpienia|Byli okrutni|Nie kochali rodziców|Popełnili kradzież|„Kto nie doznał goryczy ni razu, ten nie dozna słodyczy w niebie”.
+?Za co cierpi Widmo Złego Pana?|Za brak litości dla poddanych|Za zdradę ojczyzny|Za samobójstwo|Za niewierność żonie|„Kto nie był ni razu człowiekiem, temu człowiek nic nie pomoże”.
+?Czego zabrakło w życiu Zosi?|Prawdziwej miłości do drugiego człowieka|Bogactwa|Cierpienia fizycznego|Wykształcenia|Odrzucała zalotników i żyła marzeniami.
+?Kto prowadzi obrzęd?|Guślarz|Ksiądz Piotr|Gustaw|Starzec|Guślarz wzywa kolejne rodzaje duchów.
+
+@dziady3|Dziady cz. III|Adam Mickiewicz|Romantyzm|dramat romantyczny|1832
+S: Dramat napisany w Dreźnie po klęsce powstania listopadowego. Pokazuje prześladowania młodzieży wileńskiej, bunt Konrada przeciw Bogu i mesjańską wizję Polski.
+P: Prolog: w celi klasztoru bazylianów w Wilnie więzień Gustaw przemienia się w Konrada. Kochanek staje się bojownikiem o ojczyznę.
+P: Scena więzienna: filomaci opowiadają o śledztwie Nowosilcowa. Sobolewski opisuje wywózkę studentów na Sybir.
+P: Wielka Improwizacja: Konrad w samotności wyzywa Boga na pojedynek. Uważa się za równego Mu poetę i żąda „rządu dusz”, by uszczęśliwić naród. Mdleje, zanim nazwie Boga carem, a dopowiada to diabeł.
+P: Egzorcyzmy: ksiądz Piotr wypędza złego ducha z Konrada.
+P: Widzenie księdza Piotra: Polska jako Chrystus narodów cierpi za wolność innych. Zapowiedziany jest wskrzesiciel o imieniu „czterdzieści i cztery”.
+P: Salon warszawski: elity rozmawiają po francusku i bawią się, a młodzi mówią o męczeństwie Cichowskiego. Wysocki porównuje naród do lawy: z wierzchu zimna, w środku gorąca.
+P: Pan Senator: Nowosilcow znęca się nad więźniami. Niewidoma pani Rollison błaga o łaskę dla syna. Piorun zabija Doktora.
+P: Ustęp: opis Rosji i Petersburga jako kraju zniewolenia, wiersz Do przyjaciół Moskali.
+H: Konrad – poeta, buntownik, indywidualista, kocha naród i cierpi za miliony
+H: Ksiądz Piotr – pokorny, przeciwieństwo Konrada, dostaje dar widzenia
+H: Senator Nowosilcow – cyniczny i okrutny urzędnik carski
+H: Pani Rollison – cierpiąca matka
+H: Jan Sobolewski, Tomasz Zan, Żegota – uwięzieni młodzi patrioci
+M: Bunt przeciw Bogu: Konrad
+M: Pycha i pokora: Konrad i ksiądz Piotr
+M: Cierpienie i męczeństwo narodu
+M: Matka cierpiąca: Rollisonowa
+M: Postawy Polaków: patrioci i kolaboranci
+K: mesjanizm – Polska jako Chrystus narodów, jej cierpienie zbawi inne ludy
+K: prometeizm – bunt i cierpienie dla ludzkości
+K: martyrologia – męczeństwo narodu
+K: profetyzm – prorocza wymowa utworu
+K: synkretyzm, kompozycja otwarta, świat realistyczny obok fantastycznego
+C: mit o Prometeuszu, Kordian (winkelriedyzm), Wesele i Tango (rozliczenie z romantyzmem), Lament świętokrzyski, procesy filomatów
+?Czego Konrad żąda od Boga w Wielkiej Improwizacji?|Rządu dusz|Nieśmiertelności|Uwolnienia z więzienia|Śmierci cara|Chce władzy nad uczuciami ludzi, by uszczęśliwić naród.
+?Kto kończy bluźnierstwo Konrada słowem „carem”?|Diabeł|Ksiądz Piotr|Senator|Anioł|Konrad mdleje, zanim je wypowie, dlatego może zostać ocalony.
+?Mesjanizm w Dziadach cz. III głosi, że|cierpienie Polski przyniesie wolność narodom|Polska powinna pracować i się bogacić|Bóg opuścił Polaków|powstanie nie ma sensu|Ksiądz Piotr widzi Polskę jako Chrystusa narodów.
+?Kto jest przeciwieństwem dumnego Konrada?|Ksiądz Piotr|Senator|Sobolewski|Doktor|Pokorny ksiądz nazywa się prochem i to on otrzymuje widzenie.
+?Co znaczy porównanie narodu do lawy?|Z wierzchu obojętny, w głębi pełen siły|Naród jest niebezpieczny dla sąsiadów|Naród wygasł|Naród jest twardy i niezmienny|„Nasz naród jak lawa, z wierzchu zimna i twarda…” mówi Wysocki.
+
+@pantadeusz|Pan Tadeusz|Adam Mickiewicz|Romantyzm|epopeja narodowa|1834
+S: Epopeja napisana na emigracji w Paryżu. Przez historię sporu Sopliców z Horeszkami pokazuje świat polskiej szlachty na Litwie w latach 1811–1812.
+P: Tadeusz Soplica wraca po nauce do Soplicowa. Spotyka Zosię, a potem Telimenę. Trwa spór o zamek między Sędzią a Hrabią, krewnym Horeszków.
+P: Zakonnik ksiądz Robak potajemnie przygotowuje powstanie na Litwie przed nadejściem Napoleona.
+P: Polowanie na niedźwiedzia: Tadeusza i Hrabiego ratuje strzał księdza Robaka. Wojski gra na rogu.
+P: Podczas uczty w zamku wybucha kłótnia. Gerwazy namawia szlachtę do zajazdu na Soplicowo.
+P: Zajazd przerywają Rosjanie. Zwaśniona szlachta jednoczy się i wygrywa bitwę. Robak zostaje ranny.
+P: Spowiedź Jacka Soplicy: ksiądz Robak wyznaje, że to on zabił Stolnika Horeszkę, który odmówił mu ręki Ewy. Całe życie odkupywał winę. Gerwazy wybacza.
+P: Rok 1812: wkraczają wojska polskie i napoleońskie. Zaręczyny Tadeusza z Zosią godzą rody, para uwłaszcza chłopów. Jankiel gra koncert, wszyscy tańczą poloneza.
+H: Jacek Soplica / ksiądz Robak – zawadiaka, który staje się pokornym patriotą; bohater dynamiczny
+H: Tadeusz – młody, prostolinijny szlachcic
+H: Zosia – wnuczka Stolnika, naturalna i skromna
+H: Telimena – modna dama, zabawna w swoich zalotach
+H: Gerwazy – sługa Horeszków, mściwy, ale wierny
+H: Sędzia – strażnik tradycji i ładu
+H: Hrabia – romantyczny marzyciel
+H: Jankiel – Żyd, karczmarz i patriota
+M: Przemiana i odkupienie win: Jacek Soplica
+M: Ojczyzna i tęsknota: Inwokacja, obraz „kraju lat dziecinnych”
+M: Tradycja szlachecka: uczty, grzybobranie, polowanie
+M: Spór i zgoda: ważniejsza okazuje się wspólna walka
+M: Przyroda: żywa, uczłowieczona
+K: epopeja – utwór o życiu narodu w przełomowym momencie
+K: arkadia – kraina szczęścia, tu Soplicowo
+K: inwokacja „Litwo! Ojczyzno moja!”
+K: porównanie homeryckie, trzynastozgłoskowiec
+C: Iliada (epos), Potop (Kmicic jako podobna przemiana), Zemsta (spór o zamek), Wesele (rozliczenie z mitem szlachty)
+?Kim naprawdę jest ksiądz Robak?|Jackiem Soplicą|Stolnikiem Horeszką|Bratem Hrabiego|Gerwazym|Prawdę wyznaje przed śmiercią.
+?Dlaczego Jacek zabił Stolnika?|Stolnik odmówił mu ręki córki Ewy|Dla pieniędzy|Na rozkaz Rosjan|W obronie Sędziego|Dostał czarną polewkę. Zabójstwo przypadło podczas ataku Rosjan, więc uznano go za zdrajcę.
+?Co godzi zwaśnione strony podczas zajazdu?|Wspólna walka z Rosjanami|Wyrok sądu|Śmierć Zosi|Przyjazd Napoleona|Szlachta jednoczy się przeciw wrogowi.
+?Kto gra koncert na cymbałach?|Jankiel|Wojski|Podkomorzy|Gerwazy|Koncert opowiada dzieje Polski. Wojski gra na rogu.
+?Soplicowo jako kraina szczęścia to przykład|arkadii|antyutopii|labiryntu|piekła|To wyidealizowany obraz utraconej ojczyzny.
+
+@balladyna|Balladyna|Juliusz Słowacki|Romantyzm|tragedia, dramat romantyczny|wyd. 1839
+S: Ubogą dziewczynę ambicja prowadzi przez kolejne zbrodnie na tron. Sprawiedliwość wymierza jej piorun.
+P: Kirkor, bogaty rycerz, szuka żony. Pustelnik radzi mu wybrać ubogą dziewczynę. Nimfa Goplana przez Skierkę kieruje go do chaty Wdowy.
+P: Kirkorowi podobają się obie siostry: Alina i Balladyna. O wyborze ma zdecydować zbieranie malin.
+P: Alina zbiera ich więcej. Balladyna zabija ją nożem. Na czole zostaje jej krwawe znamię, którego nie może zmyć.
+P: Balladyna wychodzi za Kirkora. Wypiera się matki i każe wypędzić ją z zamku. Wiąże się z Kostrynem, dowódcą straży.
+P: Kolejne ofiary to Gralon i Pustelnik, prawowity król Popiel III. Koronę ma przez chwilę wieśniak Grabiec, którego Balladyna również zabija.
+P: Kirkor ginie w bitwie. Balladyna truje Kostryna i zostaje królową.
+P: Jako władczyni musi sądzić zbrodniarzy. Trzykrotnie skazuje samą siebie na śmierć i ginie od pioruna.
+H: Balladyna – ambitna, bezwzględna, dręczona strachem
+H: Alina – dobra, szczera, niewinna ofiara
+H: Wdowa – matka, którą córka odtrąca; nawet na mękach jej nie wydaje
+H: Kirkor – szlachetny, ale naiwny
+H: Goplana – królowa Gopła, jej ingerencja uruchamia nieszczęścia
+H: Kostryn – wspólnik zbrodni
+M: Zbrodnia i kara: Bóg i natura wymierzają sprawiedliwość
+M: Żądza władzy
+M: Niewdzięczne dziecko i cierpiąca matka
+M: Ingerencja sił nadprzyrodzonych w ludzki los
+K: ironia losu – działania przynoszą skutek odwrotny do zamierzonego
+K: symbolika malin, noża i plamy krwi
+K: fantastyka i ludowość
+C: Makbet (zbrodnia, plama krwi), Lilije (zbrodnia ujawniona), Zbrodnia i kara
+?Dlaczego Balladyna zabija Alinę?|Alina zebrała więcej malin|Alina kocha Grabca|Z rozkazu Goplany|W obronie własnej|Zwyciężczyni miała zostać żoną Kirkora.
+?Jak ginie Balladyna?|Od pioruna, po wydaniu wyroku na siebie|Z ręki Kirkora|Otruta przez Kostryna|W bitwie|To kara Boża po trzech wyrokach.
+?Co jest znakiem winy Balladyny?|Krwawa plama na czole|Złamana korona|Utrata wzroku|Siwe włosy|Nie da się jej zmyć, podobnie jak krwi z rąk Lady Makbet.
+?Kim jest Pustelnik?|Wygnanym królem Popielem III|Ojcem Balladyny|Bratem Kirkora|Wysłannikiem Goplany|To prawowity władca pozbawiony tronu.
+
+@zemsta|Zemsta|Aleksander Fredro|Romantyzm (nurt klasyczny)|komedia|1834
+S: Komedia o sporze dwóch szlachciców mieszkających w jednym zamku. Kończy się ślubem i zgodą.
+P: Cześnik Raptusiewicz i Rejent Milczek dzielą zamek i nienawidzą się. Kłócą się o naprawę muru granicznego.
+P: Klara, bratanica Cześnika, i Wacław, syn Rejenta, kochają się potajemnie.
+P: Cześnik chce się ożenić z Podstoliną dla majątku i wysyła w swaty tchórzliwego samochwałę Papkina.
+P: Rejent postanawia ożenić Wacława z Podstoliną, by odebrać ją Cześnikowi.
+P: Cześnik w odwecie porywa Wacława i zmusza go do ślubu z Klarą. Nie wie, że spełnia marzenie młodych.
+P: Rejent przychodzi wyzwać Cześnika na pojedynek i zastaje syna po ślubie. Spór się kończy: „Zgoda, zgoda, a Bóg wtedy rękę poda!”.
+H: Cześnik Raptusiewicz – porywczy, szczery, honorowy sarmata
+H: Rejent Milczek – opanowany, przebiegły, obłudny
+H: Papkin – tchórz i samochwała, najbardziej komiczna postać
+H: Klara i Wacław – zakochani
+H: Podstolina – wdowa szukająca bogatego męża
+M: Spór i zgoda
+M: Miłość silniejsza niż konflikt rodzin
+M: Obraz szlachty i sarmatyzmu
+K: komizm postaci, sytuacji i słowa
+K: nazwiska znaczące – Raptusiewicz, Milczek
+K: autentyczne źródło: historia zamku w Odrzykoniu
+C: Romeo i Julia (miłość mimo sporu), Pan Tadeusz (spór o zamek), Skąpiec (komedia)
+?O co spierają się Cześnik i Rejent?|O mur graniczny|O spadek po ojcu|O Klarę|O urząd|Rejent każe naprawiać mur, Cześnik przepędza murarzy.
+?Jak Cześnik nieświadomie kończy spór?|Zmusza Wacława do ślubu z Klarą|Wygrywa pojedynek|Sprzedaje zamek|Żeni się z Podstoliną|Chciał się zemścić na Rejencie, a uszczęśliwił młodych.
+?Papkin jest przykładem|samochwały i tchórza|mędrca|nieszczęśliwego poety|tyrana|Opowiada o bohaterskich czynach, a boi się wszystkiego.
+?Nazwisko Milczek to przykład|nazwiska znaczącego|hiperboli|alegorii|archaizmu|Nazwisko mówi o charakterze postaci.
+
+@lalka|Lalka|Bolesław Prus|Pozytywizm|powieść realistyczna|wyd. 1890
+S: Panorama Warszawy lat 1878–1879. Kupiec Stanisław Wokulski kocha arystokratkę Izabelę Łęcką, która nim gardzi.
+P: Wokulski, dorobiwszy się na wojnie w Bułgarii, wraca do Warszawy. Ma sklep po zmarłej żonie, a kocha Izabelę Łęcką.
+P: Dla niej zakłada spółkę do handlu ze Wschodem, kupuje kamienicę Łęckich i uczy się angielskiego. Pomaga też biednym, między innymi Wysockiemu i Marii.
+P: Stary subiekt Ignacy Rzecki prowadzi pamiętnik. Opisuje młodość, Wiosnę Ludów i losy Wokulskiego: pracę u Hopfera, udział w powstaniu styczniowym, zesłanie do Irkucka.
+P: Urażony Wokulski wyjeżdża do Paryża. Poznaje uczonego Geista, który pracuje nad metalem lżejszym od powietrza. Zachwyca go porządek miasta.
+P: Wraca, odwiedza Zasławek prezesowej Zasławskiej. Izabela zaczyna go akceptować i dochodzi do zaręczyn.
+P: W pociągu do Krakowa słyszy, jak Izabela flirtuje po angielsku ze Starskim i kpi z niego. Wysiada w Skierniewicach i próbuje rzucić się pod pociąg. Ratuje go dróżnik Wysocki.
+P: Popada w apatię, likwiduje interesy i znika. Zakończenie jest otwarte: zginął w ruinach zamku w Zasławiu albo wyjechał do Geista. Rzecki umiera, Izabela idzie do klasztoru.
+H: Stanisław Wokulski – łączy romantyka (miłość, powstanie) z pozytywistą (nauka, praca, handel)
+H: Izabela Łęcka – piękna, próżna arystokratka, żyje w świecie złudzeń
+H: Ignacy Rzecki – ostatni romantyk, wierny przyjaciel, wierzy w Napoleona
+H: Julian Ochocki – młody naukowiec, marzy o maszynie latającej
+H: Prezesowa Zasławska – wzorowa ziemianka, dba o chłopów
+H: Kazimierz Starski – bawidamek, utracjusz
+H: Helena Stawska – uboga, uczciwa; proces o lalkę z baronową Krzeszowską
+M: Nieszczęśliwa miłość i idealizacja
+M: Obraz społeczeństwa: arystokracja, mieszczaństwo, biedota, Żydzi
+M: Praca i jej wpływ na człowieka
+M: Pokolenia idealistów: Rzecki, Wokulski, Ochocki
+M: Samotność i niedopasowanie
+K: praca organiczna i praca u podstaw – hasła pozytywizmu, tu często nieudane
+K: powieść realistyczna, narrator trzecioosobowy i Pamiętnik starego subiekta
+K: otwarta kompozycja
+K: tytuł – lalka z procesu, Izabela jako lalka albo ludzie jako marionetki
+C: Zbrodnia i kara (wielkie miasto), Dziady i Kordian (romantyczna miłość), Olga Tokarczuk, Lalka i perła, filozofia pozytywizmu
+?Kto jest autorem pamiętnika włączonego do Lalki?|Ignacy Rzecki|Wokulski|Ochocki|Szuman|To Pamiętnik starego subiekta.
+?Co przekreśla uczucie Wokulskiego do Izabeli?|Podsłuchana rozmowa ze Starskim w pociągu|List od Geista|Bankructwo sklepu|Śmierć ojca Izabeli|Izabela nie wie, że Wokulski zna angielski.
+?Nad czym pracuje Geist?|Nad metalem lżejszym od powietrza|Nad lekarstwem|Nad telegrafem|Nad bronią dla armii|Ma służyć ludzkości, dlatego uczony szuka ludzi szlachetnych.
+?Rzecki to przykład|romantyka wierzącego w Napoleona|wyrachowanego kupca|arystokraty utracjusza|socjalisty|Olga Tokarczuk pisała, że upatruje on zbawienia w Napoleonie.
+?W jakim powstaniu brał udział Wokulski?|Styczniowym|Listopadowym|Kościuszkowskim|Krakowskim|Za udział w nim trafił na Syberię.
+
+@potop|Potop (fragmenty)|Henryk Sienkiewicz|Pozytywizm|powieść historyczna|1886
+S: Druga część Trylogii. W czasie najazdu szwedzkiego (1655–1657) hulaka Andrzej Kmicic staje się bohaterem i odkupuje winy.
+P: Zgodnie z testamentem Oleńka Billewiczówna ma wyjść za Kmicica. On jednak z kompanami dopuszcza się gwałtów i pali Wołmontowicze. Oleńka go odtrąca.
+P: Kmicic przysięga wierność Januszowi Radziwiłłowi, nie wiedząc, że ten zdradza kraj i poddaje się Szwedom w Kiejdanach. Uchodzi za zdrajcę.
+P: Bogusław Radziwiłł mówi mu cynicznie, że Rzeczpospolita to „postaw czerwonego sukna”, z którego każdy chce wyrwać kawałek. Kmicic zaczyna rozumieć, komu służy.
+P: Pod nazwiskiem Babinicz broni Jasnej Góry i wysadza szwedzką kolubrynę. Kuklinowski go torturuje.
+P: Ratuje króla Jana Kazimierza w wąwozie w Tatrach, a potem dowodzi Tatarami i walczy z wrogiem.
+P: Na końcu w kościele zostaje odczytany list królewski z jego zasługami. Oleńka mu wybacza i zostaje jego żoną.
+H: Andrzej Kmicic / Babinicz – porywczy, odważny; bohater dynamiczny
+H: Oleńka Billewiczówna – prawa, stawia ojczyznę ponad miłość
+H: Janusz i Bogusław Radziwiłłowie – magnaci zdrajcy
+H: Zagłoba – sprytny, dowcipny szlachcic
+H: Michał Wołodyjowski – wzór żołnierza
+H: Ksiądz Kordecki – przeor, dusza obrony Jasnej Góry
+M: Przemiana i odkupienie winy
+M: Patriotyzm i zdrada
+M: Siła wiary: obrona Jasnej Góry
+M: Relacja, która zmienia: miłość do Oleńki
+K: „ku pokrzepieniu serc” – pisane dla Polaków pod zaborami
+K: powieść historyczna – fikcja splata się z faktami
+K: stylizacja archaizująca
+C: Pan Tadeusz (Jacek Soplica), Pieśń o Rolandzie, Rozdzióbią nas kruki, wrony (inna wizja walki)
+?Pod jakim nazwiskiem Kmicic odkupuje winy?|Babinicz|Kuklinowski|Kordecki|Billewicz|Ukrywa prawdziwe nazwisko, bo uchodzi za zdrajcę.
+?Co oznacza porównanie Polski do postawu sukna?|Magnaci i wrogowie rozrywają kraj dla siebie|Polska jest bogata w tkaniny|Naród jest zjednoczony|Król oddaje ziemię chłopom|Mówi to Bogusław Radziwiłł.
+?Jakiego czynu Kmicic dokonuje na Jasnej Górze?|Wysadza szwedzkie działo|Zabija króla Szwecji|Otwiera bramę|Porywa Radziwiłła|Niszczy kolubrynę zagrażającą murom.
+?Po co Sienkiewicz pisał Trylogię?|Ku pokrzepieniu serc|Aby skrytykować Kościół|Aby wychwalić zaborców|Dla dzieci|Chciał dać Polakom pod zaborami wiarę w zwycięstwo.
+
+@zbrodnia|Zbrodnia i kara|Fiodor Dostojewski|Pozytywizm (realizm)|powieść psychologiczna|1866
+S: Ubogi student Raskolnikow zabija lichwiarkę, by sprawdzić swoją teorię o ludziach niezwykłych. Karą staje się jego własne sumienie.
+P: Petersburg. Rodion Raskolnikow żyje w nędzy. Uważa, że ludzie niezwykli mają prawo przekraczać prawo dla wyższych celów.
+P: Zabija siekierą lichwiarkę Alonę Iwanowną i jej siostrę Lizawietę, która weszła przypadkiem. Pieniędzy prawie nie wykorzystuje.
+P: Popada w gorączkę, lęk i majaki. Odsuwa się od matki i siostry Duni.
+P: Poznaje rodzinę Marmieładowów. Sonia, córka pijaka, prostytuuje się, by utrzymać bliskich, i zachowuje głęboką wiarę.
+P: Śledczy Porfiry Pietrowicz prowadzi z nim psychologiczną grę i czeka, aż sam się przyzna.
+P: Sonia czyta mu ewangelię o wskrzeszeniu Łazarza. Raskolnikow wyznaje jej zbrodnię, a ona każe mu przyjąć cierpienie.
+P: Raskolnikow przyznaje się na policji i trafia na Syberię na osiem lat. Sonia jedzie z nim. Dzięki jej miłości zaczyna się jego odrodzenie.
+H: Rodion Raskolnikow – inteligentny, dumny, rozdarty między teorią a sumieniem
+H: Sonia Marmieładowa – pokorna, wierząca, poświęca się dla innych
+H: Porfiry Pietrowicz – przenikliwy śledczy, psycholog
+H: Dunia – siostra, silna i szlachetna
+H: Razumichin – wierny przyjaciel
+H: Swidrygajłow – cynik bez zasad, popełnia samobójstwo
+M: Zbrodnia, wina i kara: kara wewnętrzna jest cięższa od sądowej
+M: Przemiana dzięki miłości i wierze
+M: Wpływ drugiego człowieka: Sonia
+M: Bieda i wielkie miasto
+M: Błędna ideologia: usprawiedliwianie zła dobrem ogółu
+K: powieść psychologiczna i polifoniczna – wiele równorzędnych poglądów
+K: teoria nadczłowieka Raskolnikowa: ludzie zwykli i niezwykli, przykład Napoleona
+K: motyw Łazarza – duchowe zmartwychwstanie
+C: Makbet i Balladyna (skutki zbrodni), Biblia (Kain, Łazarz), Fryderyk Nietzsche, Rok 1984 (ideologia)
+?Jaką teorię chce sprawdzić Raskolnikow?|Ludzie niezwykli mają prawo do zbrodni|Każdy człowiek jest równy|Bóg nie istnieje|Pieniądze dają szczęście|Dzieli ludzi na zwykłych i niezwykłych, jak Napoleon.
+?Kto przypadkowo ginie razem z lichwiarką?|Jej siostra Lizawieta|Sonia|Dunia|Katarzyna Iwanowna|Śmierć niewinnej podważa rzekomy dobry cel zbrodni.
+?Który fragment Biblii czyta Sonia?|O wskrzeszeniu Łazarza|O Hiobie|O Kainie i Ablu|O końcu świata|To zapowiedź duchowego odrodzenia bohatera.
+?Co jest najcięższą karą Raskolnikowa?|Cierpienie psychiczne i samotność|Kara śmierci|Utrata majątku|Zemsta rodziny ofiary|Sumienie dręczy go od chwili zbrodni.
+?Kim jest Porfiry?|Śledczym|Lekarzem|Narzeczonym Duni|Lichwiarzem|Podejrzewa Raskolnikowa i prowadzi z nim grę.
+
+@wesele|Wesele|Stanisław Wyspiański|Młoda Polska|dramat symboliczny|1901
+S: Na podkrakowskim weselu inteligenta z chłopką spotykają się dwa światy. Zjawy odsłaniają wady Polaków, a szansa na powstanie przepada.
+P: Pierwowzorem jest ślub poety Lucjana Rydla z Jadwigą Mikołajczykówną w Bronowicach w 1900 roku.
+P: Akt I: rozmowy gości pokazują brak zrozumienia. „Cóż tam, panie, w polityce?” pyta Czepiec, a Dziennikarz go lekceważy. Rachela zaprasza na wesele chochoła.
+P: Akt II: o północy przychodzą zjawy. Marysia widzi Widmo, Dziennikarz Stańczyka, Poeta Rycerza, Pan Młody Hetmana, Dziad Upiora (Szelę).
+P: Gospodarz spotyka Wernyhorę. Dostaje złoty róg i ma zwołać lud do walki. Przekazuje go Jaśkowi.
+P: Akt III: chłopi z kosami są gotowi, a inteligencja nie pamięta lub nie wierzy. Jasiek zgubił róg, gdy schylił się po czapkę z piór.
+P: Chochoł gra na skrzypcach, wszyscy krążą w sennym tańcu. „Miałeś, chamie, złoty róg”.
+H: Gospodarz – inteligent żonaty z chłopką, łatwo się zapala i szybko gaśnie
+H: Pan Młody – zachwycony wsią powierzchownie
+H: Dziennikarz – konserwatysta, usypia naród
+H: Poeta – dekadent
+H: Czepiec – krewki, energiczny chłop zainteresowany polityką
+H: Rachela – wrażliwa córka karczmarza
+H: Jasiek – drużba, gubi złoty róg
+M: Brak porozumienia między inteligencją a chłopami
+M: Zmarnowana szansa i niemoc narodu
+M: Chłopomania: moda na wieś
+M: Rozliczenie z mitami romantycznymi
+K: złoty róg – wezwanie do walki, siła i jedność narodu
+K: chochoł – uśpienie, ale pod słomą żywa róża, czyli nadzieja
+K: taniec chocholi – marazm, bezwola
+K: czapka z pawich piór – prywata, przywiązanie do rzeczy błahych
+K: Stańczyk – troska o Polskę; Rycerz – dawna siła; Hetman – zdrada; Szela – rabacja 1846
+K: synteza sztuk, symbolizm, realizm obok fantastyki
+C: Dziady cz. II i III, Pan Tadeusz (inny finałowy taniec), Tango (taniec na końcu), Chłopi
+?Co symbolizuje złoty róg?|Wezwanie do walki i jedność narodu|Bogactwo chłopów|Miłość młodej pary|Dawną chwałę hetmanów|Jego zgubienie to zaprzepaszczona szansa.
+?Dlaczego Jasiek zgubił róg?|Schylił się po czapkę z pawich piór|Ukradł mu go Czepiec|Oddał go Racheli|Zasnął|Czapka oznacza własne korzyści stawiane ponad sprawę.
+?Komu ukazuje się Stańczyk?|Dziennikarzowi|Poecie|Gospodarzowi|Panu Młodemu|Poecie ukazuje się Rycerz, Panu Młodemu Hetman, a Gospodarzowi Wernyhora.
+?Taniec chocholi oznacza|marazm i uśpienie narodu|radość z wolności|zgodę między stanami|śmierć młodej pary|Goście krążą jak zahipnotyzowani.
+?Chłopomania to|powierzchowna moda na wieś|bunt chłopów przeciw szlachcie|nauka czytania na wsi|strach przed chłopami|Jej przykładem jest Pan Młody.

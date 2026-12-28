@@ -1,0 +1,338 @@
+@chlopi|Chłopi (fragmenty)|Władysław Stanisław Reymont|Młoda Polska|powieść, epopeja chłopska|1904–1909
+S: Rok z życia wsi Lipce. Rytm wyznaczają pory roku, praca i święta, a oś fabuły stanowi konflikt Macieja Boryny z synem o ziemię i Jagnę. Nagroda Nobla w 1924 roku.
+P: Jesień: bogaty wdowiec Maciej Boryna żeni się z piękną Jagną, choć jej kochankiem jest jego syn Antek. Zapisuje jej ziemię. Po kłótni wypędza Antka z żoną Hanką.
+P: Zima: Antek i Jagna spotykają się dalej. Boryna podpala stóg, w którym się ukryli. Wieś broni lasu przed dworem. W bójce Boryna zostaje ciężko ranny, a Antek zabija borowego, by pomścić ojca.
+P: Wiosna: Antek siedzi w więzieniu. Gospodarstwem kieruje dojrzała, silna Hanka. Boryna umiera w polu, wykonując gest siania.
+P: Lato: Antek wraca i staje się odpowiedzialnym gospodarzem. Gromada wywozi Jagnę ze wsi na wozie z gnojem, obwiniając ją o grzech.
+H: Maciej Boryna – najbogatszy gospodarz, dumny, przywiązany do ziemi
+H: Antek – porywczy syn, rozdarty między namiętnością a obowiązkiem
+H: Hanka – żona Antka, z uległej staje się silną gospodynią
+H: Jagna – piękna, wrażliwa, żyje instynktem i sztuką, odrzucona przez wieś
+H: Jagustynka, Kuba – uboga komornica i wierny parobek
+M: Praca i ziemia jako najwyższa wartość
+M: Społeczność a jednostka: gromada osądza Jagnę
+M: Konflikt pokoleń: Maciej i Antek
+M: Przyroda i rytm życia
+M: Śmierć w zgodzie z naturą
+K: czas cykliczny – pory roku i święta
+K: stylizacja gwarowa (dialektyzacja)
+K: impresjonizm opisów, naturalizm, symbolizm
+C: Wesele (obraz chłopów), Pan Tadeusz (epopeja), Lalka, Miejsce Stasiuka (wspólnota)
+?O co głównie spierają się Maciej i Antek?|O ziemię i Jagnę|O las|O religię|O wyjazd do miasta|Oba konflikty wzmacniają się nawzajem.
+?Jak umiera Boryna?|W polu, siejąc ziemię|W więzieniu|Na weselu|W pożarze|Scena pokazuje więź chłopa z ziemią.
+?Co robi gromada z Jagną?|Wypędza ją ze wsi|Wybiera ją na sołtysową|Oddaje jej ziemię|Broni jej przed Hanką|Staje się kozłem ofiarnym.
+?Kompozycję powieści wyznaczają|pory roku|lata wojny|listy bohaterów|akty dramatu|Tomy to Jesień, Zima, Wiosna i Lato.
+
+@przedwiosnie|Przedwiośnie|Stefan Żeromski|Dwudziestolecie międzywojenne|powieść polityczna|1924
+S: Cezary Baryka dorasta w Baku, przeżywa rewolucję i przyjeżdża do odrodzonej Polski. Zamiast szklanych domów widzi nędzę i szuka drogi dla siebie i kraju.
+P: Szklane domy: beztroskie dzieciństwo Cezarego w Baku kończy wojna i rewolucja. Chłopiec zachwyca się hasłami bolszewików, a matka umiera z wycieńczenia. Widzi rzezie i zmienia zdanie.
+P: Odnajduje go ojciec, Seweryn. W drodze do Polski opowiada o szklanych domach, nowoczesnych i sprawiedliwych. Umiera w podróży.
+P: Cezary przekracza granicę i widzi brudne, nędzne miasteczko. Studiuje medycynę, walczy w wojnie 1920 roku.
+P: Nawłoć: odpoczywa w majątku przyjaciela, Hipolita Wielosławskiego. Trwa sielanka obok biedy chłopów z Chłodka. Romans z Laurą kończy się skandalem, a zakochana Karolina ginie otruta.
+P: Wiatr od wschodu: w Warszawie Cezary słucha Szymona Gajowca (powolne reformy) i komunisty Antoniego Lulka (rewolucja). Żaden go nie przekonuje.
+P: Ostatnia scena: Cezary idzie z robotnikami na Belweder, ale odłącza się od tłumu i samotnie rusza na szary mur żołnierzy.
+H: Cezary Baryka – młody, zbuntowany, dojrzewa i szuka prawdy
+H: Seweryn Baryka – ojciec, marzyciel, twórca mitu szklanych domów
+H: Jadwiga Barykowa – matka, tęskni za Siedlcami
+H: Szymon Gajowiec – zwolennik stopniowych reform
+H: Antoni Lulek – komunista
+H: Hipolit Wielosławski, Laura Kościeniecka, Karolina Szarłatowiczówna – świat Nawłoci
+M: Młodość i dojrzewanie
+M: Rewolucja: entuzjazm i zbrodnia
+M: Rozczarowanie rzeczywistością po odzyskaniu niepodległości
+M: Kontrasty społeczne: dwór i Chłodek
+M: Spór o Polskę
+K: szklane domy – symbol niespełnionych marzeń o idealnej Polsce
+K: tytuł – czas między zimą a wiosną, młode państwo w trudnym początku
+K: trzy programy: Seweryn (technika), Gajowiec (reformy), Lulek (rewolucja)
+K: otwarte zakończenie
+C: Wesele (społeczeństwo), Lalka (biedni i bogaci), Rok 1984 (skutki rewolucji), realia II Rzeczypospolitej
+?Czym są szklane domy?|Symbolem marzenia o idealnej Polsce|Fabryką w Baku|Dworem w Nawłoci|Siedzibą rządu|Mit stworzył Seweryn Baryka.
+?Kto jest zwolennikiem powolnych reform?|Szymon Gajowiec|Antoni Lulek|Cezary|Hipolit|Lulek głosi rewolucję.
+?Co Cezary widzi po przekroczeniu granicy Polski?|Biedę i brud|Szklane domy|Rozwinięte miasta|Paradę wojskową|Rzeczywistość rozmija się z opowieścią ojca.
+?Jak kończy się powieść?|Cezary idzie z robotnikami na Belweder|Cezary wraca do Baku|Cezary żeni się z Laurą|Cezary zostaje lekarzem|Idzie osobno, więc zakończenie pozostaje niejednoznaczne.
+?Z jakim poglądem Lulka i jego towarzyszy polemizuje Cezary?|Że zniszczona nędzą klasa robotnicza odrodzi kraj|Że trzeba budować szkoły|Że należy wrócić do monarchii|Że wojna jest potrzebna|To temat zadania z matury 2026.
+
+@ferdydurke|Ferdydurke (fragmenty)|Witold Gombrowicz|Dwudziestolecie międzywojenne|powieść awangardowa, groteska|1937
+S: Trzydziestoletni Józio zostaje cofnięty do szkoły. Powieść pokazuje, jak ludzie narzucają sobie nawzajem role, czyli formę.
+P: Do Józia przychodzi profesor Pimko, traktuje go jak ucznia i prowadzi do szkoły.
+P: Szkoła: nauczyciel wmawia, że „Słowacki wielkim poetą był”. Gałkiewicz nie może się zachwycić. Uczniowie dzielą się na niewinnych „chłopiąt” Syfona i wulgarnych „chłopaków” Miętusa. Dochodzi do pojedynku na miny.
+P: Stancja u Młodziaków: rodzina udaje nowoczesność. Józio zakochuje się w Zucie, a potem ośmiesza wszystkich i ich pozy.
+P: Dworek w Bolimowie: ciotka Hurlecka zdrobnia Józia. Miętus chce bratać się z parobkiem Walkiem. Burzy to porządek panów i chłopów, służba się buntuje.
+P: Józio ucieka z Zosią. Wniosek: „nie ma ucieczki przed gębą, jak tylko w inną gębę”.
+H: Józio – narrator, próbuje uwolnić się od narzuconej formy
+H: Profesor Pimko – belfer, który upupia
+H: Miętus – buntownik, marzy o parobku
+H: Syfon – idealista
+H: Młodziakowie i Zuta – poza na nowoczesność
+H: Hurleccy – tradycyjne ziemiaństwo
+M: Forma: rola narzucona przez innych
+M: Szkoła i jej schematy
+M: Niedojrzałość
+M: To, jak widzą nas inni
+K: gęba – narzucona, fałszywa rola
+K: pupa, upupianie – infantylizowanie, czynienie dziecinnym
+K: łydka – młodość i jej siła, seksualność
+K: groteska – absurd, karykatura, wyolbrzymienie
+C: Tango (forma i bunt), Rok 1984 (zniewolenie jednostki), Skąpiec (karykatura), psychologia społeczna
+?Co oznacza upupianie?|Traktowanie dorosłego jak dziecka|Wulgarne zachowanie|Naukę na pamięć|Bunt przeciw szkole|Robi to Pimko z Józiem.
+?Gęba w Ferdydurke to|rola narzucona przez innych|szczerość|choroba|szkolny stopień|„Przyprawić komuś gębę” to narzucić fałszywy obraz.
+?Która zasada rządzi lekcją polskiego?|Powtarzanie frazesów zamiast myślenia|Dyskusja|Czytanie w ciszy|Swobodna interpretacja|„Dlaczego Słowacki wzbudza w nas miłość? Bo wielkim poetą był”.
+?Kto pragnie zbratać się z parobkiem?|Miętus|Syfon|Pimko|Młodziak|Ma to być ucieczka od sztuczności.
+
+@gaz|Proszę państwa do gazu|Tadeusz Borowski|Wojna i okupacja|opowiadanie|1946
+S: Opowiadanie obozowe. Więzień Tadek pomaga przy rozładunku transportu Żydów na rampie w Auschwitz i opisuje mechanizm zagłady bez emocji.
+P: W upalny dzień więźniowie czekają na transport. Francuz Henri i Tadek rozmawiają o jedzeniu, bo „Kanada” żyje z tego, co przywożą ludzie.
+P: Tadek pierwszy raz idzie na rampę z komandem Kanada. Przyjeżdżają stłoczone wagony.
+P: Esesmani prowadzą selekcję: większość jedzie od razu do gazu, nieliczni do pracy. Więźniom nie wolno mówić prawdy ofiarom.
+P: Tadek widzi matkę, która wypiera się dziecka, by przeżyć, piękną dziewczynę, która sama wybiera ciężarówkę, i wyrzucane z wagonów ciała niemowląt.
+P: Czuje złość na ofiary, a nie na oprawców. Dostaje mdłości.
+P: Transport kończy się. Obóz będzie przez kilka dni żył z jego jedzenia.
+H: Tadek – narrator, więzień przystosowany, choć nie całkiem zobojętniały
+H: Henri – doświadczony, cyniczny Francuz z Kanady
+H: Ludzie z transportów – ofiary oszukane do końca
+M: Człowiek zlagrowany
+M: Rozpad wartości i relacji, nawet matki z dzieckiem
+M: Wina ofiar wciągniętych w machinę zbrodni
+M: Uprzemysłowiona śmierć
+K: człowiek zlagrowany – przyjął prawa obozu, myśli tylko o przetrwaniu
+K: behawioryzm – opis zachowań bez komentarza i uczuć
+K: Kanada – komando pracujące na rampie, tytuł jest makabryczną uprzejmością
+K: dekalog odwrócony – zło staje się normą
+C: Inny świat (obrona człowieczeństwa), Zdążyć przed Panem Bogiem, Medaliony Nałkowskiej, U nas w Auschwitzu
+?Jaką narrację stosuje Borowski?|Behawiorystyczną, bez komentarza|Patetyczną|Baśniową|Trzecioosobową, wszechwiedzącą|Czytelnik sam musi ocenić to, co widzi.
+?Kanada w obozie to|komando rozładowujące transporty|blok szpitalny|kraj ucieczki|kuchnia|Nazwa oznaczała bogactwo rzeczy po ofiarach.
+?Człowiek zlagrowany to ktoś, kto|przyjął prawa obozu|uciekł z obozu|pilnuje więźniów|zachował wszystkie zasady|Liczy się tylko przetrwanie.
+?Wobec kogo narrator czuje złość?|Wobec ofiar z transportu|Wobec rodziny|Wobec Henriego|Wobec Boga|To dowód zniszczenia normalnych odruchów przez obóz.
+
+@innyswiat|Inny świat (fragmenty)|Gustaw Herling-Grudziński|Wojna i okupacja|proza dokumentalna, wspomnienia|1951
+S: Wspomnienia z sowieckiego łagru w Jercewie koło Archangielska. Autor pokazuje system niszczenia człowieka i próby zachowania godności.
+P: Autor zostaje aresztowany w 1940 roku podczas próby przedostania się na Litwę. Przez więzienia, między innymi w Witebsku, trafia do Jercewa.
+P: Obozem rządzą praca ponad siły, głód zależny od normy i przemoc urków, czyli przestępców pospolitych.
+P: Historie więźniów: Kostylew opala rękę w ogniu, żeby nie pracować dla oprawców. Gorcew, były śledczy, ginie z rąk współwięźniów. Pamiętne są też Dom Swidanij i trupiarnia.
+P: Z powodu niewykonania umowy z 1941 roku o uwolnieniu Polaków autor podejmuje protest głodowy. W styczniu 1942 roku wychodzi na wolność i trafia do armii Andersa.
+P: Epilog, Rzym 1945: dawny współwięzień prosi o słowo „rozumiem”, bo złożył fałszywe zeznanie i wysłał na śmierć czterech Niemców. Narrator nie potrafi go wypowiedzieć.
+H: Narrator (autor) – obserwator, stara się ocalić godność
+H: Michaił Kostylew – świadomie cierpi, by zachować wolność wewnętrzną
+H: Natalia Lwowna – daje narratorowi książkę Dostojewskiego
+H: Dimka, Pamfiłow, Gorcew – różne sposoby reagowania na obóz
+H: Współwięzień z epilogu – szuka rozgrzeszenia
+M: Godność i człowieczeństwo w warunkach nieludzkich
+M: Totalitaryzm sowiecki
+M: Granice moralności: czy wolno sądzić ludzi z obozu?
+M: Nadzieja, która podtrzymuje, ale i niszczy
+M: Cierpienie z wyboru: Kostylew
+K: tytuł i motto z Zapisków z martwego domu Dostojewskiego
+K: „człowiek jest ludzki w ludzkich warunkach” – kluczowa myśl książki
+K: łagier, urka, zona, kocioł (racja zależna od normy)
+C: Proszę państwa do gazu (inna ocena człowieka), Rok 1984, Dżuma, Dostojewski
+?Gdzie toczy się akcja Innego świata?|W łagrze w Jercewie|W Auschwitz|W getcie warszawskim|Na Kołymie|Jercewo leży w okręgu archangielskim.
+?Dlaczego Kostylew opala sobie rękę?|Aby nie pracować dla oprawców|Aby dostać więcej jedzenia|Przez wypadek|Aby uciec|Wybiera cierpienie jako formę wolności.
+?Jak autor uzyskał uwolnienie?|Podjął protest głodowy|Uciekł|Został wykupiony|Doniósł na innych|Upominał się o prawa wynikające z umowy z 1941 roku.
+?Dlaczego narrator nie mówi „rozumiem” w epilogu?|Na wolności obowiązują znów normalne zasady moralne|Nie słyszy prośby|Boi się policji|Nie zna rosyjskiego|To byłaby akceptacja praw obozu. Temat zadania z matury 2026.
+
+@krall|Zdążyć przed Panem Bogiem|Hanna Krall|Współczesność|reportaż, wywiad|1977
+S: Rozmowa z Markiem Edelmanem, jednym z przywódców powstania w getcie warszawskim, a po wojnie kardiologiem. O śmierci w getcie i ratowaniu życia w szpitalu.
+P: Edelman opowiada o powstaniu z kwietnia 1943 roku bez patosu. Było ich około dwustu dwudziestu, chodziło o wybór sposobu umierania.
+P: Wspomina Mordechaja Anielewicza, komendanta ŻOB, również jego zwykłe, ludzkie strony. Mówi o jego samobójstwie w bunkrze.
+P: Wielka akcja w 1942 roku: Edelman stał przy bramie Umschlagplatzu i wyciągał pojedynczych ludzi z tłumu ponad 400 tysięcy skazanych.
+P: Opisuje głód, numerki życia, poświęcenie lekarki, która podała dzieciom truciznę, by nie poszły do gazu, i śmierć Krystyny Krahelskiej na tle innych „pięknych” śmierci.
+P: Po wojnie pracuje z profesorem Janem Mollem. Razem podejmują nowatorskie, ryzykowne operacje serca.
+P: Tytułowy wyścig: lekarz stara się osłonić płomień świecy, zanim Bóg ją zgasi.
+H: Marek Edelman – trzeźwy, ironiczny, sprzeciwia się legendzie i patosowi
+H: Mordechaj Anielewicz – komendant powstania
+H: Profesor Moll – kardiochirurg
+H: Hanna Krall – pyta i układa opowieść
+M: Godna śmierć: czy śmierć z bronią jest piękniejsza niż w gazie?
+M: Ratowanie życia jako sens
+M: Pamięć i odbrązowienie bohaterów
+M: Praca jako misja
+K: Umschlagplatz – plac, z którego wywożono Żydów do Treblinki
+K: ŻOB – Żydowska Organizacja Bojowa
+K: deheroizacja – pokazanie bohaterów bez patosu
+K: dwa plany czasowe: getto i szpital
+C: Pieśń o Rolandzie i Iliada (piękna śmierć), Dżuma (lekarz), Proszę państwa do gazu, Campo di Fiori Miłosza
+?Co oznacza tytuł reportażu?|Walkę o życie pacjenta, zanim zabierze go śmierć|Ucieczkę z getta|Pośpiech w pisaniu książki|Spóźnioną modlitwę|Edelman łączy pracę lekarza z pamięcią o Umschlagplatzu.
+?Jaki zawód wykonywał Edelman po wojnie?|Kardiolog|Prawnik|Dziennikarz|Nauczyciel|Pracował w Łodzi, ratował chorych na serce.
+?Jaki jest stosunek Edelmana do legendy powstania?|Odrzuca patos i mówi o faktach|Upiększa ją|Nie chce o niej mówić wcale|Zaprzecza, że wybuchło|To przykład deheroizacji.
+?Czym był Umschlagplatz?|Placem, z którego wywożono Żydów do obozu|Szpitalem|Siedzibą ŻOB|Cmentarzem|Edelman wyprowadzał stamtąd pojedyncze osoby.
+
+@dzuma|Dżuma|Albert Camus|Współczesność|powieść parabola|1947
+S: Epidemia dżumy odcina od świata algierskie miasto Oran. Bohaterowie wybierają różne postawy wobec zła, którego nie mogą do końca pokonać.
+P: W Oranie zaczynają umierać szczury, potem ludzie. Doktor Rieux rozpoznaje dżumę, władze zwlekają. Miasto zostaje zamknięte.
+P: Ludzie cierpią z powodu rozłąki. Dziennikarz Rambert, obcy w mieście, próbuje uciec do ukochanej.
+P: Jean Tarrou organizuje oddziały sanitarne. Dołączają do nich urzędnik Grand, a z czasem Rambert i ksiądz Paneloux.
+P: Paneloux głosi, że dżuma to kara za grzechy. Gdy patrzy na śmierć dziecka sędziego Othona, jego wiara przechodzi kryzys.
+P: Cottard, ścigany przez prawo, cieszy się z zarazy i na niej zarabia. Gdy mija, traci rozum i strzela do ludzi.
+P: Epidemia wygasa. Umierają Tarrou i, z dala od Oranu, żona Rieux. Okazuje się, że narratorem kroniki był Rieux.
+P: Ostatnie słowa ostrzegają: bakcyl dżumy nigdy nie umiera i może się obudzić.
+H: Bernard Rieux – lekarz, walczy, bo to uczciwe
+H: Jean Tarrou – chce być „świętym bez Boga”, sprzeciwia się zabijaniu
+H: Raymond Rambert – wybiera między własnym szczęściem a solidarnością i zostaje
+H: Ojciec Paneloux – jezuita, jego wiara jest wystawiona na próbę
+H: Joseph Grand – skromny urzędnik, cichy bohater
+H: Cottard – korzysta na nieszczęściu
+M: Postawy wobec zła
+M: Solidarność i bezinteresowna pomoc
+M: Cierpienie niewinnych: śmierć dziecka
+M: Izolacja i rozłąka
+M: Praca i obowiązek
+K: parabola – opowieść o ukrytym, ogólnym sensie
+K: dżuma to choroba, wojna i okupacja, totalitaryzm oraz zło w człowieku
+K: egzystencjalizm – człowiek jest wolny i odpowiada za swoje wybory
+K: heroizm bez patosu – „jedyny sposób walki z dżumą to uczciwość”
+C: Księga Hioba, mit o Syzyfie, Zdążyć przed Panem Bogiem, pandemia COVID-19
+?Kto jest narratorem Dżumy?|Doktor Rieux|Tarrou|Rambert|Grand|Ujawnia się dopiero na końcu.
+?Dlaczego Rambert zostaje w Oranie?|Wstydziłby się być szczęśliwy sam|Nie znalazł przewoźnika|Zachorował|Zostaje aresztowany|Wybiera solidarność z innymi.
+?Kto cieszy się z epidemii?|Cottard|Paneloux|Grand|Othon|Dzięki niej policja przestaje się nim zajmować.
+?Co dżuma oznacza metaforycznie?|Zło, na przykład wojnę i totalitaryzm|Postęp|Miłość|Biedę|To powieść parabola o wielu znaczeniach.
+?Co zmienia poglądy ojca Paneloux?|Śmierć niewinnego dziecka|List od papieża|Rozmowa z Cottardem|Koniec epidemii|Nie może już mówić o zarazie jako prostej karze.
+
+@rok1984|Rok 1984|George Orwell|Współczesność|antyutopia|1949
+S: Winston Smith żyje w totalitarnym państwie Oceania. Buntuje się myślą i miłością, ale system łamie go całkowicie.
+P: W Londynie przyszłości Partia kontroluje wszystko. Teleekrany podglądają ludzi, wszędzie wisi portret Wielkiego Brata.
+P: Winston pracuje w Ministerstwie Prawdy, gdzie fałszuje stare gazety. Zaczyna w tajemnicy pisać dziennik.
+P: Poznaje Julię. Ich zakazany romans to akt buntu. Spotykają się w pokoju nad sklepem Charringtona.
+P: Ufają O’Brienowi z Wewnętrznej Partii, który udaje członka Bractwa. Daje im zakazaną książkę Goldsteina.
+P: Zostają aresztowani. Charrington okazuje się agentem Policji Myśli.
+P: O’Brien torturuje Winstona w Ministerstwie Miłości, zmusza go do wiary, że 2+2=5. W pokoju 101 Winston, przerażony szczurami, zdradza Julię.
+P: Wypuszczony, jest pustym człowiekiem. Kocha Wielkiego Brata.
+H: Winston Smith – pragnie prawdy, zostaje złamany
+H: Julia – praktyczna, buntuje się dla własnego szczęścia
+H: O’Brien – inteligentny oprawca
+H: Wielki Brat – symbol wszechobecnej władzy
+H: Parsons, Syme – ślepo posłuszny sąsiad i twórca słownika nowomowy
+M: Totalitaryzm i inwigilacja
+M: Bunt i jego konsekwencje: klęska jednostki
+M: Manipulacja językiem i historią
+M: Miłość w świecie zniewolenia
+K: nowomowa – język ograniczony tak, by nie dało się pomyśleć buntu
+K: dwójmyślenie – wiara w dwa sprzeczne poglądy naraz
+K: myślozbrodnia, Policja Myśli, teleekran
+K: hasła: „Wojna to pokój. Wolność to niewola. Ignorancja to siła”
+K: antyutopia – wizja złego, zniewolonego społeczeństwa
+C: Inny świat (totalitaryzm), Przedwiośnie (rewolucja), Ferdydurke (nacisk na jednostkę), propaganda i media społecznościowe
+?Czym zajmuje się Winston w Ministerstwie Prawdy?|Fałszuje dawne dokumenty|Uczy historii|Przesłuchuje więźniów|Pisze wiersze|Nazwa urzędu jest odwrotnością tego, co robi.
+?Po co Partia tworzy nowomowę?|Aby ograniczyć myślenie|Aby ułatwić naukę języków|Aby wzbogacić literaturę|Aby porozumieć się z wrogiem|Bez słów nie da się wyrazić buntu.
+?Co łamie Winstona w pokoju 101?|Szczury|Głód|Samotność|Ogień|Wtedy zdradza Julię.
+?Jak kończy się powieść?|Winston kocha Wielkiego Brata|Winston obala Partię|Julia ratuje Winstona|Winston ucieka|System odnosi pełne zwycięstwo.
+?Dwójmyślenie to|przyjmowanie dwóch sprzecznych przekonań|podwójna praca|udawanie dwóch osób|czytanie między wierszami|To jedno z narzędzi zniewolenia umysłu.
+
+@tango|Tango|Sławomir Mrożek|Współczesność|dramat groteskowy, teatr absurdu|1964
+S: W domu, w którym wolno wszystko, syn chce wprowadzić zasady. Bunt młodego przeciw brakowi reguł kończy się przejęciem władzy przez prymitywną siłę.
+P: Artur wraca do domu, w którym panuje bałagan. Rodzice, Stomil i Eleonora, dawno temu zbuntowali się przeciw normom. Eleonora ma romans z prostakiem Edkiem.
+P: Artur chce przywrócić dawny porządek. Pomaga mu wuj Eugeniusz. Namawia kuzynkę Alę na tradycyjny ślub.
+P: Terroryzuje rodzinę bronią, każe się elegancko ubrać. Szybko rozumie, że sama forma bez idei nie wystarczy.
+P: Szuka idei. Babcia Eugenia umiera na katafalku, a Artur ogłasza, że podstawą porządku będzie władza i śmierć. Edek ma być jej ramieniem.
+P: Ala wyznaje, że zdradziła go z Edkiem. Artur załamuje się, a Edek zabija go ciosem.
+P: Władzę przejmuje Edek. Tańczy tango La Cumparsita z Eugeniuszem.
+H: Artur – inteligent, idealista, chce zasad; przypomina bohatera romantycznego
+H: Stomil – ojciec, artysta eksperymentator, bezradny
+H: Eleonora – matka, ceni swobodę
+H: Edek – prymitywna, bezmyślna siła
+H: Ala – szuka uczucia, nie zasad
+H: Eugenia i Eugeniusz – babcia i wuj, najstarsze pokolenie
+M: Bunt i konflikt pokoleń, tu odwrócony
+M: Władza i przemoc
+M: Kryzys wartości
+M: Rola inteligencji
+K: groteska – śmieszność obok grozy, absurd
+K: tango – dawniej symbol buntu, na końcu taniec zwycięskiej siły
+K: Edek – symbol prostactwa, które dochodzi do władzy
+K: parabola – model przejmowania władzy totalitarnej
+C: Wesele (taniec chocholi), Ferdydurke (forma), Górą „Edek” Nowakowskiego, Dziady cz. III (postawa Artura)
+?Przeciwko czemu buntuje się Artur?|Przeciwko brakowi zasad|Przeciwko surowym rodzicom|Przeciwko szkole|Przeciwko biedzie|To odwrócony konflikt pokoleń.
+?Kto przejmuje władzę na końcu?|Edek|Stomil|Eugeniusz|Ala|Zwycięża naga siła.
+?Z kim Edek tańczy tango?|Z Eugeniuszem|Z Alą|Z Eleonorą|Z Arturem|Stare pokolenie poddaje się przemocy.
+?Co ostatecznie załamuje Artura?|Zdrada Ali|Śmierć babci|Ucieczka ojca|Brak pieniędzy|Potem zabija go Edek.
+
+@edek|Górą „Edek”|Marek Nowakowski|Współczesność|opowiadanie|1999
+S: Krótka scena z Warszawy lat dziewięćdziesiątych. Spór o miejsce parkingowe pokazuje, kto wygrywa po zmianie ustroju: siła i tupet.
+P: W ciasnym rzędzie samochodów zwalnia się miejsce. Pierwszy podjeżdża mały fiat, ale jego kierowca wjeżdża za daleko.
+P: Miejsce próbuje zająć wielki, lśniący ford. Trwa wojna nerwów, kierowca malucha trąbi i tłumaczy, że był pierwszy.
+P: Kierowca fiata w końcu ustępuje, a ford zajmuje miejsce.
+P: Drobny inteligent w okularach skarży się: „Panie, jak tak można?”. Wysoki, tęgi mężczyzna w skórzanej kurtce mija go, jakby go nie widział.
+H: „Edek” – silny, pewny siebie, bezczelny; człowiek nowych czasów
+H: Kierowca malucha – drobny, wykształcony, bezradny
+H: Narrator – obserwator ulicy
+M: Prawo silniejszego
+M: Słabość inteligencji
+M: Przemiany po 1989 roku
+M: Agresja i brak kultury w codzienności
+K: nawiązanie do Edka z Tanga Mrożka
+K: kontrast: ford i maluch, siła i słabość
+K: hiperbola, na przykład Edek „jak wieża oblężnicza”
+K: transformacja ustrojowa
+C: Tango (Edek), bajki Krasickiego (Jagnię i wilcy), Lalka (społeczeństwo i pieniądz)
+?Do jakiego utworu nawiązuje tytułowy Edek?|Do Tanga|Do Ferdydurke|Do Wesela|Do Lalki|Edek z dramatu Mrożka uosabia prymitywną siłę.
+?O co toczy się spór?|O miejsce parkingowe|O pracę|O mieszkanie|O dług|Codzienna sytuacja pokazuje szersze zjawisko.
+?Jak kończy się spór?|Wygrywa kierowca forda|Wygrywa kierowca malucha|Rozdziela ich policja|Obaj odjeżdżają|„Górą” znaczy, że Edek zwycięża.
+?Jakie czasy pokazuje opowiadanie?|Lata 90. po zmianie ustroju|Stan wojenny|Dwudziestolecie międzywojenne|Okupację|Tom Prawo prerii ukazał się w 1999 roku.
+
+@miejsce|Miejsce|Andrzej Stasiuk|Współczesność|opowiadanie|1995
+S: Narrator opowiada turyście o cerkwi, którą rozebrano i zabrano do muzeum. Pyta, czy można przenieść miejsce, czy tylko budynek.
+P: W bezludnej okolicy Beskidu został prostokąt gołej ziemi. Po cerkwi, która stała tu dwieście lat, nie ma śladu.
+P: Mężczyzna z plecakiem i aparatem pyta, co tu było. „Cerkiew. Zabrali ją do muzeum”.
+P: Narrator wyobraża sobie budowę świątyni i ludzi, którzy ścinali drzewa. Wspomina jej wnętrze, naiwne malowidła i powolne niszczenie po odejściu mieszkańców.
+P: Uważa, że odnowiona cerkiew w muzeum traci swój sens, bo wyrwano ją z czasu i miejsca.
+P: Na koniec turysta pyta o wejście. „Tu. Stoi pan na progu”.
+H: Narrator – wrażliwy na pamięć i sacrum, zna historię cerkwi
+H: Turysta z aparatem – przybysz z zewnątrz, ogląda i fotografuje
+M: Pamięć i przemijanie
+M: Miejsce święte: sacrum trwa mimo braku budynku
+M: Zniknięcie dawnej społeczności, Łemków
+M: Prawda a muzealna kopia
+K: sacrum i profanum – sfera święta i świecka
+K: mała ojczyzna – miejsce, które kształtuje ludzi
+K: realistyczny opis łączy się z refleksją metafizyczną
+K: tło historyczne: wysiedlenia Łemków, akcja „Wisła” w 1947 roku
+C: Pan Tadeusz (utracona ojczyzna), Kohelet (przemijanie), Chłopi (wspólnota i ziemia), Podróże z Herodotem (pamięć)
+?Co stało się z cerkwią?|Rozebrano ją i zabrano do muzeum|Spłonęła|Zamieniono ją w hotel|Zburzyło ją wojsko|„Całą, ale po kawałku”.
+?Co według narratora jest niemożliwe?|Przeniesienie miejsca|Odnowienie malowideł|Fotografowanie ruin|Budowa z drewna|Budynek można przenieść, miejsca nie.
+?Co znaczy zdanie „Stoi pan na progu”?|Miejsce trwa, mimo że cerkwi nie ma|Turysta ma odejść|Drzwi są zamknięte|Cerkiew zostanie odbudowana|Próg to granica między światem zwykłym a świętym.
+
+@andrews|Profesor Andrews w Warszawie|Olga Tokarczuk|Współczesność|opowiadanie|2001
+S: Angielski psycholog przylatuje do Warszawy tuż przed stanem wojennym. Nie zna języka ani sytuacji i nagle zostaje sam w obcym, groźnym świecie.
+P: Profesor Andrews, przedstawiciel znanej szkoły psychologicznej, przyjeżdża na tydzień z wykładami. Opiekuje się nim Gosza (Gosha), która zawozi go do pustego mieszkania w bloku.
+P: Rano 13 grudnia 1981 roku widzi na ulicach czołgi i żołnierzy. Telefon nie działa, opiekunka się nie zjawia.
+P: Błąka się po zimowym mieście. Nie rozumie kolejek, pustych sklepów ani milczenia ludzi. Ogląda sprzedaż karpi: „Żywą czy na miejscu?”.
+P: Jego wiedza psychologiczna okazuje się bezużyteczna. Czuje lęk, głód i osamotnienie.
+P: Pomaga mu przypadkowy mieszkaniec, dzięki któremu trafia do ludzi.
+H: Profesor Andrews – uczony, zagubiony, traci pewność siebie
+H: Gosza – młoda Polka, opiekunka i tłumaczka
+H: Mieszkańcy Warszawy – zmęczeni, milczący, ale zdolni do ludzkiego gestu
+M: Obcość i zagubienie
+M: Człowiek wobec historii
+M: Samotność i potrzeba bliskości
+M: Bezradność teorii wobec życia
+M: Stan wojenny widziany z zewnątrz
+K: perspektywa obcego – zwykłe rzeczy stają się dziwne
+K: stan wojenny – wprowadzony 13 grudnia 1981 roku przez władze komunistyczne
+K: labirynt – obce miasto, z którego trudno wyjść
+C: Dżuma (zamknięte miasto), Podróże z Herodotem (spotkanie z innością), Raport o stanie wojennym Nowakowskiego
+?Kiedy profesor Andrews trafia do Warszawy?|Tuż przed wprowadzeniem stanu wojennego|Po wojnie w 1945 roku|W 1989 roku|W czasie Marca 1968|Akcja toczy się w grudniu 1981 roku.
+?Kim z zawodu jest Andrews?|Psychologiem|Historykiem|Lekarzem|Dziennikarzem|Jego teorie nie pomagają mu zrozumieć sytuacji.
+?Dlaczego bohater czuje się zagubiony?|Nie zna języka ani sytuacji politycznej|Stracił pamięć|Jest ścigany|Jest ciężko chory|Świat oglądamy oczami obcego.
+
+@herodot|Podróże z Herodotem (fragmenty)|Ryszard Kapuściński|Współczesność|reportaż, esej autobiograficzny|2004
+S: Kapuściński opowiada o swoich pierwszych podróżach reporterskich i o Dziejach Herodota, które stale woził ze sobą. To książka o ciekawości świata i szacunku dla innych.
+P: Młody reporter marzy tylko o przekroczeniu granicy. Redaktorka naczelna wysyła go do Indii i daje na drogę Dzieje Herodota.
+P: Indie: nie zna języka, przytłacza go inność i bieda. Zaczyna uczyć się angielskiego i czytać o kraju.
+P: Chiny: doświadcza wielkiego muru, także w znaczeniu przenośnym: kontroli i nieufności.
+P: Afryka i Bliski Wschód: między innymi Sudan, Egipt, Etiopia i Iran. Obserwuje ludzi i ważne wydarzenia.
+P: Przeplata własne przygody z historiami Herodota o wojnach Greków z Persami. Widzi w nim pierwszego reportera.
+H: Narrator (Kapuściński) – ciekawy, pokorny, uczy się świata
+H: Herodot – grecki historyk z V w. p.n.e., wzór podróżnika i badacza
+H: Spotkani ludzie – przewodnicy po obcych kulturach
+M: Podróż jako poznanie świata i siebie
+M: Spotkanie z Innym
+M: Pamięć i przemijanie: Herodot spisuje dzieje, by nie zatarł ich czas
+M: Bariera języka i kultury
+K: reportaż literacki – fakty i refleksja
+K: Inny – ktoś z odmiennej kultury, partner dialogu
+K: przekraczanie granic: geograficznych, kulturowych, czasowych
+C: Odyseja (podróż), Profesor Andrews w Warszawie (obcość), Przedwiośnie (droga do Polski), Mitologia
+?Jaką książkę Kapuściński dostaje na pierwszą podróż?|Dzieje Herodota|Odyseję|Biblię|Mitologię|Towarzyszy mu przez całe życie.
+?Dokąd prowadzi pierwsza daleka podróż reportera?|Do Indii|Do Chin|Do Egiptu|Do Ameryki|Do Chin pojechał później.
+?Kim jest dla Kapuścińskiego Herodot?|Pierwszym reporterem|Rywalem|Tłumaczem|Bohaterem mitu|Podróżował, pytał i sprawdzał relacje.
+?Jaka postawa wobec innych kultur wynika z książki?|Ciekawość i szacunek|Wyższość|Strach|Obojętność|Poznanie Innego pozwala lepiej poznać siebie.
