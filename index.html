@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Matura na piątkę</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="lib/fonts.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Matura"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#2f43e0">
+<meta name="description" content="Zadania z matury z matematyki, streak i postać. Działa bez internetu.">
+<link rel="stylesheet" href="lib/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14152b);--grid:light-dark(#e6eaff,#1d1f3d);--ink:light-dark(#171a3d,#f1f2ff);--mut:light-dark(#5a5f86,#a9aed6);--card:light-dark(#fff,#1f2142);--line:light-dark(#cfd5f7,#3a3e6e);--blue:#2f43e0;--blue2:#1f2fb0;--link:light-dark(#2f43e0,#9fabff);--sun:#ffd23f;--hot:#ff5a45;--ok:light-dark(#0b7a4b,#5fe0a4);--okbg:light-dark(#dcf7e9,#143a30);--bad:light-dark(#b8261a,#ff9c90);--badbg:light-dark(#ffe4e0,#46212b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:600 17px/1.5 Nunito,system-ui,sans-serif;background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/24px 24px;overflow-x:clip}
+body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+h1,h2,.num{font-family:"Baloo 2",Nunito,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0}
+h1{font-size:34px}h2{font-size:23px;margin:28px 0 12px}p{margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;min-height:44px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:620px;margin:auto;padding:0 max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left))}
+main{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+.hero{background:var(--blue);color:#fff;padding:calc(20px + env(safe-area-inset-top)) 0 26px;border-radius:0 0 34px 34px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 46%;gap:8px;align-items:center}
+.top svg{width:100%;max-width:230px;display:block;justify-self:end}
+.streak{display:flex;align-items:center;gap:8px;margin-top:10px}.streak svg{width:46px;flex:none}.streak .num{font-size:62px;color:var(--sun);line-height:.9}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:18px 0;text-align:center;font-size:14px}
+.week i{display:grid;place-items:center;height:36px;margin-top:4px;border-radius:12px;background:var(--blue2);font-style:normal}.week .on i{background:var(--sun)}.week .now i{box-shadow:0 0 0 2px #fff}.week svg{width:20px}
+.big{display:block;width:100%;min-height:56px;border-radius:18px;background:var(--sun);color:#171a3d;font-weight:800;font-size:19px;box-shadow:0 5px 0 #d49f00;padding:8px 16px}
+.big:active{transform:translateY(4px);box-shadow:0 1px 0 #d49f00}.big:disabled{opacity:.45}
+.bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden}.bar b{display:block;height:100%;border-radius:9px;background:var(--sun);transition:width .3s}
+.hero .bar{background:var(--blue2);margin:6px 0 18px}
+.row{display:block;width:100%;text-align:left;padding:14px 16px;margin-bottom:10px;background:var(--card);border:2px solid var(--line);border-radius:18px}
+.row span{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-weight:800}
+.row small{display:block;margin:-6px 0 10px;font-size:15px;color:var(--mut)}.row em{font-style:normal;color:var(--mut);white-space:nowrap}.row .bar b{background:var(--blue)}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:2}
+nav div{display:grid;grid-template-columns:repeat(3,1fr);max-width:620px;margin:auto}nav button{padding:8px 0 7px;font-size:14px;font-weight:800;color:var(--mut)}nav svg{display:block;width:26px;height:26px;margin:0 auto 1px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}nav [aria-current=page]{color:var(--link)}
+.quiz{padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.qtop{display:flex;align-items:center;gap:12px}.qtop .bar{flex:1}.x{width:44px;font-size:30px;line-height:1;color:var(--mut)}
+.src{color:var(--mut);font-size:15px;margin:16px 0 8px}.src a{color:var(--link)}
+.q{font-size:20px;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;overflow-x:auto}.q img{display:block;max-width:100%;margin:14px auto 0;background:#fff;border-radius:10px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin-top:10px;padding:12px 14px;min-height:58px;background:var(--card);border:2px solid var(--line);border-radius:18px;overflow-x:auto}
+.opt b{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--grid)}
+.sel{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}.sel b{background:var(--blue);color:#fff}
+.good{border-color:var(--ok);background:var(--okbg)}.wrong{border-color:var(--bad);background:var(--badbg)}
+.tf{margin-top:10px;padding:14px;background:var(--card);border:2px solid var(--line);border-radius:18px}.tf div,.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.tf button,.chip{border:2px solid var(--line);border-radius:14px;font-weight:800;background:var(--card);padding:6px 14px}
+.chip.sel,.tf .sel{background:var(--blue);color:#fff}
+.res{border-radius:20px;padding:16px;margin:16px 0;overflow-x:auto}.res h2{margin:0 0 6px}.res.g{background:var(--okbg)}.res.g h2{color:var(--ok)}.res.b{background:var(--badbg)}.res.b h2{color:var(--bad)}.res.n{background:var(--card);border:2px solid var(--line)}
+.act{margin-top:18px}.chips{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:46px;height:46px;border-radius:50%;border:3px solid transparent}.sw.on{box-shadow:0 0 0 3px var(--ink)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.pick button{border:2px solid var(--line);border-radius:18px;background:var(--card);padding:6px;font-size:14px}.pick svg{display:block;width:78%;margin:auto}.pick .sel{border-width:3px}.pick :disabled{opacity:.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:6px}.stats .num{display:block;font-size:32px}
+input{width:100%;min-height:52px;border:2px solid var(--line);border-radius:16px;background:var(--card);padding:0 16px;font-size:18px}
+.done{text-align:center;padding-top:calc(40px + env(safe-area-inset-top))}.done>svg{width:210px}.mut{color:var(--mut);font-size:15px}
+.done .big,.done p{margin-top:16px}.plain{display:block;width:100%;margin-top:14px;color:var(--link);font-weight:800}
+@media(prefers-reduced-motion:no-preference){.hop{animation:hop .7s 2}@keyframes hop{40%{transform:translateY(-14px)}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main id="app"><div class="wrap" style="padding-top:60px"><h1>Matura na piątkę</h1><p id="msg">Wczytuję zadania…</p></div></main>
+<nav id="nav" hidden aria-label="Główne"><div></div></nav>
+<script src="lib/katex.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),app=$('app'),nav=$('nav');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// Tekst zadania: zwykły tekst, a wzory LaTeX między znakami $.
+const tx=s=>String(s).split('$').map((p,i)=>i%2?(window.katex?katex.renderToString(p,{throwOnError:false}):esc(p)):esc(p).replace(/\n/g,'<br>')).join('');
+const pl=(n,a,b,c)=>n===1?a:(n%10>1&&n%10<5&&!(n%100>11&&n%100<15))?b:c;
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const ago=n=>{const d=new Date();return key(new Date(d.getFullYear(),d.getMonth(),d.getDate()-n))};
+const KEY='matura-v1',standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');navigator.storage?.persist?.();
+let Q=[],tab='start',ses=null;
+let S={days:{},seen:{},prof:{t:0,name:'',shape:'tri',col:'#ff5a45',acc:'none',goal:5}};
+
+// Łączy postępy z dwóch urządzeń bez gubienia dni ani odpowiedzi.
+const merge=(a,b)=>{const o={days:{...a.days},seen:{...a.seen},prof:(b.prof?.t||0)>(a.prof?.t||0)?{...a.prof,...b.prof}:a.prof};
+ for(const k in b.days||{}){const x=o.days[k]||{n:0,xp:0},y=b.days[k];o.days[k]={n:Math.max(x.n,y.n),xp:Math.max(x.xp,y.xp),met:!!(x.met||y.met)}}
+ for(const k in b.seen||{})if(!o.seen[k]||b.seen[k].t>o.seen[k].t)o.seen[k]=b.seen[k];
+ return o};
+try{const r=JSON.parse(localStorage.getItem(KEY));if(r)S=merge(S,r)}catch{}
+let doc=null,busy=false,again=false,sync='Postępy zapisują się na tym urządzeniu.';
+const push=async()=>{if(!doc)return;if(busy){again=true;return}busy=true;
+ try{await doc.set(JSON.parse(JSON.stringify(S)));sync='Postępy są zapisane na Twoim koncie.'}catch{sync='Nie udało się zapisać na koncie. Postępy są na tym urządzeniu.'}
+ busy=false;if(again){again=false;push()}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}push()};
+
+const day=()=>S.days[ago(0)]||{n:0,xp:0};
+const streak=()=>{let i=S.days[ago(0)]?.met?0:1,n=0;while(S.days[ago(i)]?.met){n++;i++}return n};
+const best=()=>{let m=0;for(const k in S.days)if(S.days[k].met){const [y,o,d]=k.split('-').map(Number);let n=0;while(S.days[key(new Date(y,o-1,d-n))]?.met)n++;m=Math.max(m,n)}return m};
+const xp=()=>Object.values(S.days).reduce((a,d)=>a+d.xp,0);
+
+const SH={tri:['Trójkąt','M100 26Q108 26 113 35L178 152Q186 170 166 170H34Q14 170 22 152L87 35Q92 26 100 26Z'],cir:['Koło','M100 28A72 72 0 1 1 99.9 28Z'],sq:['Kwadrat','M50 34H150Q170 34 170 54V150Q170 170 150 170H50Q30 170 30 150V54Q30 34 50 34Z'],hex:['Sześciokąt','M92 28Q100 23 108 28L163 60Q171 65 171 74V128Q171 137 163 142L108 172Q100 177 92 172L37 142Q29 137 29 128V74Q29 65 37 60Z'],par:['Parabola','M24 40Q28 26 42 34Q100 62 158 34Q172 26 176 40Q160 172 100 172Q40 172 24 40Z'],dro:['Romb','M90 28Q100 18 110 28L172 90Q182 100 172 110L110 170Q100 180 90 170L28 110Q18 100 28 90Z']};
+const COL=['#ff5a45','#ffd23f','#35c98a','#48b8ff','#ff8fc4','#b48cff'];
+const AC={none:['Bez dodatku',0],glas:['Okulary',0],head:['Słuchawki',0],bow:['Kokarda',3],crown:['Korona',7],grad:['Biret',14]};
+const face=(p,mood)=>{const y=p.shape==='tri'?112:100,t=p.shape==='par'?48:32,d=(SH[p.shape]||SH.tri)[1];
+ const acc={none:'',glas:`<g fill="#fff" fill-opacity=".35" stroke="#171a3d" stroke-width="6"><circle cx="76" cy="${y}" r="19"/><circle cx="124" cy="${y}" r="19"/><path d="M95 ${y}h10"/></g>`,
+ head:`<path d="M34 ${y}C30 -6 170 -6 166 ${y}" fill="none" stroke="#171a3d" stroke-width="9"/><rect x="20" y="${y-20}" width="24" height="44" rx="11" fill="#fff" stroke="#171a3d" stroke-width="5"/><rect x="156" y="${y-20}" width="24" height="44" rx="11" fill="#fff" stroke="#171a3d" stroke-width="5"/>`,
+ bow:`<g transform="translate(100 ${t+4})" fill="#ff4f8b" stroke="#171a3d" stroke-width="4" stroke-linejoin="round"><path d="M0 0L-34 -17V17ZM0 0L34 -17V17Z"/><circle r="9"/></g>`,
+ crown:`<path d="M66 ${t+10}L60 ${t-26}L82 ${t-10}L100 ${t-32}L118 ${t-10}L140 ${t-26}L134 ${t+10}Z" fill="#ffe27a" stroke="#171a3d" stroke-width="5" stroke-linejoin="round"/>`,
+ grad:`<g stroke="#171a3d" stroke-width="4" stroke-linejoin="round"><path d="M68 ${t-8}V${t+12}Q100 ${t+24} 132 ${t+12}V${t-8}Z" fill="#3b3f78"/><path d="M100 ${t-30}L160 ${t-9}L100 ${t+10}L40 ${t-9}Z" fill="#4c5199"/><path d="M152 ${t-8}V${t+24}" stroke="#ffd23f" stroke-width="6"/></g>`}[p.acc]||'';
+ const id='c'+Math.random().toString(36).slice(2,8);
+ return `<svg viewBox="0 -8 200 200" role="img" aria-label="${(SH[p.shape]||SH.tri)[0]}"><ellipse cx="100" cy="180" rx="58" ry="7" fill="#0b1040" opacity=".28"/><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${COL.includes(p.col)?p.col:COL[0]}"/><g clip-path="url(#${id})"><path d="M135 0Q150 120 40 190H200V0Z" fill="#171a3d" opacity=".13"/><ellipse cx="62" cy="62" rx="12" ry="22" transform="rotate(32 62 62)" fill="#fff" opacity=".4"/></g><g fill="#171a3d"><ellipse cx="76" cy="${y}" rx="8" ry="11"/><ellipse cx="124" cy="${y}" rx="8" ry="11"/></g><g fill="#fff"><circle cx="79" cy="${y-4}" r="3"/><circle cx="127" cy="${y-4}" r="3"/></g><path d="${mood?`M82 ${y+18}Q100 ${y+48} 118 ${y+18}Z`:`M86 ${y+21}Q100 ${y+34} 114 ${y+21}`}" fill="${mood?'#171a3d':'none'}" stroke="#171a3d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>${acc}</svg>`};
+const FL='<svg viewBox="0 0 40 48" aria-hidden="true"><path d="M21 1C25 11 38 17 38 31A18 16 0 0 1 2 31C2 23 7 19 10 12C12 16 14 18 16 18C20 14 21 8 21 1Z" fill="#ff5a45"/><path d="M21 21C23 27 29 29 29 36A9 9 0 0 1 11 36C11 31 15 30 16 26C18 27 20 25 21 21Z" fill="#ffe27a"/></svg>';
+
+const topics=()=>[...new Set(Q.map(q=>q.topic))];
+const okd=q=>S.seen[q.id]?.ok, bad=q=>S.seen[q.id]&&!S.seen[q.id].ok;
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const LV=['','łatwe','średnie','trudne'];
+const KIND={all:()=>Q,bad:()=>Q.filter(bad),bus:()=>Q.filter(q=>q.bus),l1:()=>Q.filter(q=>q.lvl===1),l2:()=>Q.filter(q=>q.lvl===2),l3:()=>Q.filter(q=>q.lvl===3)};
+const pool=k=>k[0]==='t'?Q.filter(q=>q.topic===topics()[k.slice(1)]):(KIND[k]||KIND.all)();
+const start=(kind,n=5)=>{let list=pool(kind);if(!list.length){kind='all';list=Q}const p=shuf([...list]).sort((a,b)=>rank(a)-rank(b)).slice(0,n);if(!p.length)return;ses={kind,ids:p.map(q=>q.id),i:0,pick:null,shown:false,right:0,xp:0,met:false};draw()};
+const rank=q=>!S.seen[q.id]?0:bad(q)?1:2;
+const bar=(a,b)=>`<div class="bar"><b style="width:${b?Math.min(100,a/b*100):0}%"></b></div>`;
+
+const vStart=()=>{const n=streak(),d=day(),g=S.prof.goal,now=(new Date().getDay()+6)%7,wr=Q.filter(bad).length;
+ return `<section class="hero"><div class="wrap"><div class="top"><div><h1>${S.prof.name?'Cześć, '+esc(S.prof.name):'Cześć'}</h1><div class="streak">${FL}<span class="num">${n}</span></div><p>${pl(n,'dzień','dni','dni')} z rzędu</p></div>${face(S.prof,n>0)}</div>
+ <div class="week">${['Pn','Wt','Śr','Cz','Pt','So','Nd'].map((w,i)=>{const on=i<=now&&S.days[ago(now-i)]?.met;return `<div class="${on?'on':''} ${i===now?'now':''}">${w}<i aria-label="${on?'cel zaliczony':'brak celu'}">${on?FL:''}</i></div>`}).join('')}</div>
+ <p>${d.met?'Cel na dziś zrobiony':`Dziś ${d.n} z ${g} zadań`}</p>${bar(d.n,g)}<button class="big" data-go="all">${d.met?'Jeszcze jedna seria':'Ćwicz teraz'}</button></div></section>
+ <div class="wrap"><h2>Wybierz serię</h2>${[['bus','W autobusie','Bez kartki, wystarczy głowa i kciuk'],['l1','Łatwe','Jeden krok i masz wynik'],['l2','Średnie','Kilka kroków, przyda się kartka'],['l3','Trudne','Dowody i zadania za 2–4 punkty']].map(([k,t,d])=>{const l=pool(k),o=l.filter(okd).length;return `<button class="row" data-go="${k}"><span>${t}<em>${o} z ${l.length}</em></span><small>${d}</small>${bar(o,l.length)}</button>`}).join('')}${wr?`<h2>Do poprawy</h2><button class="row" data-go="bad"><span>Powtórz błędne zadania<em>${wr}</em></span></button>`:''}<h2>Działy</h2>${vTop()}</div>`};
+const vTop=()=>topics().map((t,i)=>{const l=Q.filter(q=>q.topic===t),o=l.filter(okd).length;return `<button class="row" data-topic="${i}"><span>${esc(t)}<em>${o} z ${l.length}</em></span>${bar(o,l.length)}</button>`}).join('');
+const vList=()=>{const g=[...new Set(Q.map(q=>q.src))];return `<div class="wrap" style="padding-top:calc(22px + env(safe-area-inset-top))"><h1>Arkusze</h1><p class="mut">Zadania po kolei. Wracasz tam, gdzie skończysz. Treść: CKE, z arkusze.pl. Rozwiązania i podział na poziomy opracował Claude, a wyniki sprawdzono z rozwiązaniami CKE.</p><h2></h2>${g.map((s,i)=>{const l=Q.filter(q=>q.src===s),o=l.filter(okd).length;return `<button class="row" data-src="${i}"><span>${esc(s)}<em>${o} z ${l.length}</em></span>${bar(o,l.length)}</button>`}).join('')}</div>`};
+const vProf=()=>{const p=S.prof,b=best(),x=xp();
+ return `<section class="hero"><div class="wrap"><div style="max-width:210px;margin:auto">${face(p,true)}</div><div class="stats"><div><span class="num">${streak()}</span>streak</div><div><span class="num">${b}</span>rekord</div><div><span class="num">${x}</span>${pl(x,'punkt','punkty','punktów')}</div></div></div></section>
+ <div class="wrap"><h2><label for="name">Imię</label></h2><input id="name" maxlength="20" autocomplete="given-name" value="${esc(p.name)}">
+ <h2>Postać</h2><div class="pick">${Object.keys(SH).map(k=>`<button data-set="shape:${k}" class="${p.shape===k?'sel':''}" aria-pressed="${p.shape===k}">${face({...p,shape:k,acc:'none'})}${SH[k][0]}</button>`).join('')}</div>
+ <h2>Kolor</h2><div class="chips">${COL.map((c,i)=>`<button class="sw ${p.col===c?'on':''}" style="background:${c}" data-set="col:${c}" aria-label="Kolor ${i+1}" aria-pressed="${p.col===c}"></button>`).join('')}</div>
+ <h2>Dodatek</h2><div class="pick">${Object.keys(AC).map(k=>{const lock=b<AC[k][1];return `<button data-set="acc:${k}" ${lock?'disabled':''} class="${p.acc===k?'sel':''}" aria-pressed="${p.acc===k}">${face({...p,acc:k})}${lock?`Streak ${AC[k][1]} dni`:AC[k][0]}</button>`}).join('')}</div>
+ <h2>Cel dzienny</h2><div class="chips">${[3,5,10,15].map(g=>`<button class="chip ${p.goal===g?'sel':''}" data-set="goal:${g}" aria-pressed="${p.goal===g}">${g} ${pl(g,'zadanie','zadania','zadań')}</button>`).join('')}</div>${standalone?"":`<h2>Zainstaluj na iPhonie</h2><p>W Safari stuknij Udostępnij, a potem „Do ekranu początkowego”.</p>`}<h2>Wyślij kolegom</h2><button class="big" id="share">Udostępnij aplikację</button><p class="mut" id="sync" style="margin-top:22px">${sync}</p></div>`};
+
+const cur=()=>Q.find(q=>q.id===ses.ids[ses.i]);
+const vQuiz=()=>{const q=cur(),s=ses,L='ABCDEF';let body='',foot='';
+ if(q.type==='abcd')body=q.opts.map((o,i)=>`<button class="opt ${s.shown?(i===q.a?'good':i===s.pick?'wrong':''):i===s.pick?'sel':''}" ${s.shown?'disabled':''} data-opt="${i}"><b>${L[i]}</b><span>${tx(o)}</span></button>`).join('');
+ if(q.type==='tf')body=q.st.map(([t,v],i)=>`<div class="tf">${tx(t)}<div>${[true,false].map(b=>{const c=s.pick?.[i]===b;return `<button data-tf="${i}:${b?1:0}" ${s.shown?'disabled':''} class="${s.shown?(b===v?'good':c?'wrong':''):c?'sel':''}">${b?'Prawda':'Fałsz'}</button>`}).join('')}</div></div>`).join('');
+ const ready=q.type==='abcd'?s.pick!==null:q.type==='tf'?q.st.every((_,i)=>s.pick?.[i]!==undefined):true;
+ if(q.type==='open')foot=!s.shown?`<p class="mut act">Rozwiąż na kartce, a potem sprawdź się z rozwiązaniem.</p><button class="big act" id="chk">Pokaż rozwiązanie</button>`:`<div class="res n"><h2>Rozwiązanie</h2>${tx(q.sol)}</div>${s.ok===undefined?`<p>Czy Twoje rozwiązanie jest poprawne?</p><div class="two"><button class="chip good" data-self="1">Tak, mam to</button><button class="chip wrong" data-self="0">Jeszcze nie</button></div>`:''}`;
+ else foot=!s.shown?`<button class="big act" id="chk" ${ready?'':'disabled'}>Sprawdź</button>`:`<div class="res ${s.ok?'g':'b'}" role="status"><h2>${s.ok?'Dobrze!':'Nie tym razem'}</h2>${tx(q.sol)}</div><button class="big" id="next">Dalej</button>`;
+ return `<div class="wrap quiz"><div class="qtop"><button class="x" id="quit" aria-label="Zakończ serię">×</button>${bar(s.i,s.ids.length)}<span>${s.i+1}/${s.ids.length}</span></div>
+ <p class="src">${q.url?`<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.src)}</a>`:esc(q.src)}${q.nr?', zadanie '+esc(q.nr):''}${q.pts?` (${q.pts} pkt)`:''}, ${LV[q.lvl]}</p><div class="q">${tx(q.q)}${q.img?`<img src="${esc(q.img)}" alt="Rysunek do zadania">`:''}</div>${body}${foot}</div>`};
+const vDone=()=>{const s=ses,n=streak(),t=s.ids.length;return `<div class="wrap done">${face(S.prof,true).replace('<svg','<svg class="hop"')}<h1>${s.met?`${n} ${pl(n,'dzień','dni','dni')} z rzędu!`:'Seria skończona'}</h1><p>${s.right} z ${t} dobrze, zdobywasz ${s.xp} ${pl(s.xp,'punkt','punkty','punktów')}.</p>${day().met?'':`<p class="mut">Do celu na dziś: jeszcze ${Math.max(0,S.prof.goal-day().n)}.</p>`}<button class="big" data-go="${s.kind||'all'}">Następna seria</button><button class="plain" id="quit">Wróć na start</button></div>`};
+
+const IC={start:['Start','<path d="M4 12L13 4l9 8M7 10v11h12V10"/>'],list:['Arkusze','<path d="M6 3h11l4 4v16H6zM10 11h7M10 16h7"/>'],prof:['Profil','<circle cx="13" cy="9" r="5"/><path d="M4 23c1-6 17-6 18 0"/>']};
+const draw=(keep)=>{const y=scrollY;nav.hidden=!!ses;app.innerHTML=ses?(ses.i<ses.ids.length?vQuiz():vDone()):{start:vStart,list:vList,prof:vProf}[tab]();
+ nav.firstElementChild.innerHTML=Object.keys(IC).map(k=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}><svg viewBox="0 0 26 26" aria-hidden="true">${IC[k][1]}</svg>${IC[k][0]}</button>`).join('');scrollTo(0,keep?y:0)};
+const grade=ok=>{const q=cur(),k=ago(0),d={...day()},g=ok?(q.type==='open'?20:10):2;ses.ok=ok;ses.right+=ok?1:0;ses.xp+=g;
+ d.n++;d.xp+=g;if(!d.met&&d.n>=S.prof.goal){d.met=true;ses.met=true}S.days[k]=d;S.seen[q.id]={ok,t:Date.now()};save()};
+const next=()=>{ses.i++;ses.pick=null;ses.shown=false;delete ses.ok;draw()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;
+ if(D.tab){tab=D.tab;draw()}
+ else if(D.go)start(D.go);
+ else if(D.topic)start('t'+D.topic);
+ else if(D.src){const s=[...new Set(Q.map(q=>q.src))][D.src];const l=Q.filter(q=>q.src===s),u=l.filter(q=>!S.seen[q.id]);ses={ids:(u.length?u:l).map(q=>q.id),i:0,pick:null,shown:false,right:0,xp:0,met:false};draw()}
+ else if(D.set){const i=D.set.indexOf(':'),k=D.set.slice(0,i),v=D.set.slice(i+1);S.prof={...S.prof,[k]:k==='goal'?+v:v,t:Date.now()};
+  if(k==='goal'&&day().n>=+v&&!day().met)S.days[ago(0)]={...day(),met:true};save();draw(true)}
+ else if(D.opt){ses.pick=+D.opt;draw(true)}
+ else if(D.tf){const [i,v]=D.tf.split(':');ses.pick={...ses.pick,[i]:v==='1'};draw(true)}
+ else if(D.self){grade(D.self==='1');next()}
+ else if(b.id==='chk'){const q=cur();ses.shown=true;if(q.type!=='open')grade(q.type==='abcd'?ses.pick===q.a:q.st.every(([,v],i)=>ses.pick[i]===v));draw(true);document.querySelector('.res').scrollIntoView({block:'nearest'})}
+ else if(b.id==='next')next();
+ else if(b.id==='share'){const url=location.href.split(/[?#]/)[0];if(navigator.share)navigator.share({title:'Matura na piątkę',text:'Zadania maturalne z matmy ze streakiem',url}).catch(()=>{});else navigator.clipboard?.writeText(url).then(()=>{b.textContent='Link skopiowany'},()=>{b.textContent=url})}
+ else if(b.id==='quit'){ses=null;tab='start';draw()}});
+document.addEventListener('input',e=>{if(e.target.id==='name'){S.prof={...S.prof,name:e.target.value.trim(),t:Date.now()};try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}});
+document.addEventListener('change',e=>{if(e.target.id==='name')push()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!ses&&Q.length&&document.activeElement?.id!=='name')draw(true)});
+
+addEventListener('online',push);
+const cloud=async()=>{try{const [db,user]=await Promise.all([window.claude?.use('db'),window.claude?.use('user')]);if(!db||!user)return;const id=await user.id();if(!id)return;
+ const ref=db.doc('data/users/'+id+'/progress');let first=true;
+ ref.onSnapshot(s=>{if(s.metadata?.fromCache)return;if(s.exists)S=merge(S,s.data());if(first){first=false;doc=ref;save()}else{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
+  if(!ses&&tab!=='prof'&&Q.length)draw(true)},()=>{})}catch{}};
+const boot=async h=>{try{const r=await fetch('questions.json');if(!r.ok)throw 0;Q=await r.json();window.pics=[...new Set(Q.map(q=>q.img).filter(Boolean))].map(u=>Object.assign(new Image(),{src:u}));if(h?.tab){tab=h.tab;ses=h.ses?.ids.every(i=>Q.some(q=>q.id===i))?h.ses:null}draw();cloud()}catch{$('msg')&&($('msg').textContent='Nie udało się wczytać zadań. Sprawdź internet i otwórz aplikację ponownie.')}};
+window.claude?.hot?.snapshot(()=>({tab,ses}));
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script></body></html>
