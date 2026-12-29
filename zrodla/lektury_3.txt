@@ -56,8 +56,8 @@ C: Wesele (społeczeństwo), Lalka (biedni i bogaci), Rok 1984 (skutki rewolucji
 @ferdydurke|Ferdydurke (fragmenty)|Witold Gombrowicz|Dwudziestolecie międzywojenne|powieść awangardowa, groteska|1937
 S: Trzydziestoletni Józio zostaje cofnięty do szkoły. Powieść pokazuje, jak ludzie narzucają sobie nawzajem role, czyli formę.
 P: Do Józia przychodzi profesor Pimko, traktuje go jak ucznia i prowadzi do szkoły.
-P: Szkoła: nauczyciel wmawia, że „Słowacki wielkim poetą był”. Gałkiewicz nie może się zachwycić. Uczniowie dzielą się na niewinnych „chłopiąt” Syfona i wulgarnych „chłopaków” Miętusa. Dochodzi do pojedynku na miny.
-P: Stancja u Młodziaków: rodzina udaje nowoczesność. Józio zakochuje się w Zucie, a potem ośmiesza wszystkich i ich pozy.
+P: Szkoła: nauczyciel wmawia, że „Słowacki wielkim poetą był”. Gałkiewicz nie może się zachwycić. Uczniowie dzielą się na niewinnych „chłopiąt” Syfona i wulgarnych „chłopaków” Miętusa. Pojedynek na miny wygrywa Syfon, więc Miętus przemocą „uświadamia” go przez uszy. Syfon się zabija.
+P: Stancja u Młodziaków: rodzina udaje nowoczesność. Józio zakochuje się w Zucie. W jej imieniu zaprasza nocą listami Kopyrdę i Pimkę, budzi domowników i kompromituje wszystkich naraz.
 P: Dworek w Bolimowie: ciotka Hurlecka zdrobnia Józia. Miętus chce bratać się z parobkiem Walkiem. Burzy to porządek panów i chłopów, służba się buntuje.
 P: Józio ucieka z Zosią. Wniosek: „nie ma ucieczki przed gębą, jak tylko w inną gębę”.
 H: Józio – narrator, próbuje uwolnić się od narzuconej formy
@@ -81,15 +81,16 @@ C: Tango (forma i bunt), Rok 1984 (zniewolenie jednostki), Skąpiec (karykatura)
 ?Kto pragnie zbratać się z parobkiem?|Miętus|Syfon|Pimko|Młodziak|Ma to być ucieczka od sztuczności.
 
 @gaz|Proszę państwa do gazu|Tadeusz Borowski|Wojna i okupacja|opowiadanie|1946
-S: Opowiadanie obozowe. Więzień Tadek pomaga przy rozładunku transportu Żydów na rampie w Auschwitz i opisuje mechanizm zagłady bez emocji.
-P: W upalny dzień więźniowie czekają na transport. Francuz Henri i Tadek rozmawiają o jedzeniu, bo „Kanada” żyje z tego, co przywożą ludzie.
-P: Tadek pierwszy raz idzie na rampę z komandem Kanada. Przyjeżdżają stłoczone wagony.
-P: Esesmani prowadzą selekcję: większość jedzie od razu do gazu, nieliczni do pracy. Więźniom nie wolno mówić prawdy ofiarom.
-P: Tadek widzi matkę, która wypiera się dziecka, by przeżyć, piękną dziewczynę, która sama wybiera ciężarówkę, i wyrzucane z wagonów ciała niemowląt.
-P: Czuje złość na ofiary, a nie na oprawców. Dostaje mdłości.
-P: Transport kończy się. Obóz będzie przez kilka dni żył z jego jedzenia.
-H: Tadek – narrator, więzień przystosowany, choć nie całkiem zobojętniały
-H: Henri – doświadczony, cyniczny Francuz z Kanady
+S: Opowiadanie obozowe. Więzień, który jest też narratorem, pomaga przy rozładunku transportu Żydów na rampie w Auschwitz i opisuje mechanizm zagłady bez emocji.
+P: Upalny dzień w obozie. Uprzywilejowani więźniowie z komanda „Kanada” jedzą zapasy i czekają na transport. Francuz Henri mówi wprost, że bez transportów nie mieliby co jeść.
+P: Narrator pierwszy raz idzie z nimi na rampę. Przyjeżdżają stłoczone wagony z Sosnowca i Będzina.
+P: Esesmani dzielą ludzi: większość jedzie od razu do gazu, nieliczni młodzi i silni do pracy. Więźniowie nie mówią ofiarom prawdy. Oszukiwanie do końca to jedyna dopuszczalna litość.
+P: Karetka z Czerwonym Krzyżem wozi nie pomoc, lecz gaz, cyklon B.
+P: Narrator widzi matkę, która wypiera się dziecka, by przeżyć, i piękną dziewczynę, która domyśla się prawdy i sama wsiada na ciężarówkę. Musi wynosić z wagonów ciała niemowląt.
+P: Czuje złość na ofiary, a nie na oprawców. Przy kolejnym transporcie wymiotuje i ukrywa się pod szynami.
+P: Nad ranem komando wraca. Obóz będzie przez kilka dni żył z jedzenia zabranego zamordowanym.
+H: Tadek – tak nazywa się narrator innych opowiadań Borowskiego; tu imię nie jest ważne, liczy się więzień przystosowany, choć nie całkiem zobojętniały
+H: Henri – doświadczony, cyniczny Francuz z Marsylii, więzień z „Kanady”
 H: Ludzie z transportów – ofiary oszukane do końca
 M: Człowiek zlagrowany
 M: Rozpad wartości i relacji, nawet matki z dzieckiem
@@ -109,13 +110,14 @@ C: Inny świat (obrona człowieczeństwa), Zdążyć przed Panem Bogiem, Medalio
 S: Wspomnienia z sowieckiego łagru w Jercewie koło Archangielska. Autor pokazuje system niszczenia człowieka i próby zachowania godności.
 P: Autor zostaje aresztowany w 1940 roku podczas próby przedostania się na Litwę. Przez więzienia, między innymi w Witebsku, trafia do Jercewa.
 P: Obozem rządzą praca ponad siły, głód zależny od normy i przemoc urków, czyli przestępców pospolitych.
-P: Historie więźniów: Kostylew opala rękę w ogniu, żeby nie pracować dla oprawców. Gorcew, były śledczy, ginie z rąk współwięźniów. Pamiętne są też Dom Swidanij i trupiarnia.
-P: Z powodu niewykonania umowy z 1941 roku o uwolnieniu Polaków autor podejmuje protest głodowy. W styczniu 1942 roku wychodzi na wolność i trafia do armii Andersa.
+P: Historie więźniów: Kostylew opala rękę w ogniu, żeby nie pracować dla oprawców, a gdy ma jechać na Kołymę, oblewa się wrzątkiem i umiera. Gorcew, były śledczy NKWD, zostaje rozpoznany. Więźniowie biją go i skazują na najcięższą pracę, aż zamarza w lesie.
+P: Dwa szczególne miejsca: Dom Swidanij, czyli dom widzeń z rodziną, na chwilę przywraca pozory normalnego życia, a trupiarnia to barak dla umierających z wycieńczenia.
+P: Umowa z 1941 roku (układ Sikorski-Majski) dawała Polakom wolność, ale autora nie zwolniono, bo doniósł na niego rzekomy przyjaciel. Podejmuje więc z kilkoma Polakami protest głodowy. W styczniu 1942 roku wychodzi na wolność i trafia do armii Andersa.
 P: Epilog, Rzym 1945: dawny współwięzień prosi o słowo „rozumiem”, bo złożył fałszywe zeznanie i wysłał na śmierć czterech Niemców. Narrator nie potrafi go wypowiedzieć.
 H: Narrator (autor) – obserwator, stara się ocalić godność
 H: Michaił Kostylew – świadomie cierpi, by zachować wolność wewnętrzną
 H: Natalia Lwowna – daje narratorowi książkę Dostojewskiego
-H: Dimka, Pamfiłow, Gorcew – różne sposoby reagowania na obóz
+H: Dimka, Pamfiłow, Gorcew – dawny pop, który odrąbał sobie stopę, by nie pracować w lesie; ojciec, którego wyrzekł się syn; były oprawca, który staje się ofiarą
 H: Współwięzień z epilogu – szuka rozgrzeszenia
 M: Godność i człowieczeństwo w warunkach nieludzkich
 M: Totalitaryzm sowiecki
@@ -136,7 +138,8 @@ S: Rozmowa z Markiem Edelmanem, jednym z przywódców powstania w getcie warszaw
 P: Edelman opowiada o powstaniu z kwietnia 1943 roku bez patosu. Było ich około dwustu dwudziestu, chodziło o wybór sposobu umierania.
 P: Wspomina Mordechaja Anielewicza, komendanta ŻOB, również jego zwykłe, ludzkie strony. Mówi o jego samobójstwie w bunkrze.
 P: Wielka akcja w 1942 roku: Edelman stał przy bramie Umschlagplatzu i wyciągał pojedynczych ludzi z tłumu ponad 400 tysięcy skazanych.
-P: Opisuje głód, numerki życia, poświęcenie lekarki, która podała dzieciom truciznę, by nie poszły do gazu, i śmierć Krystyny Krahelskiej na tle innych „pięknych” śmierci.
+P: Opisuje głód, numerki życia i poświęcenie lekarki, która podała dzieciom truciznę, by nie poszły do gazu. Wspomina Polę Lifszyc: mogła się uratować, ale wróciła, by wsiąść do wagonu razem z matką. Zestawia takie ciche śmierci z „piękną” śmiercią Krystyny Krahelskiej.
+P: Po pierwszym wywiadzie zarzucano mu, że odziera powstańców z wielkości. Oburzała na przykład opowieść o tym, jak Anielewicz malował skrzela rybom, by wyglądały na świeże.
 P: Po wojnie pracuje z profesorem Janem Mollem. Razem podejmują nowatorskie, ryzykowne operacje serca.
 P: Tytułowy wyścig: lekarz stara się osłonić płomień świecy, zanim Bóg ją zgasi.
 H: Marek Edelman – trzeźwy, ironiczny, sprzeciwia się legendzie i patosowi
@@ -162,7 +165,7 @@ S: Epidemia dżumy odcina od świata algierskie miasto Oran. Bohaterowie wybiera
 P: W Oranie zaczynają umierać szczury, potem ludzie. Doktor Rieux rozpoznaje dżumę, władze zwlekają. Miasto zostaje zamknięte.
 P: Ludzie cierpią z powodu rozłąki. Dziennikarz Rambert, obcy w mieście, próbuje uciec do ukochanej.
 P: Jean Tarrou organizuje oddziały sanitarne. Dołączają do nich urzędnik Grand, a z czasem Rambert i ksiądz Paneloux.
-P: Paneloux głosi, że dżuma to kara za grzechy. Gdy patrzy na śmierć dziecka sędziego Othona, jego wiara przechodzi kryzys.
+P: Paneloux głosi, że dżuma to kara za grzechy. Gdy patrzy na śmierć dziecka sędziego Othona, przestaje mówić o karze, a zaczyna o trudnym przyjęciu cierpienia. Wkrótce sam umiera i długo odmawia wezwania lekarza.
 P: Cottard, ścigany przez prawo, cieszy się z zarazy i na niej zarabia. Gdy mija, traci rozum i strzela do ludzi.
 P: Epidemia wygasa. Umierają Tarrou i, z dala od Oranu, żona Rieux. Okazuje się, że narratorem kroniki był Rieux.
 P: Ostatnie słowa ostrzegają: bakcyl dżumy nigdy nie umiera i może się obudzić.
@@ -222,11 +225,11 @@ C: Inny świat (totalitaryzm), Przedwiośnie (rewolucja), Ferdydurke (nacisk na 
 S: W domu, w którym wolno wszystko, syn chce wprowadzić zasady. Bunt młodego przeciw brakowi reguł kończy się przejęciem władzy przez prymitywną siłę.
 P: Artur wraca do domu, w którym panuje bałagan. Rodzice, Stomil i Eleonora, dawno temu zbuntowali się przeciw normom. Eleonora ma romans z prostakiem Edkiem.
 P: Artur chce przywrócić dawny porządek. Pomaga mu wuj Eugeniusz. Namawia kuzynkę Alę na tradycyjny ślub.
-P: Terroryzuje rodzinę bronią, każe się elegancko ubrać. Szybko rozumie, że sama forma bez idei nie wystarczy.
-P: Szuka idei. Babcia Eugenia umiera na katafalku, a Artur ogłasza, że podstawą porządku będzie władza i śmierć. Edek ma być jej ramieniem.
+P: Terroryzuje rodzinę bronią, każe wszystkim ubrać się w stroje z dawnej epoki, a z Edka robi lokaja. Szybko rozumie, że sama forma bez idei nie wystarczy.
+P: Szuka idei. Babcia Eugenia sama kładzie się na katafalku i umiera, a Artur ogłasza, że podstawą porządku będzie władza nad życiem i śmiercią. Edek ma być jej ramieniem.
 P: Ala wyznaje, że zdradziła go z Edkiem. Artur załamuje się, a Edek zabija go ciosem.
 P: Władzę przejmuje Edek. Tańczy tango La Cumparsita z Eugeniuszem.
-H: Artur – inteligent, idealista, chce zasad; przypomina bohatera romantycznego
+H: Artur – dwudziestopięcioletni student, idealista, chce zasad; przypomina bohatera romantycznego
 H: Stomil – ojciec, artysta eksperymentator, bezradny
 H: Eleonora – matka, ceni swobodę
 H: Edek – prymitywna, bezmyślna siła
@@ -248,10 +251,11 @@ C: Wesele (taniec chocholi), Ferdydurke (forma), Górą „Edek” Nowakowskiego
 
 @edek|Górą „Edek”|Marek Nowakowski|Współczesność|opowiadanie|1999
 S: Krótka scena z Warszawy lat dziewięćdziesiątych. Spór o miejsce parkingowe pokazuje, kto wygrywa po zmianie ustroju: siła i tupet.
-P: W ciasnym rzędzie samochodów zwalnia się miejsce. Pierwszy podjeżdża mały fiat, ale jego kierowca wjeżdża za daleko.
-P: Miejsce próbuje zająć wielki, lśniący ford. Trwa wojna nerwów, kierowca malucha trąbi i tłumaczy, że był pierwszy.
-P: Kierowca fiata w końcu ustępuje, a ford zajmuje miejsce.
-P: Drobny inteligent w okularach skarży się: „Panie, jak tak można?”. Wysoki, tęgi mężczyzna w skórzanej kurtce mija go, jakby go nie widział.
+P: Narrator przypomina Edka z Tanga Mrożka, a potem opowiada scenę, którą widział na zatłoczonej ulicy.
+P: Zwalnia się miejsce parkingowe. Pierwszy podjeżdża mały fiat, ale jego kierowca wjeżdża za daleko i odsłania wjazd.
+P: Wielki, lśniący ford natychmiast staje za nim i go blokuje. Trwa wojna nerwów: kierowca malucha trąbi i gestykuluje, a kierowca forda ani drgnie, choć tamuje ruch.
+P: Kierowca fiata w końcu ustępuje, a ford spokojnie zajmuje miejsce.
+P: Drobny mężczyzna w okularach wysiada, by chociaż zaprotestować: „Panie, jak tak można?”. Wysoki, potężny kierowca forda w skórzanej kurtce mija go jak powietrze i znika w bramie, w której mieszczą się firmy.
 H: „Edek” – silny, pewny siebie, bezczelny; człowiek nowych czasów
 H: Kierowca malucha – drobny, wykształcony, bezradny
 H: Narrator – obserwator ulicy
@@ -271,10 +275,11 @@ C: Tango (Edek), bajki Krasickiego (Jagnię i wilcy), Lalka (społeczeństwo i p
 
 @miejsce|Miejsce|Andrzej Stasiuk|Współczesność|opowiadanie|1995
 S: Narrator opowiada turyście o cerkwi, którą rozebrano i zabrano do muzeum. Pyta, czy można przenieść miejsce, czy tylko budynek.
-P: W bezludnej okolicy Beskidu został prostokąt gołej ziemi. Po cerkwi, która stała tu dwieście lat, nie ma śladu.
+P: W Beskidzie został prostokąt gołej ziemi. Po cerkwi, która stała tu dwieście lat, nie ma śladu.
 P: Mężczyzna z plecakiem i aparatem pyta, co tu było. „Cerkiew. Zabrali ją do muzeum”.
-P: Narrator wyobraża sobie budowę świątyni i ludzi, którzy ścinali drzewa. Wspomina jej wnętrze, naiwne malowidła i powolne niszczenie po odejściu mieszkańców.
-P: Uważa, że odnowiona cerkiew w muzeum traci swój sens, bo wyrwano ją z czasu i miejsca.
+P: Pytanie uruchamia wyobraźnię narratora. Odtwarza budowę: ścinanie drzew, zwożenie drewna, zapewne zimą, po śniegu, układanie podłogi, a potem wnętrze z ikonami i malowidłami.
+P: Opowiada też o upadku świątyni. Wilgoć niszczyła drewno, woda podmywała fundamenty, budynek się przechylał. W końcu rozebrano go kawałek po kawałku.
+P: Uważa, że odnowiona cerkiew w muzeum traci swój sens, bo wyrwano ją z czasu i miejsca. Z czasem sam zaczyna wątpić, czy to, co istotne, naprawdę dało się przenieść.
 P: Na koniec turysta pyta o wejście. „Tu. Stoi pan na progu”.
 H: Narrator – wrażliwy na pamięć i sacrum, zna historię cerkwi
 H: Turysta z aparatem – przybysz z zewnątrz, ogląda i fotografuje
@@ -293,14 +298,15 @@ C: Pan Tadeusz (utracona ojczyzna), Kohelet (przemijanie), Chłopi (wspólnota i
 
 @andrews|Profesor Andrews w Warszawie|Olga Tokarczuk|Współczesność|opowiadanie|2001
 S: Angielski psycholog przylatuje do Warszawy tuż przed stanem wojennym. Nie zna języka ani sytuacji i nagle zostaje sam w obcym, groźnym świecie.
-P: Profesor Andrews, przedstawiciel znanej szkoły psychologicznej, przyjeżdża na tydzień z wykładami. Opiekuje się nim Gosza (Gosha), która zawozi go do pustego mieszkania w bloku.
-P: Rano 13 grudnia 1981 roku widzi na ulicach czołgi i żołnierzy. Telefon nie działa, opiekunka się nie zjawia.
-P: Błąka się po zimowym mieście. Nie rozumie kolejek, pustych sklepów ani milczenia ludzi. Ogląda sprzedaż karpi: „Żywą czy na miejscu?”.
-P: Jego wiedza psychologiczna okazuje się bezużyteczna. Czuje lęk, głód i osamotnienie.
-P: Pomaga mu przypadkowy mieszkaniec, dzięki któremu trafia do ludzi.
-H: Profesor Andrews – uczony, zagubiony, traci pewność siebie
-H: Gosza – młoda Polka, opiekunka i tłumaczka
-H: Mieszkańcy Warszawy – zmęczeni, milczący, ale zdolni do ludzkiego gestu
+P: Profesor Andrews, przedstawiciel znanej szkoły psychologicznej, przylatuje do Warszawy z wykładami. Na lotnisku ginie jego walizka z książkami i ubraniami. Gosza (Gosha) i jej narzeczony zabierają go na kolację, a potem odwożą do wynajętego mieszkania w bloku.
+P: Rano 13 grudnia 1981 roku wszystko jest inne: telefon milczy, opiekunka nie przychodzi, a na ulicy stoi czołg. Wprowadzono stan wojenny, ale profesor o tym nie wie.
+P: Przez kolejne dni błąka się po zimowym mieście i szuka ambasady. W barze zamawia jedzenie na migi, wsiada do autobusu jadącego w złą stronę, widzi wozy opancerzone i smutnych, milczących ludzi.
+P: Stoi w kolejkach, kupuje choinkę i butelkę przezroczystego płynu. Ogląda sprzedaż karpi: „Żywą czy na miejscu?”. W domu okazuje się, że w butelce jest ocet. To przelewa czarę goryczy.
+P: Przed blokiem wyrzuca z siebie żal przypadkowemu mężczyźnie. Ten zaprasza go do domu, razem z żoną częstuje wódką i kiełbasą i tłumaczy jednym słowem: „war”, czyli wojna.
+P: W łazience gospodarzy profesor widzi żywą rybę w wannie i załamuje się. Nowi znajomi odprowadzają go do ambasady. Na pożegnanie powtarza łamaną polszczyzną pytanie o karpia.
+H: Profesor Andrews – uczony, który we wszystkim szuka znaków i symboli; w obcym mieście ta metoda zawodzi
+H: Gosza – Małgorzata, opiekunka profesora; po wprowadzeniu stanu wojennego kontakt z nią się urywa
+H: Mieszkańcy Warszawy – przygnębieni i milczący, ale obce małżeństwo bezinteresownie pomaga profesorowi
 M: Obcość i zagubienie
 M: Człowiek wobec historii
 M: Samotność i potrzeba bliskości

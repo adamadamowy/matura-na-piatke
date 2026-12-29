@@ -59,7 +59,7 @@ C: Dziady cz. III (prometeizm Konrada), Treny (Orfeusz, Niobe), Stary Prometeusz
 @iliada|Iliada (fragmenty)|Homer|Starożytność|epos|VIII w. p.n.e.
 S: Epos o kilkudziesięciu dniach dziesiątego roku wojny trojańskiej. Tematem jest gniew Achillesa i jego skutki.
 P: Agamemnon odbiera Achillesowi brankę Bryzejdę. Urażony heros przestaje walczyć i Grecy zaczynają przegrywać.
-P: Patroklos, przyjaciel Achillesa, rusza do boju w jego zbroi. Zabija go Hektor, najdzielniejszy z Trojan.
+P: Patroklos, przyjaciel Achillesa, rusza do boju w jego zbroi. Mimo przestróg zapędza się pod mury Troi. Zabija go Hektor, najdzielniejszy z Trojan.
 P: Hektor żegna się z żoną Andromachą i synkiem. Wie, że może zginąć, ale honor nie pozwala mu unikać walki.
 P: Achilles wraca, by pomścić przyjaciela. Hefajstos wykuwa mu nową zbroję i tarczę.
 P: Achilles zabija Hektora i bezcześci jego ciało, włócząc je za rydwanem.
@@ -85,7 +85,7 @@ C: Pan Tadeusz (epopeja), Pieśń o Rolandzie (wzór rycerza), Zdążyć przed P
 
 @antygona|Antygona|Sofokles|Starożytność|tragedia antyczna|ok. 442 r. p.n.e.
 S: Tragedia o konflikcie między prawem boskim a państwowym. Antygona grzebie brata wbrew zakazowi króla Kreona.
-P: Synowie Edypa, Eteokles i Polinejkes, giną w bratobójczej walce o Teby. Kreon każe uroczyście pochować Eteoklesa, a Polinejkesa uznaje za zdrajcę i zakazuje pogrzebu pod karą śmierci.
+P: Synowie Edypa, Eteokles i Polinejkes, mieli rządzić Tebami na zmianę. Eteokles nie oddał władzy i obaj zginęli w bratobójczej walce. Kreon każe uroczyście pochować Eteoklesa, a Polinejkesa uznaje za zdrajcę i zakazuje pogrzebu pod karą śmierci.
 P: Antygona postanawia pogrzebać brata. Siostra Ismena boi się jej pomóc.
 P: Straż chwyta Antygonę na gorącym uczynku. Przed Kreonem powołuje się ona na wieczne prawa bogów: „Współkochać przyszłam, nie współnienawidzić”.
 P: Hajmon, syn Kreona i narzeczony Antygony, prosi ojca o rozwagę. Kreon trwa przy swoim i każe zamurować Antygonę w grocie.
@@ -184,7 +184,7 @@ P: Lady Makbet namawia wahającego się męża do zabicia króla Dunkana, który
 P: Synowie króla, Malkolm i Donalbain, uciekają, więc podejrzenie pada na nich. Makbet zostaje królem.
 P: Boi się przepowiedni o potomkach Banka i zleca jego zabójstwo. Syn Banka, Fleance, ucieka. Na uczcie Makbet widzi ducha ofiary.
 P: Wiedźmy uspokajają go: nie zabije go nikt zrodzony z kobiety, jest bezpieczny, dopóki las Birnam nie podejdzie pod Dunzynan. Makbet każe zabić żonę i dzieci Makdufa.
-P: Lady Makbet popada w obłęd, lunatykuje i próbuje zmyć z rąk niewidzialną krew. Umiera.
+P: Lady Makbet popada w obłęd, lunatykuje i próbuje zmyć z rąk niewidzialną krew. Umiera, najpewniej z własnej ręki.
 P: Żołnierze Malkolma maskują się gałęziami z lasu Birnam. Makbeta zabija Makduf, który został wycięty z łona matki przed czasem. Królem zostaje Malkolm.
 H: Makbet – dzielny wódz, który staje się tyranem; pełen lęku i wyrzutów
 H: Lady Makbet – ambitna, początkowo silniejsza od męża, później zniszczona przez winę
@@ -213,7 +213,7 @@ P: Jego dzieci mają własne plany: Eliza kocha Walerego, który udaje zarządc�
 P: Harpagon chce wydać Elizę za starego Anzelma, bo ten nie żąda posagu. Sam zamierza ożenić się z Marianną.
 P: Kleant szuka pożyczki i odkrywa, że lichwiarzem jest jego własny ojciec.
 P: Służący Strzałka wykopuje szkatułkę. Harpagon rozpacza po niej jak po ukochanej osobie.
-P: Okazuje się, że Anzelm jest ojcem Walerego i Marianny. Harpagon odzyskuje szkatułkę i zgadza się na oba śluby, bo zapłaci za nie Anzelm.
+P: O kradzież zostaje oskarżony Walery. Okazuje się jednak, że jest on zaginionym synem Anzelma i bratem Marianny. Kleant obiecuje zwrot szkatułki w zamian za zgodę, a Anzelm płaci za wszystko, więc Harpagon godzi się na oba śluby.
 H: Harpagon – skąpiec, lichwiarz, tyran domowy, śmieszny i odpychający
 H: Kleant – syn, rozrzutny, zbuntowany wobec ojca
 H: Eliza – córka, zakochana w Walerym
@@ -235,7 +235,7 @@ C: Zemsta (komizm, spór), Lalka (pieniądz i uczucie), satyry Krasickiego (śmi
 @satyra|Satyry (wybrana satyra)|Ignacy Krasicki|Oświecenie|satyra|1779 i 1784
 S: Wierszowane utwory ośmieszające wady ludzi i społeczeństwa. Najczęściej omawia się Pijaństwo, Żonę modną, Świat zepsuty i Do króla.
 P: Pijaństwo: dialog dwóch znajomych. Jeden opowiada, jak impreza zakończyła się awanturą, i wysłuchuje pochwały trzeźwości. Zgadza się z nią, po czym idzie się napić wódki.
-P: Żona modna: pan Piotr żeni się dla posagu z kobietą zapatrzoną w zagraniczną modę. Żona przebudowuje dom, wydaje bale i trwoni majątek. Na końcu wybucha pożar.
+P: Żona modna: pan Piotr żeni się dla posagu z kobietą zapatrzoną w zagraniczną modę. Żona przebudowuje dom, wydaje bal i trwoni majątek. Od fajerwerków zapala się stodoła, a pan Piotr boi się rozstania, bo straciłby posag. Przenoszą się do miasta i dalej wydają pieniądze.
 P: Świat zepsuty: oskarżycielski monolog o upadku obyczajów. Ojczyzna porównana jest do tonącego okrętu, którego nie wolno opuścić.
 P: Do króla: pozornie krytykuje Stanisława Augusta, a w rzeczywistości ośmiesza sarmackich przeciwników reform.
 H: Pijak – zna argumenty, ale nie zmienia postępowania

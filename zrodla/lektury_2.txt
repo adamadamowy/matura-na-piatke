@@ -1,7 +1,7 @@
 @ballady|Ballady, w tym Romantyczność|Adam Mickiewicz|Romantyzm|ballada|1822
 S: Tom Ballady i romanse rozpoczął w Polsce romantyzm. Utwory łączą fantastykę, ludowe wierzenia i tajemniczą przyrodę.
 P: Romantyczność: w biały dzień Karusia rozmawia ze zmarłym ukochanym, Jasieńkiem. Tłum jej wierzy. Starzec ze „szkiełkiem” wyśmiewa duchy, a narrator bierze stronę dziewczyny: „Czucie i wiara silniej mówi do mnie / Niż mędrca szkiełko i oko”.
-P: Świteź: z jeziora wyłania się niewiasta, która opowiada o zatopionym mieście. Mieszkanki wolały zginąć, niż wpaść w ręce wroga, i zamieniły się w kwiaty.
+P: Świteź: z jeziora wyłania się niewiasta, która opowiada o zatopionym mieście. Mieszkanki wolały zginąć, niż wpaść w ręce wroga, i zamieniły się w kwiaty, które uśmierciły najeźdźców.
 P: Świtezianka: strzelec przysięga dziewczynie wierność, a potem ulega pokusie nieznajomej z jeziora. To ta sama dziewczyna. Ponosi karę.
 P: Lilije: żona zabija męża i sadzi na grobie lilie. Zmarły wraca, gdy ma wziąć ślub, i zabiera winnych pod ziemię.
 H: Karusia – dziewczyna, która widzi świat duchowy
@@ -24,7 +24,7 @@ S: Obrzęd wywoływania duchów w noc Zaduszną. Zmarli opowiadają o swoich win
 P: Wieśniacy zbierają się nocą w kaplicy cmentarnej. Obrzędem kieruje Guślarz.
 P: Duchy lekkie: dzieci Józio i Rózia nie zaznały cierpienia, więc nie mogą wejść do nieba. Proszą o ziarnko gorczycy.
 P: Duch ciężki: Widmo Złego Pana, dręczone przez ptaki, jego dawnych poddanych. Nie może dostać ani jedzenia, ani wody, bo sam był bez litości.
-P: Duch pośredni: Zosia, pasterka, która bawiła się uczuciami innych i nikogo nie pokochała. Błąka się między niebem a ziemią.
+P: Duch pośredni: Zosia, pasterka, która bawiła się uczuciami innych i nikogo nie pokochała. Błąka się między niebem a ziemią i ma czekać jeszcze dwa lata.
 P: Na końcu pojawia się milczące Widmo z raną w sercu i patrzy na pasterkę w żałobie. Nie słucha zaklęć Guślarza.
 H: Guślarz – przewodnik obrzędu
 H: Józio i Rózia – zbyt łatwe, szczęśliwe życie
@@ -45,12 +45,14 @@ C: ballady, Wesele (zjawy), Kordian, wierzenia ludowe na Litwie i Białorusi
 @dziady3|Dziady cz. III|Adam Mickiewicz|Romantyzm|dramat romantyczny|1832
 S: Dramat napisany w Dreźnie po klęsce powstania listopadowego. Pokazuje prześladowania młodzieży wileńskiej, bunt Konrada przeciw Bogu i mesjańską wizję Polski.
 P: Prolog: w celi klasztoru bazylianów w Wilnie więzień Gustaw przemienia się w Konrada. Kochanek staje się bojownikiem o ojczyznę.
-P: Scena więzienna: filomaci opowiadają o śledztwie Nowosilcowa. Sobolewski opisuje wywózkę studentów na Sybir.
+P: Scena więzienna: w noc wigilijną filomaci opowiadają o śledztwie Nowosilcowa. Sobolewski opisuje wywózkę studentów na Sybir.
 P: Wielka Improwizacja: Konrad w samotności wyzywa Boga na pojedynek. Uważa się za równego Mu poetę i żąda „rządu dusz”, by uszczęśliwić naród. Mdleje, zanim nazwie Boga carem, a dopowiada to diabeł.
 P: Egzorcyzmy: ksiądz Piotr wypędza złego ducha z Konrada.
 P: Widzenie księdza Piotra: Polska jako Chrystus narodów cierpi za wolność innych. Zapowiedziany jest wskrzesiciel o imieniu „czterdzieści i cztery”.
+P: Widzenie Ewy to spokojna, kwietna wizja modlącej się dziewczyny. Sen Senatora to koszmar: boi się utraty łaski cara, a dręczą go diabły.
 P: Salon warszawski: elity rozmawiają po francusku i bawią się, a młodzi mówią o męczeństwie Cichowskiego. Wysocki porównuje naród do lawy: z wierzchu zimna, w środku gorąca.
-P: Pan Senator: Nowosilcow znęca się nad więźniami. Niewidoma pani Rollison błaga o łaskę dla syna. Piorun zabija Doktora.
+P: Pan Senator: Nowosilcow znęca się nad więźniami. Niewidoma pani Rollison błaga o łaskę dla syna. Senator udaje litość, a syn wypada z okna więzienia. Piorun zabija Doktora, co przepowiedział ksiądz Piotr.
+P: Noc Dziadów: Guślarz i kobieta w żałobie widzą na cmentarzu kibitki jadące na północ, a w jednej z nich jej ukochanego.
 P: Ustęp: opis Rosji i Petersburga jako kraju zniewolenia, wiersz Do przyjaciół Moskali.
 H: Konrad – poeta, buntownik, indywidualista, kocha naród i cierpi za miliony
 H: Ksiądz Piotr – pokorny, przeciwieństwo Konrada, dostaje dar widzenia
@@ -80,7 +82,7 @@ P: Tadeusz Soplica wraca po nauce do Soplicowa. Spotyka Zosię, a potem Telimen�
 P: Zakonnik ksiądz Robak potajemnie przygotowuje powstanie na Litwie przed nadejściem Napoleona.
 P: Polowanie na niedźwiedzia: Tadeusza i Hrabiego ratuje strzał księdza Robaka. Wojski gra na rogu.
 P: Podczas uczty w zamku wybucha kłótnia. Gerwazy namawia szlachtę do zajazdu na Soplicowo.
-P: Zajazd przerywają Rosjanie. Zwaśniona szlachta jednoczy się i wygrywa bitwę. Robak zostaje ranny.
+P: Zajazd przerywają Rosjanie. Zwaśniona szlachta jednoczy się i wygrywa bitwę. Robak zostaje śmiertelnie ranny, gdy osłania Hrabiego.
 P: Spowiedź Jacka Soplicy: ksiądz Robak wyznaje, że to on zabił Stolnika Horeszkę, który odmówił mu ręki Ewy. Całe życie odkupywał winę. Gerwazy wybacza.
 P: Rok 1812: wkraczają wojska polskie i napoleońskie. Zaręczyny Tadeusza z Zosią godzą rody, para uwłaszcza chłopów. Jankiel gra koncert, wszyscy tańczą poloneza.
 H: Jacek Soplica / ksiądz Robak – zawadiaka, który staje się pokornym patriotą; bohater dynamiczny
@@ -109,12 +111,12 @@ C: Iliada (epos), Potop (Kmicic jako podobna przemiana), Zemsta (spór o zamek),
 
 @balladyna|Balladyna|Juliusz Słowacki|Romantyzm|tragedia, dramat romantyczny|wyd. 1839
 S: Ubogą dziewczynę ambicja prowadzi przez kolejne zbrodnie na tron. Sprawiedliwość wymierza jej piorun.
-P: Kirkor, bogaty rycerz, szuka żony. Pustelnik radzi mu wybrać ubogą dziewczynę. Nimfa Goplana przez Skierkę kieruje go do chaty Wdowy.
+P: Kirkor, bogaty rycerz, szuka żony. Pustelnik radzi mu wybrać ubogą dziewczynę. Nimfa Goplana kocha Grabca, a ten woli Balladynę. Zazdrosna nimfa czarami sprowadza więc Kirkora do chaty Wdowy.
 P: Kirkorowi podobają się obie siostry: Alina i Balladyna. O wyborze ma zdecydować zbieranie malin.
 P: Alina zbiera ich więcej. Balladyna zabija ją nożem. Na czole zostaje jej krwawe znamię, którego nie może zmyć.
 P: Balladyna wychodzi za Kirkora. Wypiera się matki i każe wypędzić ją z zamku. Wiąże się z Kostrynem, dowódcą straży.
-P: Kolejne ofiary to Gralon i Pustelnik, prawowity król Popiel III. Koronę ma przez chwilę wieśniak Grabiec, którego Balladyna również zabija.
-P: Kirkor ginie w bitwie. Balladyna truje Kostryna i zostaje królową.
+P: Kolejne ofiary to Gralon i Pustelnik, prawowity król Popiel III. Koronę Pustelnika dostaje od Goplany wieśniak Grabiec, którego Balladyna zabija we śnie.
+P: Kirkor ginie w bitwie, bo część jego wojska przekupiono. Balladyna truje Kostryna chlebem krojonym zatrutym nożem i zostaje królową.
 P: Jako władczyni musi sądzić zbrodniarzy. Trzykrotnie skazuje samą siebie na śmierć i ginie od pioruna.
 H: Balladyna – ambitna, bezwzględna, dręczona strachem
 H: Alina – dobra, szczera, niewinna ofiara
@@ -142,7 +144,7 @@ P: Klara, bratanica Cześnika, i Wacław, syn Rejenta, kochają się potajemnie.
 P: Cześnik chce się ożenić z Podstoliną dla majątku i wysyła w swaty tchórzliwego samochwałę Papkina.
 P: Rejent postanawia ożenić Wacława z Podstoliną, by odebrać ją Cześnikowi.
 P: Cześnik w odwecie porywa Wacława i zmusza go do ślubu z Klarą. Nie wie, że spełnia marzenie młodych.
-P: Rejent przychodzi wyzwać Cześnika na pojedynek i zastaje syna po ślubie. Spór się kończy: „Zgoda, zgoda, a Bóg wtedy rękę poda!”.
+P: Rejent przychodzi do Cześnika i zastaje syna po ślubie. Wychodzi też na jaw, że majątek Podstoliny przechodzi na Klarę. Spór się kończy: „Zgoda, zgoda, a Bóg wtedy rękę poda!”.
 H: Cześnik Raptusiewicz – porywczy, szczery, honorowy sarmata
 H: Rejent Milczek – opanowany, przebiegły, obłudny
 H: Papkin – tchórz i samochwała, najbardziej komiczna postać
@@ -222,7 +224,7 @@ C: Pan Tadeusz (Jacek Soplica), Pieśń o Rolandzie, Rozdzióbią nas kruki, wro
 @zbrodnia|Zbrodnia i kara|Fiodor Dostojewski|Pozytywizm (realizm)|powieść psychologiczna|1866
 S: Ubogi student Raskolnikow zabija lichwiarkę, by sprawdzić swoją teorię o ludziach niezwykłych. Karą staje się jego własne sumienie.
 P: Petersburg. Rodion Raskolnikow żyje w nędzy. Uważa, że ludzie niezwykli mają prawo przekraczać prawo dla wyższych celów.
-P: Zabija siekierą lichwiarkę Alonę Iwanowną i jej siostrę Lizawietę, która weszła przypadkiem. Pieniędzy prawie nie wykorzystuje.
+P: Zabija siekierą lichwiarkę Alonę Iwanowną i jej siostrę Lizawietę, która weszła przypadkiem. Łup chowa pod kamieniem i z niego nie korzysta.
 P: Popada w gorączkę, lęk i majaki. Odsuwa się od matki i siostry Duni.
 P: Poznaje rodzinę Marmieładowów. Sonia, córka pijaka, prostytuuje się, by utrzymać bliskich, i zachowuje głęboką wiarę.
 P: Śledczy Porfiry Pietrowicz prowadzi z nim psychologiczną grę i czeka, aż sam się przyzna.
@@ -252,7 +254,7 @@ C: Makbet i Balladyna (skutki zbrodni), Biblia (Kain, Łazarz), Fryderyk Nietzsc
 @wesele|Wesele|Stanisław Wyspiański|Młoda Polska|dramat symboliczny|1901
 S: Na podkrakowskim weselu inteligenta z chłopką spotykają się dwa światy. Zjawy odsłaniają wady Polaków, a szansa na powstanie przepada.
 P: Pierwowzorem jest ślub poety Lucjana Rydla z Jadwigą Mikołajczykówną w Bronowicach w 1900 roku.
-P: Akt I: rozmowy gości pokazują brak zrozumienia. „Cóż tam, panie, w polityce?” pyta Czepiec, a Dziennikarz go lekceważy. Rachela zaprasza na wesele chochoła.
+P: Akt I: rozmowy gości pokazują brak zrozumienia. „Cóż tam, panie, w polityce?” pyta Czepiec, a Dziennikarz go lekceważy. Rachela i Poeta podsuwają żart, by zaprosić na wesele chochoła, a Państwo Młodzi to robią.
 P: Akt II: o północy przychodzą zjawy. Marysia widzi Widmo, Dziennikarz Stańczyka, Poeta Rycerza, Pan Młody Hetmana, Dziad Upiora (Szelę).
 P: Gospodarz spotyka Wernyhorę. Dostaje złoty róg i ma zwołać lud do walki. Przekazuje go Jaśkowi.
 P: Akt III: chłopi z kosami są gotowi, a inteligencja nie pamięta lub nie wierzy. Jasiek zgubił róg, gdy schylił się po czapkę z piór.
