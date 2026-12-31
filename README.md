@@ -4,9 +4,9 @@ Aplikacja na telefon do nauki do matury z trzech przedmiotów. Na starcie wybier
 
 - **Polski:** opracowania 34 lektur (streszczenie, bohaterowie, motywy, pojęcia, konteksty), epoki, środki językowe, notatka i wypracowanie krok po kroku, krótkie pytania oraz zadania z arkuszy 2023–2026.
 - **Matematyka:** zadania z matury podstawowej 2023–2026, rozwiązania krok po kroku, ściąga wzorów, poziomy trudności.
-- **Angielski:** podstawa i rozszerzenie osobno, krótkie zadania, zadania z arkuszy 2023–2026, tematy wypowiedzi pisemnych, ściągi.
+- **Angielski:** podstawa, rozszerzenie i matura dwujęzyczna osobno, krótkie zadania, zadania z arkuszy 2023–2026, tematy wypowiedzi pisemnych, ściągi.
 
-W każdym przedmiocie są też **fiszki** (razem 723 karty): stukasz, żeby odwrócić, i przesuwasz w prawo „umiem” albo w lewo „jeszcze nie”.
+W każdym przedmiocie są też **fiszki** (razem 826 kart): stukasz, żeby odwrócić, i przesuwasz w prawo „umiem” albo w lewo „jeszcze nie”.
 
 Do tego powtórki rozłożone w czasie, pojedynki ze znajomymi przez link, wspólny streak i własna postać. Działa bez internetu.
 

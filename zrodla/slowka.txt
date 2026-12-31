@@ -299,3 +299,83 @@ undoubtedly|niewątpliwie|It is undoubtedly his best book.
 widespread|powszechny|There is a widespread belief that cats hate water.
 advantage|zaleta|The main advantage is the price.
 drawback|wada|The only drawback is the noise.
+@pre|d|Precyzyjnie zamiast „good”
+beneficial|korzystny|Regular exercise is highly beneficial to your health.
+detrimental|szkodliwy|Lack of sleep is detrimental to memory.
+invaluable|bezcenny, nieoceniony|Her advice was invaluable.
+compelling|przekonujący, frapujący|He gave a compelling argument.
+thought-provoking|skłaniający do myślenia|It was a thought-provoking film.
+breathtaking|zapierający dech|The view from the top was breathtaking.
+tedious|nużący|Filling in forms is a tedious task.
+crucial|kluczowy|Trust is crucial in any relationship.
+considerable|znaczny|The project took a considerable amount of time.
+outstanding|wybitny|She is an outstanding musician.
+worthwhile|wart zachodu|Volunteering is a worthwhile experience.
+flawed|wadliwy, z błędami|The plan is seriously flawed.
+@koc|d|Kolokacje do wypracowań
+strike a balance|znaleźć równowagę|It is hard to strike a balance between work and rest.
+raise awareness|zwiększać świadomość|The campaign raises awareness about recycling.
+pose a threat|stanowić zagrożenie|Plastic poses a threat to sea life.
+take measures|podjąć kroki|We must take measures to save water.
+play a pivotal role|odgrywać kluczową rolę|Teachers play a pivotal role in our lives.
+have far-reaching consequences|mieć daleko idące skutki|The decision had far-reaching consequences.
+gain popularity|zyskiwać popularność|Night trains are gaining popularity.
+cast doubt on|podać w wątpliwość|New data cast doubt on his theory.
+reach a compromise|osiągnąć kompromis|Both sides reached a compromise.
+broaden your horizons|poszerzać horyzonty|Travelling broadens your horizons.
+come at a cost|mieć swoją cenę|Success often comes at a cost.
+bridge the gap|zmniejszyć różnicę|The programme bridges the gap between rich and poor.
+@idd|d|Idiomy na poziomie C1
+be on your toes|być czujnym|With small children you have to be on your toes.
+go to any lengths|zrobić wszystko|He would go to any lengths to win.
+part and parcel of|nieodłączna część|Stress is part and parcel of this job.
+turn a blind eye to|przymykać oko na|The guard turned a blind eye to the noise.
+beat about the bush|owijać w bawełnę|Stop beating about the bush and tell me.
+take it with a pinch of salt|traktować z przymrużeniem oka|Take his stories with a pinch of salt.
+be in two minds|wahać się|I’m in two minds about the offer.
+get out of hand|wymknąć się spod kontroli|The party got out of hand.
+the tip of the iceberg|wierzchołek góry lodowej|These complaints are the tip of the iceberg.
+bite off more than you can chew|porwać się z motyką na słońce|Don’t bite off more than you can chew.
+at the end of your tether|u kresu wytrzymałości|After three sleepless nights she was at the end of her tether.
+a blessing in disguise|szczęście w nieszczęściu|Losing that job was a blessing in disguise.
+@frd|d|Czasowniki frazowe C1
+account for|wyjaśniać, stanowić (część)|How do you account for this mistake?
+cater to|zaspokajać potrzeby|The hotel caters to families.
+live up to|sprostać (oczekiwaniom)|The film lived up to our expectations.
+boil down to|sprowadzać się do|It all boils down to money.
+crack down on|ostro zwalczać|The police are cracking down on speeding.
+fall through|nie dojść do skutku|Our holiday plans fell through.
+opt out of|zrezygnować z udziału|You can opt out of the scheme.
+phase out|stopniowo wycofywać|Plastic bags are being phased out.
+rule out|wykluczyć|The doctor ruled out an infection.
+stem from|wynikać z|His fear stems from childhood.
+weigh up|rozważyć|Weigh up the pros and cons.
+back out of|wycofać się z|He backed out of the deal at the last minute.
+@ard|d|Słowa z arkuszy
+exemplify|być przykładem|This building exemplifies modern design.
+grumble|narzekać, zrzędzić|He is always grumbling about the weather.
+subside|ucichnąć, osłabnąć|The storm finally subsided.
+hazardous|niebezpieczny|Smoking is hazardous to health.
+discrepancy|rozbieżność|There is a discrepancy between the two reports.
+repercussions|następstwa (negatywne)|The scandal had serious repercussions.
+resentment|uraza, żal|She felt resentment towards her boss.
+amplify|wzmacniać (dźwięk)|The stones amplify the voice.
+jeopardize|narażać na szwank|Don’t jeopardize your future.
+inadvertently|niechcący|I inadvertently deleted the file.
+endure|znosić, wytrzymywać|They endured great hardship.
+barren|jałowy|Nothing grows on this barren land.
+appropriate attire|odpowiedni strój|Appropriate attire is required in court.
+unwind|odprężyć się|I read to unwind after school.
+@lad|d|Łączniki i opinie
+in light of|w świetle, wobec|In light of recent events, the trip was cancelled.
+notwithstanding|pomimo|Notwithstanding the rain, the match went on.
+albeit|choć, aczkolwiek|It was a useful, albeit expensive, course.
+hence|stąd, dlatego|The shop is closed, hence the silence.
+thereby|w ten sposób, tym samym|He resigned, thereby avoiding a scandal.
+admittedly|co prawda, trzeba przyznać|Admittedly, the plan has some flaws.
+by the same token|z tego samego powodu, podobnie|He works hard and, by the same token, expects a lot from others.
+to a large extent|w dużym stopniu|Success depends to a large extent on practice.
+it stands to reason that|to logiczne, że|It stands to reason that tired drivers make mistakes.
+be a case in point|być dobrym przykładem|Many cities are going green. Oslo is a case in point.
+the benefits outweigh the drawbacks|zalety przeważają nad wadami|In my view, the benefits outweigh the drawbacks.
+contrary to popular belief|wbrew powszechnej opinii|Contrary to popular belief, bats are not blind.

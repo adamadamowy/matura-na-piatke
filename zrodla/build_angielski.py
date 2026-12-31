@@ -4,13 +4,14 @@ KEYFIX = {'p2024-6.4': 'A', 'p2025-9.3': 'A', 'p2026-9.3': 'C', 'r2025-7.3': 'C'
 W = sys.argv[1]; here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
 sys.path.insert(0, here)
 from angielski_dane import EXPL, FILL, DRILLS, WRITE, OPEN
+import dwujezyczny_dane as DJ
 Q, TXT, warn = [], {}, []
 
 def lines(f):
     out = []
     for l in open(f, encoding='utf8'):
         l = re.sub(r'\s+', ' ', l).strip(); l = re.sub(r'(?:[._…]\s?){4,}', '… ', l).strip()
-        if not l or re.search(r'Więcej arkuszy|^Strona \d|^[A-Z]{4}-[PR]\d(-|_)|^Źródło|^Brudnopis', l): continue
+        if not l or re.search(r'Więcej arkuszy|^Strona \d|^[A-Z]{4}-[PRD]\d(-|_)|^Źródło|^Brudnopis', l): continue
         out.append(l)
     return out
 def para(ls):  # składa złamane wiersze w akapity
@@ -147,13 +148,72 @@ for lv, nm in (('p', 'podstawowa'), ('r', 'rozszerzona')):
         add(nr, topic='Przekształć zdanie', type='in', bus=1, q=qq, a=ac.split('/'), sol=ex)
     for nr, qq, ex in OPEN.get(f'{lv}{y}', []): add(nr, topic='Czytanie', type='open', p=f'r{y}-6b', q=qq, sol=ex)
     for nr, qq, ex in WRITE[f'{lv}{y}']: add(nr, topic='Pisanie', type='open', q=qq, sol=ex, pts=12 if lv == 'p' else 13, w=[int(n) for n in re.search(r'(\d+)–(\d+) słów', qq).groups()])
-for lv, top, bl in DRILLS:
+for lv, top, bl in DRILLS + [('d', t, b) for t, b in DJ.DRILLS]:
     for i, l in enumerate(x for x in bl.strip().split('\n') if x.strip()):
         q, *o, ex = l.split('|'); n = len(Q)
         assert len(o) in (3, 4), l
         r = (i * 7 + len(q)) % len(o); a = o[0]; o = o[1:]; o.insert(r, a)
         key = re.sub(r'\W+', '', top.lower())[:12]
-        Q.append(dict(id=f'end{lv}-{key}-{i+1}', src='Ćwiczenie w stylu matury', nr=str(i + 1), url='', lv=lv, lvl=1 if lv == 'p' else 2, topic=top, type='abcd', bus=1, dr=1, q=q, opts=o, a=r, sol=ex))
+        Q.append(dict(id=f'end{lv}-{key}-{i+1}', src='Ćwiczenie w stylu matury', nr=str(i + 1), url='', lv=lv, lvl={'p': 1, 'r': 2, 'd': 3}[lv], topic=top, type='abcd', bus=1, dr=1, q=q, opts=o, a=r, sol=ex))
+# matura dwujęzyczna: polecenia po angielsku, inny układ zadań
+KEYD = {'2023': 'DCBA EBDA EDBA CBDAD', '2024': 'DDBC DFBC CBDE ACBAB', '2025': 'CDCB DEBF BCAD BDBAC', '2026': 'CBDA CEDA DEBC BAACC'}
+for y, kk in KEYD.items():
+    key = {f'{t}.{i+1}': c for t, g in zip((4, 5, 6, 7), kk.split()) for i, c in enumerate(g)}
+    ls = lines(f'{W}/ad{y}-jezyk-angielski-{y}-maj-matura-dwujezyczna.txt'); T = {}; cur = None
+    base = dict(src=f'Angielski dwujęzyczna {y}', url=f'https://arkusze.pl/matura-jezyk-angielski-{y}-maj-poziom-dwujezyczny/', lv='d', lvl=3)
+    for l in ls:
+        m = re.match(r'TASK (\d+)\. \(0', l)
+        if m: cur = T.setdefault(int(m[1]), []); continue
+        if cur is not None and not re.match('TRANSFER YOUR', l): cur.append(l)
+    def add(nr, **k):
+        q = {'id': f'end{y}-{nr}', 'nr': nr, **base, **k}
+        if q['type'] == 'abcd': q['a'] = 'ABCDEF'.index(key[nr]); q['sol'] = DJ.EXPL[f'{y}-{nr}']; assert q['a'] < len(q['opts']), nr
+        Q.append(q)
+    ix = lambda t, p, a=0: next(i for i in range(a, len(t)) if re.match(p, t[i]))
+    def text(id, t):
+        t = list(t); title = []; note = []; src = ''
+        while t[0].upper() == t[0] and re.search('[A-Z]{2}', t[0]): title.append(t.pop(0))
+        k = next((i for i, l in enumerate(t) if l.startswith('Adapted from')), len(t)); src = ' '.join(t[k:k+1]); note = [l for l in t[k+1:] if l.startswith('*')]; t = t[:k]
+        parts = [[]]
+        for l in t:  # luka w osobnym wierszu to brakujący akapit
+            if re.fullmatch(r'5\.\d\.? ?…', l): parts += [[l], []]
+            else: parts[-1].append(l)
+        TXT[id] = {'t': ' '.join(title), 'b': gaps('\n'.join(para(p) for p in parts + [note] if p)), 's': src}
+        return id
+    def opts(t):
+        o = []
+        for l in t:
+            if re.match(r'[A-F]\. ', l) and len(o) < 6 and l[0] == 'ABCDEF'[len(o)]: o.append(l[3:])
+            elif o: o[-1] += ' ' + l
+        return o
+    t = T[4]; a, b = ix(t, 'Text 1$'), ix(t, 'Text 2$'); q1 = ix(t, 'For questions 4'); qe = ix(t, 'Based on the text', b)
+    p1, p2 = text(f'd{y}-4', t[a+1:q1]), text(f'd{y}-4b', t[b+1:qe])
+    st = [ix(t, rf'4\.{i}\. ', q1 + 1) for i in range(1, 5)] + [b]
+    for i in range(4):
+        seg = t[st[i]:st[i+1]]; k = ix(seg, r'A\. ')
+        add(f'4.{i+1}', topic='Czytanie', type='abcd', p=p1, q=' '.join(seg[:k])[5:], opts=opts(seg[k:]))
+    for nr, qq, ex in DJ.OPEN[y]: add(nr, topic='Czytanie', type='open', p=p2, q=qq, sol=ex)
+    cap = lambda t: next(i for i, l in enumerate(t) if l.upper() == l and re.search('[A-Z]{3}', l))
+    t = T[5]; t = t[cap(t):]; k = ix(t, 'Adapted from'); id = text(f'd{y}-5', t[:k+1]); op = opts(t[k+1:]); assert len(op) == (5 if y in ('2023', '2026') else 6), (y, len(op))
+    for i in range(1, 5): add(f'5.{i}', topic='Luki w tekście', type='abcd', p=id, q=f'Który fragment pasuje do luki 5.{i}?', opts=op)
+    t = T[6]; t = t[cap(t):]; id = f'd{y}-6'; k = ix(t, 'A\\. '); e = ix(t, 'Adapted from'); ps = opts(t[k:e]); assert len(ps) == 5, y
+    TXT[id] = {'t': ' '.join(t[:k]), 'b': '\n'.join(f'{"ABCDE"[i]}. {p}' for i, p in enumerate(ps)), 's': t[e]}
+    for i, x in enumerate(DJ.PARA[y][1], 1): add(f'6.{i}', topic='Czytanie', type='abcd', p=id, q=f'{DJ.PARA[y][0]} {x}', opts=['Akapit ' + c for c in 'ABCDE'])
+    t = T[7]; t = t[cap(t):]; k = ix(t, r'7\.1\. 7\.2\.'); id = text(f'd{y}-7', t[:k]); col = {}
+    for l in t[k:]:
+        if re.match(r'7\.\d\. 7\.', l): heads = re.findall(r'7\.\d', l)
+        elif re.match(r'[A-D]\. ', l):
+            for h, w in zip(heads, re.split(r'(?:^| )[A-D]\. ', l)[1:]): col.setdefault(h, []).append(w.strip())
+    for nr, op in sorted(col.items()): assert len(op) == 4; add(nr, topic='Gramatyka i słówka', type='abcd', p=id, q=f'Wybierz słowo do luki {nr}.', opts=op)
+    t = T[8]; id = text(f'd{y}-8', t[cap(t):]); body = TXT[id]['b']
+    for i in range(1, 5):
+        nr = f'8.{i}'; ac, ex = DJ.FILL[f'{y}-{nr}']; m = re.search(re.escape(f'[[{nr}]]') + r' \(([A-Z]+)\)', body); assert f'[[{nr}]]' in body and bool(m) == (y in ('2023', '2026')), (y, nr)
+        add(nr, topic='Wpisz słowo', type='in', p=id, a=ac.split('/'), sol=ex, q=f'Uzupełnij lukę {nr} jednym wyrazem.' + (f'\nPrzekształć: {m[1]}' if m else ''))
+    lim = {'2023': 'pięciu', '2024': 'pięciu'}.get(y, 'sześciu')
+    for i in range(1, 6): qq, ac, ex = DJ.FILL[f'{y}-9.{i}']; add(f'9.{i}', topic='Przekształć zdanie', type='in', bus=1, q=qq, a=ac.split('/'), sol=ex + f' Limit: do {lim} wyrazów.')
+    for nr, qq, ex in DJ.WRITE[y]: add(nr, topic='Pisanie', type='open', q=qq, sol=ex, pts=15, w=[300, 350])
+for i, l in enumerate(DJ.TRANS.strip().split('\n')):
+    q, ac, ex = l.split('|'); Q.append(dict(id=f'endd-trans-{i+1}', src='Ćwiczenie w stylu matury', nr=str(i + 1), url='', lv='d', lvl=3, topic='Krótkie transformacje', type='in', bus=1, dr=1, q=q.replace('\\n', '\n'), a=ac.split('/'), sol=ex))
 ids = [q['id'] for q in Q]; assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]
 for q in Q:
     if q['type'] == 'abcd' and (len(set(q['opts'])) != len(q['opts']) or min(map(len, q['opts'])) == 0): warn.append('opcje ' + q['id'])
@@ -164,7 +224,7 @@ for l in open(os.path.dirname(os.path.abspath(__file__)) + '/slowka.txt', encodi
     if l[0] == '@': F.append({'id': p[0][1:], 'lv': p[1], 't': p[2], 'i': []})
     elif len(p) == 3 and all(p): F[-1]['i'].append(p)
     else: raise SystemExit('slowka.txt: ' + l)
-json.dump({'fiszki': F, 'q': Q, 'txt': TXT, 'nauka': [{'id': a, 't': b, 'lv': c, 'i': d} for a, b, c, d in NAUKA]}, open(root + '/angielski.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+json.dump({'fiszki': F, 'q': Q, 'txt': TXT, 'nauka': [{'id': a, 't': b, 'lv': c, 'i': d} for a, b, c, d in NAUKA + [(a, b, 'd', d) for a, b, d in DJ.NAUKA]]}, open(root + '/angielski.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
 print(len(Q), Counter((q['lv'], q['topic']) for q in Q)); print(*warn, sep='\n')
 print(sum(len(f['i']) for f in F), 'słówek', len(F), 'talii')
